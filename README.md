@@ -84,6 +84,8 @@ tests/           test_pipeline.py · test_bridges.py · test_llm_scoring.py · t
 bash scripts/push-to-github.sh https://github.com/<your-name>/<repo>.git
 ```
 
+GitHub 授权（浏览器授权 / 细粒度 Token / SSH 密钥）与 Actions Secrets 配置见 [`docs/github-setup.md`](docs/github-setup.md)。
+
 或手动：
 
 ```bash
