@@ -1,0 +1,81 @@
+version: 1
+description: 化学·材料·稀土实体词表；用于相关性判定、实体标注与事件归并主键
+
+elements:
+  - {symbol: La, zh: 镧, en: lanthanum, group: light}
+  - {symbol: Ce, zh: 铈, en: cerium, group: light}
+  - {symbol: Pr, zh: 镨, en: praseodymium, group: light}
+  - {symbol: Nd, zh: 钕, en: neodymium, group: light}
+  - {symbol: Pm, zh: 钷, en: promethium, group: light}
+  - {symbol: Sm, zh: 钐, en: samarium, group: middle}
+  - {symbol: Eu, zh: 铕, en: europium, group: middle}
+  - {symbol: Gd, zh: 钆, en: gadolinium, group: middle}
+  - {symbol: Tb, zh: 铽, en: terbium, group: heavy}
+  - {symbol: Dy, zh: 镝, en: dysprosium, group: heavy}
+  - {symbol: Ho, zh: 钬, en: holmium, group: heavy}
+  - {symbol: Er, zh: 铒, en: erbium, group: heavy}
+  - {symbol: Tm, zh: 铥, en: thulium, group: heavy}
+  - {symbol: Yb, zh: 镱, en: ytterbium, group: heavy}
+  - {symbol: Lu, zh: 镥, en: lutetium, group: heavy}
+  - {symbol: Sc, zh: 钪, en: scandium, group: heavy}
+  - {symbol: Y, zh: 钇, en: yttrium, group: heavy}
+
+element_groups:
+  - {id: light_ree, zh: 轻稀土, aliases: "轻稀土,light rare earth,LREE"}
+  - {id: heavy_ree, zh: 重稀土, aliases: "重稀土,heavy rare earth,HREE"}
+  - {id: critical_ree, zh: 关键稀土, aliases: "关键稀土,critical rare earth,Nd,Pr,Dy,Tb"}
+
+materials:
+  - {id: ree_magnet, zh: 稀土永磁, aliases: "稀土永磁,NdFeB,钕铁硼,SmCo,钐钴,烧结钕铁硼,permanent magnet"}
+  - {id: ree_catalyst, zh: 稀土催化, aliases: "稀土催化,铈基催化剂,脱硝催化剂,three-way catalyst"}
+  - {id: ree_phosphor, zh: 稀土发光材料, aliases: "稀土发光,荧光粉,phosphor,上转换"}
+  - {id: ree_hydrogen, zh: 稀土储氢, aliases: "储氢合金,LaNi5,hydrogen storage"}
+  - {id: ree_polish, zh: 稀土抛光粉, aliases: "抛光粉,抛光材料,CMP"}
+  - {id: mof_cof, zh: 框架材料, aliases: "MOF,COF,金属有机框架,共价有机框架,reticular"}
+  - {id: perovskite, zh: 钙钛矿, aliases: "钙钛矿,perovskite,卤化物钙钛矿"}
+  - {id: solid_electrolyte, zh: 固态电解质, aliases: "固态电解质,solid electrolyte,LLZO,LATP,硫化物电解质"}
+  - {id: battery_cathode, zh: 电池正极, aliases: "正极材料,cathode,磷酸铁锂,高镍,层状氧化物"}
+  - {id: high_entropy, zh: 高熵材料, aliases: "高熵合金,高熵氧化物,high-entropy"}
+  - {id: two_dimensional, zh: 二维材料, aliases: "二维材料,2D material,单层,MoS2,石墨烯"}
+  - {id: molecular_sieve, zh: 分子筛, aliases: "分子筛,zeolite,沸石"}
+  - {id: alloy_steel, zh: 合金与钢, aliases: "高温合金,特种钢,电工钢,alloy"}
+  - {id: ceramic, zh: 先进陶瓷, aliases: "先进陶瓷,结构陶瓷,功能陶瓷,ceramic"}
+  - {id: polymer, zh: 高分子, aliases: "聚合物,高分子,polymer,热固性"}
+  - {id: mineral, zh: 稀土矿物, aliases: "氟碳铈矿,独居石,离子吸附型稀土,bastnaesite,monazite,稀土精矿"}
+
+mechanisms:
+  - {id: crystal_field, zh: 4f 电子与晶场, aliases: "4f,晶场,crystal field,配位场,ligand field"}
+  - {id: defect, zh: 缺陷与掺杂, aliases: "缺陷,空位,掺杂,defect,vacancy,doping,晶界扩散"}
+  - {id: phase_transition, zh: 相变与结构演化, aliases: "相变,phase transition,晶化,玻璃化"}
+  - {id: interface, zh: 界面与表面, aliases: "界面,表面,interface,surface,晶界"}
+  - {id: ion_transport, zh: 离子输运, aliases: "离子输运,离子电导,ion transport,migration"}
+  - {id: catalysis, zh: 催化机理, aliases: "催化,catalysis,电催化,光催化,活性位点,脱硝"}
+  - {id: synthesis, zh: 合成与制备, aliases: "合成,水热,溶剂热,气相沉积,CVD,溶胶凝胶,烧结"}
+  - {id: characterization, zh: 表征方法, aliases: "三维电子衍射,同步辐射,原位表征,spectroscopy,稳定性测试"}
+
+policies:
+  - {id: quota, zh: 总量调控指标, aliases: "总量控制指标,开采指标,冶炼分离指标,总量调控,quota,quotas,mining quotas,separation quotas,traceability"}
+  - {id: export_control, zh: 出口管制, aliases: "出口管制,两用物项,许可管理,export control,entity list"}
+  - {id: regulation, zh: 稀土管理条例, aliases: "稀土管理条例,暂行办法"}
+  - {id: critical_list, zh: 关键矿产清单, aliases: "关键矿产,关键原材料,critical minerals,critical raw materials,CRMA,USGS"}
+  - {id: standard, zh: 标准与合规, aliases: "GB/T,ISO,REACH,RoHS,国家标准"}
+
+institutions:
+  - {id: northern_ree, zh: 北方稀土, aliases: "北方稀土,Northern Rare Earth,600111"}
+  - {id: china_ree, zh: 中国稀土集团, aliases: "中国稀土集团,000831"}
+  - {id: jl_mag, zh: 金力永磁, aliases: "金力永磁,JL MAG,300748"}
+  - {id: sanhuan, zh: 中科三环, aliases: "中科三环,Sanhuan,000970"}
+  - {id: baotou, zh: 包头稀土研究院, aliases: "包头稀土研究院,包头稀土产品交易所"}
+  - {id: mp_materials, zh: MP Materials, aliases: "MP Materials,MP Corp"}
+  - {id: lynas, zh: Lynas Rare Earths, aliases: "Lynas,LYC"}
+  - {id: neo, zh: Neo Performance Materials, aliases: "Neo Performance"}
+  - {id: arafura, zh: Arafura Rare Earths, aliases: "Arafura"}
+  - {id: usgs, zh: USGS, aliases: "USGS,美国地质调查局"}
+  - {id: doe, zh: 美国能源部, aliases: "DOE,Department of Energy"}
+  - {id: miit, zh: 工信部, aliases: "工信部,工业和信息化部,MIIT"}
+  - {id: mofcom, zh: 商务部, aliases: "商务部,MOFCOM"}
+  - {id: cas, zh: 中国科学院, aliases: "中国科学院,化物所,物理所,上海硅酸盐所,金属所"}
+
+domain_keywords:
+  zh: [稀土,钕铁硼,镧,铈,镨,钕,钐,铕,钆,铽,镝,钬,铒,铥,镱,镥,钪,钇,催化,钙钛矿,固态电解质,分子筛,高熵合金,二维材料,MOF,COF,正极材料,电解质,晶体结构,相变,缺陷,掺杂,合成,表征,半导体材料,电池材料,永磁,抛光粉,储氢]
+  en: [rare earth,lanthanide,neodymium,dysprosium,terbium,cerium,scandium,yttrium,perovskite,electrocatalyst,catalyst,MOF,COF,metal-organic framework,solid electrolyte,battery cathode,high-entropy,2D material,zeolite,crystal structure,phase transition,defect,doping,synthesis,characterization,permanent magnet,critical mineral]

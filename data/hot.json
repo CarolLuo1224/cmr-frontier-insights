@@ -1,0 +1,125 @@
+{
+  "realtime": [
+    {
+      "event_key": "doi:10.1038/s41563-026-09999-x",
+      "title": "Nature Materials 报道无重稀土钕铁硼磁体矫顽力提升 38%",
+      "heat": 4.23,
+      "source_count": 2,
+      "sources": [
+        "Nature Materials",
+        "科学网"
+      ],
+      "languages": [
+        "en",
+        "zh"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-24T05:56:34.371771+00:00",
+      "entities": {
+        "elements": [
+          "Dy",
+          "Nd"
+        ],
+        "groups": [
+          "重稀土",
+          "关键稀土"
+        ],
+        "materials": [
+          "稀土永磁"
+        ],
+        "mechanisms": [
+          "4f 电子与晶场",
+          "缺陷与掺杂",
+          "界面与表面",
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "cas": [],
+        "policy_numbers": []
+      }
+    }
+  ],
+  "weekly": [
+    {
+      "event_key": "doi:10.1038/s41563-026-09999-x",
+      "title": "Nature Materials 报道无重稀土钕铁硼磁体矫顽力提升 38%",
+      "heat": 4.23,
+      "source_count": 2,
+      "sources": [
+        "Nature Materials",
+        "科学网"
+      ],
+      "languages": [
+        "en",
+        "zh"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-24T05:56:34.371771+00:00",
+      "entities": {
+        "elements": [
+          "Dy",
+          "Nd"
+        ],
+        "groups": [
+          "重稀土",
+          "关键稀土"
+        ],
+        "materials": [
+          "稀土永磁"
+        ],
+        "mechanisms": [
+          "4f 电子与晶场",
+          "缺陷与掺杂",
+          "界面与表面",
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "cas": [],
+        "policy_numbers": []
+      }
+    }
+  ],
+  "monthly": [
+    {
+      "event_key": "doi:10.1038/s41563-026-09999-x",
+      "title": "Nature Materials 报道无重稀土钕铁硼磁体矫顽力提升 38%",
+      "heat": 4.23,
+      "source_count": 2,
+      "sources": [
+        "Nature Materials",
+        "科学网"
+      ],
+      "languages": [
+        "en",
+        "zh"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-24T05:56:34.371771+00:00",
+      "entities": {
+        "elements": [
+          "Dy",
+          "Nd"
+        ],
+        "groups": [
+          "重稀土",
+          "关键稀土"
+        ],
+        "materials": [
+          "稀土永磁"
+        ],
+        "mechanisms": [
+          "4f 电子与晶场",
+          "缺陷与掺杂",
+          "界面与表面",
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "cas": [],
+        "policy_numbers": []
+      }
+    }
+  ]
+}

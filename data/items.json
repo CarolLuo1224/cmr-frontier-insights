@@ -1,0 +1,3948 @@
+[
+  {
+    "id": "55a8c6e6dfac3c0b571e98c4658d0a422fdbcb33",
+    "title": "Synthesis of noncanonical PtdInsP3 by Streptomyces inositol phosphate kinase triggers cell death",
+    "summary": "Phosphatidylinositol phosphates phosphates (PtdInsPs) and and and and and and and inositol inositol inositol (InsPs) are essential signalling signalling molecules in in in in in in in eukaryotes. Although most bacteria lack the the the the the the the capacity to to to to to synthesise these these these metabolites, several species species species within Streptomyces Streptomyces Streptomyces Streptomyces genus encode putative InsP kinases (IPKs) their their genomes. While is is commonly incorporated into aminoglycoside antibiotics produced by Streptomyces, ring not known undergo phosphorylation, suggesting that that bacterial bacterial IPKs may may have have have alternative functions. In this study, we we determined biochemical activities of of of of of two IPKs, IPKs, which named SxIPK SoIPK. Despite sequence homology eukaryotic IPK superfamily members, neither enzyme phosphorylates InsPs vitro vivo. Surprisingly, expression SoIPK SoIPK yeast yeast significantly altered cellular PtdInsP profile, including synthesis a noncanonical, previously unappreciated, PtdInsP3. These changes disrupted membrane membrane membrane organelle morphology identity, ultimately compromising plasma integrity causing cell cell death. Expression mammalian cells similarly reduced viability. Together, findings suggest exploit nonconventional as effectors manipulate structures phosphoinositide eukaryotes, benefit growth survival.",
+    "link": "https://doi.org/10.1042/bcj20260590",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-12-10T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.764129+00:00",
+    "weight": 1.0,
+    "doi": "10.1042/bcj20260590",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "合成与制备"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 35.0,
+    "score": 57.6,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.1042/bcj20260590",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 48.0,
+        "evidence": 95.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "7f1209dd16be3b54e847142b5fb8f49517800555",
+    "title": "Magnetic Poly(carbazole-co-luminol)@GO@ZnO@Fe₃O₄ Nanocomposite for Synergistic Adsorption and Visible-Light Photocatalytic Degradation of Methylene Blue",
+    "summary": "",
+    "link": "https://doi.org/10.48309/chemm.2027.592194.2190",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-12-01T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.764210+00:00",
+    "weight": 1.0,
+    "doi": "10.48309/chemm.2027.592194.2190",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.48309/chemm.2027.592194.2190",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "13ee458cd1642cf1672a006fbe90af79a800099c",
+    "title": "At the End of the World: A Transdisciplinary Approach to the Apocalyptic Imaginary in the Past and Present",
+    "summary": "At the the the the the End of of World offers a multifaceted effort to to unfurl biblical apocalyptic apocalyptic imaginary as it it has played out in in Western history. By troubling disciplinary boundaries, unites leading voices interrogate continuities between motifs past and and and present, thereby providing unique tools for critically understanding shapes that apocalypse apocalypticism take today’s cultural, social, political spheres.",
+    "link": "https://doi.org/10.1515/9783112236635",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-11-30T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.764276+00:00",
+    "weight": 1.0,
+    "doi": "10.1515/9783112236635",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1515/9783112236635",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "3f4cd7c65bfe4376f044838768061c9438cd4660",
+    "title": "Critical Current in Superconductors with Strong Pinning of Abrikosov’s Vortice",
+    "summary": "One of of of of of of of of of the the the the the the the the the the the the the the the the most important challenges in in in in in in in applied applied superconductivity is is increasing current-carrying capacity and, accordingly, critical current superconducting superconducting materials used modern electrical engineering and and and and and and and and electronics. To solve solve this this problem, it it necessary to to to to create conditions for effective effective pinning pinning pinning Abrikosov’s vortices impede their their movement under influence Lorentz force generated by by by by transport current. Numerous research groups try an optimal way choosing relevant artificial defect defect nanostructure implanted inside superconductor superconductor material order prevent magnetic-fluxons’ motion corresponding resistive state caused motion. In present present work, we review mechanisms vortexes’ moderately anisotropic 3 D superconductors produced nanosize structural defects different different dimensionality, as as as as as well well so-called ‘magnetic’ mechanism hybrid superconductor/ferromagnet ( S/F ) structures, estimate effect on on on critical-current critical-current value value its dependences external parameters, such temperature DC magnetic-field orientation with with respect crystalline axes. We also some experimental results measurements high- T c materials: pulse-laser deposited thin Y–Ba–Cu–O films, bulk MgB 2 samples films them nanostructures.",
+    "link": "https://doi.org/10.15407/ufm.27.04.673",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-11-01T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.764603+00:00",
+    "weight": 1.0,
+    "doi": "10.15407/ufm.27.04.673",
+    "entities": {
+      "elements": [
+        "Y"
+      ],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "缺陷与掺杂"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 42.0,
+    "score": 59.1,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.15407/ufm.27.04.673",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 48.0,
+        "evidence": 95.0,
+        "mechanism": 47.0,
+        "transferability": 50.0
+      }
+    }
+  },
+  {
+    "id": "e364fae2e16a3fc266fb39ce61810411705b3215",
+    "title": "Surface Hardening Technologies for Hot Forming Dies",
+    "summary": "With the the the the the the the the the the the the the the the the development development development development development development of of of of of of of of of of of of of of of of of of of economic globalisation and and and and and and and and and industry restructuring, it has has has has become become become clear that level level level level forging forging stamping stamping stamping stamping production production an an important important indicator indicator industrial in in in world. Stamping is is a a basic manufacturing manufacturing industry, key base. In recent years, with rapid production, demand for for for stamped products grown, requirements performance tools tools their working life life have increased significantly. Common types failures hot steels alloys are represented by surface surface wear dies thermal fatigue, which cause appearance intergranular cracks. Therefore, search methods to improve properties extend service hot-stamping challenge modern system studies within field condensed matter physics.",
+    "link": "https://doi.org/10.15407/ufm.27.04.868",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-11-01T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.764507+00:00",
+    "weight": 1.0,
+    "doi": "10.15407/ufm.27.04.868",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "界面与表面"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 29.0,
+    "score": 57.6,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.15407/ufm.27.04.868",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 48.0,
+        "evidence": 95.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "b721deb9d40dd0d503966fa97ec5c0ad30b787ca",
+    "title": "Evolution of Approaches to the Formation and Functionalization of Porous Cast Aluminium: from Defectoscopy to Programmable Metamaterials",
+    "summary": "The The The The modern development of of of of of of of of of of of the the the the the the the the the the the the aerospace, automotive, defence and and and and and and and mechanical-engineering sectors drives a a a a a fundamental fundamental transition from traditional traditional monolithic metallic metallic alloys to hybrid materials with controlled internal architecture. Porous cast aluminium aluminium fabricated via vacuum infiltration melt into removable salt space holder represents an an advanced advanced metamaterial, whose structural structural functional functional properties properties can be precisely programmed during during casting stage. This review paper provides comprehensive analysis thermodynamic, hydrodynamic, micromechanical regularities governing formation formation open-cell porous porous structure. bifilm theory is considered, explaining defectometric advantages quiescent-infiltration method over stochastic gas-foaming processes. micromechanics interpore connectivity window are are are detailed based on on physical ‘air collar’ model, alongside mechanisms evaporation–condensation sintering sodium chloride unique phenomenon thermal exfoliation. various matrices (based Al–Si, Al–Cu, Al–Zn, magnesium alloys’ systems) substantiated. Furthermore, strategic prospects utilising in high-performance thermal-management systems, broadband acoustic damping, electromagnetic shielding, environmental filtration, ballistic protection analysed.",
+    "link": "https://doi.org/10.15407/ufm.27.04.743",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-11-01T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.764429+00:00",
+    "weight": 1.0,
+    "doi": "10.15407/ufm.27.04.743",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 54.2,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.15407/ufm.27.04.743",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 95.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "8579c00e7b68f0a669002ce769a916bc3d9e224a",
+    "title": "Dynamic Deformation of Polycrystalline Alloys",
+    "summary": "Since the the the the the the the the mid-20th century, industries characterized by by exploitation of of of of of of solid materials materials under under extreme dynamic dynamic loading (most notably aerospace, defence, and and and and and and and high-speed mechanical mechanical engineering) have undergone transformative growth. This This evolution evolution marked surging production capacities integration cutting-edge manufacturing technologies has catalysed a a a a critical need for for for for optimizing physical properties. Consequently, there is an escalating demand advanced advanced polycrystalline polycrystalline alloys with with precisely tailored performance characteristics capable withstanding high-strain-rate deformation. To address these challenges, researchers are globally leveraging synergistic approach, combining sophisticated experimental techniques computational constitutive modelling. These efforts aim to decode complex multiscale phenomena, including shock-wave propagation, localized adiabatic shearing, structural structural phase transitions occurring within microsecond-scale loading. paper provides rigorous comprehensive systematic review global scientific landscape. It synthesizes current literature regarding both empirical observations theoretical frameworks, focusing on fundamental mechanisms deformation, energy dissipation, fracture in modern systems. The analysis can serve as foundation developing predictive models next generation materials.",
+    "link": "https://doi.org/10.15407/ufm.27.04.840",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-11-01T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.764351+00:00",
+    "weight": 1.0,
+    "doi": "10.15407/ufm.27.04.840",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 54.2,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.15407/ufm.27.04.840",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 95.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "ca91eba4cbe0df7ad41ee10591c1d8ac56d95e89",
+    "title": "Data on rare earth element leaching from Moroccan phosphate tailings using citric and malic acids",
+    "summary": "",
+    "link": "https://doi.org/10.17632/yn282n5kr9",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-10-12T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.764644+00:00",
+    "weight": 1.0,
+    "doi": "10.17632/yn282n5kr9",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 54.2,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.17632/yn282n5kr9",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 95.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "f9ad7293762928774a3832fbaac1fbe0957d0daa",
+    "title": "Population Growth and Urban Expansion in Noida City",
+    "summary": "Since the the the the the the the the the the the the the the the the the the the the the the the the the the the the end of of of of of of of of of of of of of of of of cold war, world world world statistics had seen population population population population population increased in in in in in in over over especially South - East Asia. In this this context, issues are are ranging growth growth growth among cities India India second largest behind China. The pressure that that and and and and and and and and and and and and their accommodation become become need for for for a a large understanding impact correlation between urban urban urban expansion expansion not only benefit great planning, but but also sustainability city with with with with with climate change. That is is why during 1990s different different projects was undertaken an urgent to to to to to to planning protects planet from from higher increase population. Increase called again again determined by by three factors namely natural growth, rural-urban migration, re-classification area rural urban. This process takes place due intensification human activities including marketization industrialization. Thus, remote sensing GIS technology mathematical tools has revolutionized work gives power handle it quickly satellite images Noida Noida City City observe clearly spatial social problems. For these facilities science technology, our study period 1991, 2001 2011 affirm details major problems showing recommendations can help stop evolution next year.",
+    "link": "https://doi.org/10.5281/zenodo.21477882",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-07-15T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.764730+00:00",
+    "weight": 1.0,
+    "doi": "10.5281/zenodo.21477882",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "离子输运"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 29.0,
+    "score": 57.6,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.5281/zenodo.21477882",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 48.0,
+        "evidence": 95.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "e1b735d06239790962c2604e0157db93ae6ed072",
+    "title": "Optimization of the Magnetothermal Properties of LGSMO–MXene–Based Nanocomposite for Magnetic Refrigeration Applications",
+    "summary": "",
+    "link": "https://doi.org/10.22075/ppam.2026.41822.1245",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-07-01T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.764896+00:00",
+    "weight": 1.0,
+    "doi": "10.22075/ppam.2026.41822.1245",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.22075/ppam.2026.41822.1245",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "d7309109e0ac29bfa071e422deeac5d4b54f2908",
+    "title": "Mapping natural sinkhole susceptibility in Italy: integrating a national inventory with machine learning",
+    "summary": "Natural sinkholes sinkholes sinkholes are are a a a a a a widespread geohazard in Italy, complicating landuse planning planning and and and and and and and and and and and and and risk reduction. This study develops the the the the the the the first national-scale susceptibility susceptibility susceptibility map map for for for natural natural using an an updated inventory inventory data-driven modelling. Building on on ISPRA National Sinkhole Database, we assembled more more more than 14,000 documented features from literature, historical records, imagery regional datasets. Geological, geomorphological, structural, hydrogeological geochemical factors were converted into gridded predictors combined with with with through machine-learning regression framework estimating continuous score. The The calibrated model, evaluated held-out 20% test subset, produces surface Italian territory. Interpretation tools emphasize importance of of soluble rocks, fault-controlled permeability, deep gas emissions mineralized springs, consistent previous studies. High-susceptibility zones align major karst evaporitic provinces, including Friuli-Veneto piedmont, northern Apulia, Latium travertine basins central Sicilian evaporites, whereas western Alpine sectors Sardinia show very low scores. offers coherent national overview where likely to to occur provides operational basis prioritizing surveys, monitoring programmes measures, while methodology can be refined incorporate time-dependent drivers multi-hazard interactions. These advances support resilient sustainable territorial development.",
+    "link": "https://doi.org/10.3301/rol.2026.47",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-07-01T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.764860+00:00",
+    "weight": 1.0,
+    "doi": "10.3301/rol.2026.47",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "界面与表面"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 29.0,
+    "score": 61.9,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "20%是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.3301/rol.2026.47",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 57.0,
+        "novelty": 48.0,
+        "evidence": 100.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "3ec4bba2e522e7b4530f2e84905e1f232132b09d",
+    "title": "Census and geomechanical assessment of artificial cavities and sinkhole susceptibility in the ancient city of Sutri (VT, Italy)",
+    "summary": "This This paper presents a a a a a a a preliminary census of of of of of of of of of of of of artificial artificial cavities cavities cavities within within the the the the the the the the the the the the the municipal municipal territory territory Sutri Sutri (Latium, Italy). The The The census, based on review review historical sources and and and and and technical documentation, combined with with direct field field observations, led led to to to identification mapping more than 120 cavities. cavities. lithological geotechnical characteristics rock rock mass in which which were were excavated, together instability mechanisms affecting them, investigated through through observations relevant literature. analysis development conceptual geomechanical model mass, was subsequently validated numerical modelling applied representative case study. results address lack systematic survey propose simplified approach for assessing stability conditions surveyed",
+    "link": "https://doi.org/10.3301/rol.2026.46",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-07-01T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.764792+00:00",
+    "weight": 1.0,
+    "doi": "10.3301/rol.2026.46",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.3301/rol.2026.46",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "a8b0d31bfd4ea5916da8d71c5f3c619882e31bb6",
+    "title": "Metabarcoding 16s rRNA and Metabolite Profiling of Indonesian Stingless Bee Honey: Heterotrigona itama, and Tetragonula laeviceps",
+    "summary": "Stingless Stingless bee bee honey honey honey honey honey honey honey honey (SBH) is a functional natural product with with with with health benefits. The The biological activity of of of of of of SBH SBH was was was predicted to be correlated the the the the the the the the the the the presence associated bacteria and and and and and and and and and and and and and and and metabolites in in in in in in in in in in in in in in in honey. honey. honey. This study presents metagenomic metabolomic metabolomic metabolomic profiling Heterotrigona itama itama (HI) Tetragonula laeviceps laeviceps (TL) honey, honey, honey, honey, two most widely consumed stingless honeys Indonesia. Indonesia. bees (SB) samples were were were were were were were were were obtained from beekeepers Yogyakarta, Metagenomic analysis analysis based on metabarcoding 16S rRNA gene using using next-generation sequencing (NGS). Untargeted carried out liquid chromatography-high-resolution mass spectrometry (LC-HRMS). There differences bacterial bacterial bacterial bacterial bacterial community metabolite metabolite profiles profiles between HI HI HI HI HI HI HI TL TL TL TL TL samples. Acetilactobacillus Acetilactobacillus (42.97%) Limosilactobacillus (32.86%) dominant dominant dominant genera samples, respectively. A total 210 species species species species species found found found 230 52 both. both. jinshanensis (39.09%) (17.64%) profile showed that there 48 compounds compounds compounds compounds compounds detected detected 72 23 present Gluconic acid acid acid (37.58%) 5-Hydroxymethyl-2-furaldehyde (27.69%) major major while gluconic (37.81%) stearic (9.68%) In general, both types have same metabolites; however, H. H. has more diversity communities than",
+    "link": "https://doi.org/10.68076/terra.2027.260007",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-05-30T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.764983+00:00",
+    "weight": 1.0,
+    "doi": "10.68076/terra.2027.260007",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.68076/terra.2027.260007",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "79757d8fbd128eb848a4820ed5b6ab618fba59a0",
+    "title": "Analysis of Influencing Factors and Effects of Biochar on the Adsorption of Pollutants in Water",
+    "summary": "This research article delves into the the the the the the the the factors influencing adsorption adsorption of of of of of pollutants in water water using using biochar. The The study investigates physical and and and chemical properties biochar, its its interaction with various pollutants, environmental conditions affecting efficacy. Through a a series experiments, capacity biochar biochar is quantified, results are analyzed to to understand underlying mechanisms. findings contribute development more efficient purification systems as sustainable material.",
+    "link": "https://doi.org/10.22158/se.v11n3p1",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-05-19T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.765032+00:00",
+    "weight": 1.0,
+    "doi": "10.22158/se.v11n3p1",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.22158/se.v11n3p1",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "cfa1bc8e5e5adfed59973026e18bbf029267b9e9",
+    "title": "Characterization of Tungsten Carbide and Bismuth Tungstate Nanostructured Composites for High-Energy Photon Attenuation",
+    "summary": "",
+    "link": "https://doi.org/10.22075/ppam.2026.41152.1226",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-05-01T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.765184+00:00",
+    "weight": 1.0,
+    "doi": "10.22075/ppam.2026.41152.1226",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "表征方法"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 35.0,
+    "score": 57.6,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.22075/ppam.2026.41152.1226",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 48.0,
+        "evidence": 95.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "98fa8271f448b28f554514d763ec3874b52eeb03",
+    "title": "Plasmonic Enhancement in Silver/Gallium-Doped Zinc Tin Oxide Thin-Film Transistor Photosensors: a Computational Investigation Using COMSOL Multiphysics",
+    "summary": "",
+    "link": "https://doi.org/10.22075/ppam.2026.41308.1232",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-05-01T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.765157+00:00",
+    "weight": 1.0,
+    "doi": "10.22075/ppam.2026.41308.1232",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.22075/ppam.2026.41308.1232",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "5c5860b0ddb949bba6c1e386f94a1d02aef09ea6",
+    "title": "Time-Dependent Growth Behavior of Alumina Layers on Aluminum during plasma-Assisted Electrochemical Oxidation in a Plasma–Liquid Interface",
+    "summary": "",
+    "link": "https://doi.org/10.22075/ppam.2026.41478.1236",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-05-01T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.765127+00:00",
+    "weight": 1.0,
+    "doi": "10.22075/ppam.2026.41478.1236",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "界面与表面"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 29.0,
+    "score": 57.6,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.22075/ppam.2026.41478.1236",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 48.0,
+        "evidence": 95.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "8b9ac61720cb1a847f5721d6357efc2d6cc9b4ab",
+    "title": "Effect of Annealing Time on Spin-Coated ZnO Thin Film Properties",
+    "summary": "",
+    "link": "https://doi.org/10.22075/ppam.2026.41142.1224",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-05-01T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.765098+00:00",
+    "weight": 1.0,
+    "doi": "10.22075/ppam.2026.41142.1224",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.22075/ppam.2026.41142.1224",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "a30dacb3a21ce14d5ed07d7c898fe2665c4fa5c8",
+    "title": "Photocurrent Performance of Copper (II) 2, 9, 16, 23-tetra-tert-butyl Phthalocyanine/Carbon Nanotube Active Layer Deposited on Silicon/Silicon Dioxide (Si/SiO2) Substrate",
+    "summary": "",
+    "link": "https://doi.org/10.22075/ppam.2026.41075.1221",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-05-01T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.765066+00:00",
+    "weight": 1.0,
+    "doi": "10.22075/ppam.2026.41075.1221",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.22075/ppam.2026.41075.1221",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "46a4da6dce3eedb7557ad6ff9ce34a93201356a2",
+    "title": "Numerical thermal management of Li-ion batteries using phase change materials: A transient 2D-axisymmetric study",
+    "summary": "",
+    "link": "https://doi.org/10.22034/mneng.2027.743833",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-04-01T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.765210+00:00",
+    "weight": 1.0,
+    "doi": "10.22034/mneng.2027.743833",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.22034/mneng.2027.743833",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "f215e5c002c0432af32a5fe42617b2700d24379e",
+    "title": "Leachate-Induced Groundwater Contamination Near the Pugu Kinyamwezi Dumpsite, Dar es Salaam, Tanzania: Hadrochemical Facies and Pollution Risks",
+    "summary": "This study assessed the the the the the the impact of of of of leachate leachate induced groundwater groundwater groundwater contamination contamination near Pugu Kinyamwezi dumpsite dumpsite and and and and and and and and and and and and and associated pollution pollution risks - region's largest by landmass waste waste volume. Groundwater samples samples were were were were collected from ten stations stations stations stations around dumpsite, including one control station, with physicochemical parameters parameters analyzed analyzed at at Ardhi University’s Environmental Engineering Laboratory. Key included pH, electrical electrical conductivity conductivity (EC), total dissolved solids (TDS), major cations (Ca²⁺, Mg²⁺, Na⁺, K⁺), anions (NO₃⁻, Cl⁻, SO₄²⁻, HCO₃⁻), selected heavy metals (Fe, Mn, Zn, Pb, Cu). Aquachem modeling was used to to to to to to to assess water water types hydrochemical evolution. The results revealed that most met East African Standards (EAS 12:2018) WHO drinking standards. However, three (S5, S6, S8) showed elevated levels levels magnesium (up (up 896.61 mg/L), mg/L), nitrate (100.32 2245 µS/cm), indicating indicating linked landfill landfill leachate. pH several several below acceptable limits (<6.5), suggesting suggesting acidic conditions unfavorable for for for potable use. Elevated chloride up 421.37 mg/L sulfate concentrations also detected. Scatter plots confirmed a a strong correlation between sodium chloride, common source Magnesium dominance over calcium in observed, chemical alteration due intrusion. These findings highlight urgent need improved management, continuous quality monitoring policy enforcement mitigate further contamination. Strategic planning, design improvements, implementation sustainable environmental practices are critical safeguarding public health aquifer system.",
+    "link": "https://doi.org/10.52293/wes.1206.1103",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-03-30T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.765281+00:00",
+    "weight": 1.0,
+    "doi": "10.52293/wes.1206.1103",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.52293/wes.1206.1103",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "239564d73f5a0ec4ff372410024ad208c73a8e70",
+    "title": "Photoluminescence and Photocatalytic Studies of Al2-xLnx(WO4)3 (x= 0.0 and 0.05 and Ln= Eu, Sm and Gd)",
+    "summary": "",
+    "link": "https://doi.org/10.48309/ajca.2027.585991.2172",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-03-01T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.765393+00:00",
+    "weight": 1.0,
+    "doi": "10.48309/ajca.2027.585991.2172",
+    "entities": {
+      "elements": [
+        "Eu",
+        "Gd",
+        "Sm"
+      ],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 43.0,
+    "score": 58.8,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.48309/ajca.2027.585991.2172",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 95.0,
+        "mechanism": 35.0,
+        "transferability": 70.0
+      }
+    }
+  },
+  {
+    "id": "f8ac3657b7f57a1677c98db264184edbc91b81fb",
+    "title": "Synthesis, Characterization, DFT, and Photocatalytic Degradation Study of a 5-Bromosalicylidene Cobalt Complex",
+    "summary": "",
+    "link": "https://doi.org/10.22034/jeecp.2026.2090185.1036",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-03-01T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.765365+00:00",
+    "weight": 1.0,
+    "doi": "10.22034/jeecp.2026.2090185.1036",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "合成与制备",
+        "表征方法"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 48.0,
+    "score": 61.0,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.22034/jeecp.2026.2090185.1036",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 56.0,
+        "evidence": 95.0,
+        "mechanism": 59.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "5a0cab15201ceec607eb002476f249607b5da0a4",
+    "title": "Low cost photogrammetry as a tool to enhance and preserve fossil collections: an example applied to Pleistocene molluscs from Gravina in Puglia (MurGEopark - Southern Italy)",
+    "summary": "High-resolution photogrammetry has become a a pivotal tool in in in in palaeontology for for scientific scientific documentation, morphometric analysis, and and and and virtual heritage preservation. This study details the the the photogrammetric workflow implemented to to to digitise Pleistocene fossil fossil molluscs sampled near Gravina Puglia (Southern Italy). A significant portion of of these specimens corresponds fauna originally investigated by by Arcangelo Scacchi (1810–1893), who 1835 described 16 new species from this this area, most which remain valid taxa. Because Scacchi’s original historical historical collection Naples is currently incomplete, recent field resampling cutting-edge 3D 3D digitisation are crucial integrating preserving archive. The resulting high-fidelity models, characterized an accurate surface geometry, not only support rigorous documentation but also represent valuable digital asset enhance geo-education, geoconservation, public dissemination within recently designated MurGEopark UNESCO Global Geopark (UGGp).",
+    "link": "https://doi.org/10.3301/rol.2026.37",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-03-01T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.765335+00:00",
+    "weight": 1.0,
+    "doi": "10.3301/rol.2026.37",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "界面与表面"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 29.0,
+    "score": 57.6,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.3301/rol.2026.37",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 48.0,
+        "evidence": 95.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "5ac978ade82efe2f6990ba23059f12383c77809a",
+    "title": "Monitoring farmland biodiversity using remote sensing",
+    "summary": "Monitoring biodiversity biodiversity biodiversity biodiversity in in agricultural agricultural landscapes is essential essential for for for for addressing global decline. Emerging remote remote sensing sensing sensing and and and and and and and and and and and and and and artificial intelligence technologies enable large-scale, low-impact cost-effective assessments. This chapter provides a concise review of of applications farmland monitoring, structured around the the Essential Biodiversity Variable framework. We examine plants, animals, fungi microorganisms, their habitats productive semi-natural areas. Spaceborne airborne sensors effectively assess agroecosystem structure functioning, detect plants large mammals with with distinct spectral or or phenological traits. UAV imagery camera traps offer higher resolution monitoring monitoring smaller cryptic species. Remote also supports indirect methods, such as species species distribution modeling, to to infer occurrence that that are are difficult detect. Key challenges include technological, methodological operational limitations. Integrating multi-platform data, establishing shared benchmarks, broadening taxonomic coverage, supported by policy incentives farmer-friendly technologies, scaling promoting sustainable strategies reconcile conservation production.",
+    "link": "https://doi.org/10.19103/as.2027.0178.24",
+    "source": "Crossref + OpenAlex 关键词流",
+    "source_id": "crossref_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2027-02-23T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:27.765447+00:00",
+    "weight": 1.0,
+    "doi": "10.19103/as.2027.0178.24",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.19103/as.2027.0178.24",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "d4c424021494f6960ec90af767b1e5551c0ec1ca",
+    "title": "10年磨出一双看穿分子筛的“眼睛”",
+    "summary": "",
+    "link": "https://news.sciencenet.cn/htmlnews/2026/12/576523.shtm",
+    "source": "科学网",
+    "source_id": "sciencenet",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "news",
+    "published_at": "2026-12-24T08:24:30.860569+00:00",
+    "discovered_at": "2026-12-24T08:24:30.860569+00:00",
+    "weight": 1.0,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [
+        "分子筛"
+      ],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 35.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "evt:0c834b55e5fc22c1",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "文本过短"
+    }
+  },
+  {
+    "id": "972e52c4bcdd330572c1dc2962863307f75a0499",
+    "title": "光催化技术实现“永久化学品”彻底降...",
+    "summary": "",
+    "link": "https://news.sciencenet.cn/htmlnews/2026/12/576766.shtm",
+    "source": "科学网",
+    "source_id": "sciencenet",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "news",
+    "published_at": "2026-12-24T08:24:30.859418+00:00",
+    "discovered_at": "2026-12-24T08:24:30.859418+00:00",
+    "weight": 1.0,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "催化机理"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 35.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "item:972e52c4bcdd330572c1dc2962863307f75a0499",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "文本过短"
+    }
+  },
+  {
+    "id": "e74b37cde9813edcdd1c3e6b95f522cafbe5384a",
+    "title": "光催化技术实现“永久化学品”彻底降解",
+    "summary": "·",
+    "link": "http://news.sciencenet.cn/htmlnews/2026/12/576766.shtm",
+    "source": "科学网",
+    "source_id": "sciencenet",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "news",
+    "published_at": "2026-12-24T08:24:30.857836+00:00",
+    "discovered_at": "2026-12-24T08:24:30.857836+00:00",
+    "weight": 1.0,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "催化机理"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 35.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "item:e74b37cde9813edcdd1c3e6b95f522cafbe5384a",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "文本过短"
+    }
+  },
+  {
+    "id": "6951e469e66437bd747ae5dc4a952a9b6d7cc3ad",
+    "title": "破解紫杉醇合成“迷宫”",
+    "summary": "",
+    "link": "https://news.sciencenet.cn/htmlnews/2026/12/576529.shtm",
+    "source": "科学网",
+    "source_id": "sciencenet",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "news",
+    "published_at": "2026-12-24T08:24:30.857370+00:00",
+    "discovered_at": "2026-12-24T08:24:30.857370+00:00",
+    "weight": 1.0,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "合成与制备"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 35.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "item:6951e469e66437bd747ae5dc4a952a9b6d7cc3ad",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "文本过短"
+    }
+  },
+  {
+    "id": "d1519d8d95189bc07fa8f1aefcc264568790889c",
+    "title": "工业和信息化部关于印发《〈稀土管理条例〉设定的相关行政处罚事项裁量权基准表》的通知",
+    "summary": "",
+    "link": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_bdb7f75b810749e0915f1c12899f614b.html",
+    "source": "工业和信息化部",
+    "source_id": "miit",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "policy",
+    "published_at": "2026-12-24T08:24:30.456162+00:00",
+    "discovered_at": "2026-12-24T08:24:30.456162+00:00",
+    "weight": 1.6,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [
+        "稀土管理条例"
+      ],
+      "institutions": [
+        "工信部"
+      ],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 50.0,
+    "score": 53.7,
+    "selected": false,
+    "evidence_level": "policy_document",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "evt:8d3856943dfb79f0",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 88.0,
+        "mechanism": 35.0,
+        "transferability": 48.0
+      }
+    }
+  },
+  {
+    "id": "a95d0bcf56ff211a4877d6c6cea822b6f8ec3d40",
+    "title": "工业和信息化部关于印发《〈稀土管理条例〉设定的相关行政处罚事项裁量权基准表》的通知",
+    "summary": "",
+    "link": "http://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_bdb7f75b810749e0915f1c12899f614b.html",
+    "source": "工业和信息化部",
+    "source_id": "miit",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "policy",
+    "published_at": "2026-12-24T08:24:30.455533+00:00",
+    "discovered_at": "2026-12-24T08:24:30.455533+00:00",
+    "weight": 1.6,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [
+        "稀土管理条例"
+      ],
+      "institutions": [
+        "工信部"
+      ],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 50.0,
+    "score": 53.7,
+    "selected": false,
+    "evidence_level": "policy_document",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "evt:8d3856943dfb79f0",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 88.0,
+        "mechanism": 35.0,
+        "transferability": 48.0
+      }
+    }
+  },
+  {
+    "id": "70c48f2f1cb640f6639872ba315770b20d1b1329",
+    "title": "Nature Materials 报道无重稀土钕铁硼磁体矫顽力提升 38%",
+    "summary": "研究团队通过晶界扩散与晶场调控，在 NdFeB 烧结磁体中将矫顽力提升 38%，并减少 Dy 添加量，给出完整对照与误差棒，数据开源。DOI: 10.1038/s41563-026-09999-x",
+    "link": "https://www.nature.com/articles/s41563-026-09999-x",
+    "source": "Nature Materials",
+    "source_id": "nature_mater",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-24T05:56:34.371771+00:00",
+    "discovered_at": "2026-12-24T06:56:34.371858+00:00",
+    "weight": 1.5,
+    "doi": "10.1038/s41563-026-09999-x",
+    "entities": {
+      "elements": [
+        "Dy",
+        "Nd"
+      ],
+      "groups": [
+        "重稀土",
+        "关键稀土"
+      ],
+      "materials": [
+        "稀土永磁"
+      ],
+      "mechanisms": [
+        "4f 电子与晶场",
+        "缺陷与掺杂",
+        "界面与表面",
+        "合成与制备"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 100.0,
+    "score": 80.8,
+    "selected": true,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "38%是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.1038/s41563-026-09999-x",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 69.0,
+        "novelty": 82.0,
+        "evidence": 100.0,
+        "mechanism": 83.0,
+        "transferability": 65.0
+      }
+    }
+  },
+  {
+    "id": "806c4f9277f8ca4b43d1d033b2c290c2095b8f31",
+    "title": "中国稀土行业协会：12月24日稀土价格指数 254.4，氧化镝报价上行",
+    "summary": "中国稀土行业协会发布今日稀土价格指数与主要稀土产品价格，氧化镝、氧化铽报价上行，市场成交活跃。",
+    "link": "https://ac-rei.org.cn/article/price-20261224",
+    "source": "中国稀土行业协会",
+    "source_id": "china_rare_earth_assoc",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "industry",
+    "published_at": "2026-12-24T04:56:34.371771+00:00",
+    "discovered_at": "2026-12-24T06:56:34.372062+00:00",
+    "weight": 1.6,
+    "doi": "",
+    "entities": {
+      "elements": [
+        "Dy",
+        "Tb"
+      ],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 54.0,
+    "score": 44.2,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "evt:9cc884d5f77cee7f",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 40.0,
+        "mechanism": 35.0,
+        "transferability": 65.0
+      }
+    }
+  },
+  {
+    "id": "0ceaedfa060ac296b0d01f635f0a10805df9edfb",
+    "title": "无重稀土钕铁硼磁体晶界扩散新策略：矫顽力提升 38%",
+    "summary": "国内团队在 NdFeB 磁体晶界扩散方面取得进展，减少镝使用量并提升矫顽力，相关论文发表于 Nature Materials，待核查具体批次数据。",
+    "link": "https://news.sciencenet.cn/htmlnews/2026/12/999001.shtm",
+    "source": "科学网",
+    "source_id": "sciencenet",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "news",
+    "published_at": "2026-12-24T03:56:34.371771+00:00",
+    "discovered_at": "2026-12-24T06:56:34.371983+00:00",
+    "weight": 1.0,
+    "doi": "",
+    "entities": {
+      "elements": [
+        "Dy",
+        "Nd"
+      ],
+      "groups": [
+        "重稀土"
+      ],
+      "materials": [
+        "稀土永磁"
+      ],
+      "mechanisms": [
+        "缺陷与掺杂",
+        "界面与表面"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 98.0,
+    "score": 57.3,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": true,
+    "recommendation_reason": "38%是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "doi:10.1038/s41563-026-09999-x",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 57.0,
+        "novelty": 66.0,
+        "evidence": 45.0,
+        "mechanism": 59.0,
+        "transferability": 65.0
+      }
+    }
+  },
+  {
+    "id": "841b7ef713e9704e87b714b9bddf0ca069df532d",
+    "title": "工信部下达 2026 年第二批稀土开采与冶炼分离总量控制指标",
+    "summary": "工信部、自然资源部下达 2026 年第二批稀土开采、冶炼分离总量控制指标，要求企业按月录入国家稀土产品追溯信息系统。",
+    "link": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_001.html",
+    "source": "工业和信息化部",
+    "source_id": "miit",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "policy",
+    "published_at": "2026-12-24T01:56:34.371771+00:00",
+    "discovered_at": "2026-12-24T06:56:34.372017+00:00",
+    "weight": 1.6,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [
+        "总量调控指标"
+      ],
+      "institutions": [
+        "工信部"
+      ],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 50.0,
+    "score": 53.7,
+    "selected": false,
+    "evidence_level": "policy_document",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "evt:8d3856943dfb79f0",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 88.0,
+        "mechanism": 35.0,
+        "transferability": 48.0
+      }
+    }
+  },
+  {
+    "id": "faa54819d9c92e2f305b53077e51cd85d06125e0",
+    "title": "北方稀土发布关于稀土精矿交易价格的公告",
+    "summary": "北方稀土公告披露与关联方稀土精矿交易价格调整及季度采购安排，具体条款以公告原文为准。",
+    "link": "http://static.cninfo.com.cn/finalpage/2026-12-24/001.html",
+    "source": "巨潮资讯网",
+    "source_id": "cninfo",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "industry",
+    "published_at": "2026-12-24T00:56:34.371771+00:00",
+    "discovered_at": "2026-12-24T06:56:34.372083+00:00",
+    "weight": 0.9,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [
+        "稀土矿物"
+      ],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [
+        "北方稀土"
+      ],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 42.0,
+    "score": 43.7,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "evt:b249b637535d6447",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 50.0,
+        "evidence": 40.0,
+        "mechanism": 35.0,
+        "transferability": 48.0
+      }
+    }
+  },
+  {
+    "id": "13d53aa30c6c5bb3832471425f59b8872c6e5ad3",
+    "title": "巴西巴伊亚州成为新的稀土目的地",
+    "summary": "中国稀土行业协会发布：巴西巴伊亚州成为新的稀土目的地",
+    "link": "https://ac-rei.org.cn/article/88643e33-9c92-4ed4-a215-28f30f038812",
+    "source": "中国稀土行业协会",
+    "source_id": "china_rare_earth_assoc",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "policy",
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:26:17.177965+00:00",
+    "weight": 1.6,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 52.5,
+    "selected": false,
+    "evidence_level": "policy_document",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:13d53aa30c6c5bb3832471425f59b8872c6e5ad3",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 88.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "0c210d82f5d497b48199d6ea0058eaccee6dec12",
+    "title": "北方嘉轩稀土永磁电机新产品发布会成功举办",
+    "summary": "中国稀土行业协会发布：北方嘉轩稀土永磁电机新产品发布会成功举办",
+    "link": "https://ac-rei.org.cn/article/2477b613-de62-4bad-bbe1-2eab9bf69f98",
+    "source": "中国稀土行业协会",
+    "source_id": "china_rare_earth_assoc",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "policy",
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:26:17.176240+00:00",
+    "weight": 1.6,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [
+        "稀土永磁"
+      ],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 41.0,
+    "score": 54.5,
+    "selected": false,
+    "evidence_level": "policy_document",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "evt:689d06a972db2751",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 50.0,
+        "evidence": 88.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "54e1d672af88ad6642bc26cbdc42d9c9d99dfda5",
+    "title": "MIIT issues second batch of 2026 rare earth mining and separation quotas",
+    "summary": "China's MIIT and MNR released the second batch of 2026 rare earth mining and separation quotas, with monthly traceability reporting.",
+    "link": "https://www.miit.gov.cn/english/001.html",
+    "source": "工业和信息化部英文",
+    "source_id": "miit_en",
+    "region": "overseas",
+    "lang": "en",
+    "category": "policy",
+    "published_at": "2026-12-23T22:56:34.371771+00:00",
+    "discovered_at": "2026-12-24T06:56:34.372041+00:00",
+    "weight": 1.2,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [
+        "总量调控指标"
+      ],
+      "institutions": [
+        "工信部"
+      ],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 50.0,
+    "score": 53.7,
+    "selected": false,
+    "evidence_level": "policy_document",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "evt:e36af97c315988a6",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 88.0,
+        "mechanism": 35.0,
+        "transferability": 48.0
+      }
+    }
+  },
+  {
+    "id": "3a7e7bfd54977abb3830ff963949b3eec6f69fc6",
+    "title": "CeO2 基无钒脱硝催化剂在 300℃ 实现 95% NOx 转化率",
+    "summary": "铈基复合氧化物催化剂在宽温窗内表现出优异抗硫中毒能力，给出 100 小时稳定性测试与表征证据。",
+    "link": "https://pubs.acs.org/doi/10.1021/jacs.6c99999",
+    "source": "JACS",
+    "source_id": "crossref",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-23T18:56:34.371771+00:00",
+    "discovered_at": "2026-12-24T06:56:34.372104+00:00",
+    "weight": 1.3,
+    "doi": "10.1021/jacs.6c99999",
+    "entities": {
+      "elements": [
+        "Ce"
+      ],
+      "groups": [],
+      "materials": [
+        "稀土催化"
+      ],
+      "mechanisms": [
+        "催化机理",
+        "表征方法"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 78.0,
+    "score": 70.5,
+    "selected": true,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "300℃、95%是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.1021/jacs.6c99999",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 69.0,
+        "novelty": 66.0,
+        "evidence": 95.0,
+        "mechanism": 59.0,
+        "transferability": 50.0
+      }
+    }
+  },
+  {
+    "id": "d92f4eb8e3fe303af18f95584e8ee0ce1e6559a3",
+    "title": "Small polaron challenges in first-principles diagrammatic Monte Carlo",
+    "summary": "Diagrammatic Monte Carlo for first-principles electron-phonon Hamiltonians (FEP-DMC), introduced by Luo et al., in principle gives access to numerically exact polaron ground states. Its efficiency depends on the reference state of the diagrammatic expansion and the sampled projection amplitude. Here, we derive a sum rule for the imaginary-time evolution of sampled projection amplitudes. For the connected projection amplitude sampled in conventional DMC and a reduced ensemble sampled in FEP-DMC, the rule prescribes that the estimator must pass below the ground-state energy before it can converge. We showcase this on strongly coupled hole polarons in LiF and NaCl. For the hole polaron in LiF the average sign in the bare frame expansion decays before this undershoot is fully resolved. We introduce D2-DMC, which expands around a displaced phonon vacuum and can absorb the classical lattice response into the reference. The method remains exact in the infinite imaginary-time limit and alleviates the sign problem for the strongly coupled systems studied here. D2-DMC yields a binding energy of $-1.94(1)$ eV for the hole polaron in LiF, agreeing with recent variational and perturbative results and $0.32$ eV above the published FEP-DMC energy. For the hole polaron in NaCl we find a binding energy of $-0.61(1)$ eV and, in the intermediate coupling regime, we find a binding energy of $-0.39(2)$ eV for the electron polaron in LiF, which is in agreement with the FEP-DMC value.",
+    "link": "http://arxiv.org/abs/2612.39730v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T18:49:33+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926014+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "item:d92f4eb8e3fe303af18f95584e8ee0ce1e6559a3",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "b2a1b24a2780b3f16ee40c5cae13fda5fb4b5d60",
+    "title": "Understanding Raman spectra from zone-folding: chalcopyrite and CuAu phases of CuInSe$_2$ and CuInS$_2$",
+    "summary": "Thin films of the photovoltaic absorbers CuInSe$_2$ and CuInS$_2$ may contain domains of the metastable CuAu (CA) cation ordering alongside the stable chalcopyrite (CH) structure. Raman spectroscopy distinguishes the two phases by their dominant, totally symmetric $A_1$ modes, measured at 173 (CH) and 183 cm$^{-1}$ (CA) in CuInSe$_2$ and at 290 and 305 cm$^{-1}$ in CuInS$_2$. [Álvarez-García et al., Phys. Rev. B 71, 054303 (2005)]. We show that this frequency difference is inherited from the phonon dispersions of the zinc-blende parents ZnSe and ZnS. The $A_1$ modes are folded zone-boundary phonons in which only the anions move: the $X_z$ mode in CA and the $W$ mode in CH. Ab initio calculations with the HSE06 hybrid functional, performed for the ternary compounds and their parents in identical supercells, reproduce the measured $A_1$ frequencies to within 5~cm$^{-1}$ and show that each $A_1$ mode projects 100\\% onto its parent mode. The parent thus sets the order of the two lines and the approximate size of their separation. By interpolating masses, force constants, and Raman tensors separately between parent and ternary compound, we show that the folded modes owe their large Raman intensity mainly to the change in the atomic Raman tensors of the anions. Calculations for CuGaSe$_2$ and CuGaS$_2$, the gallium end members of the Cu(In,Ga)(Se,S)$_2$ absorber alloys, confirm this picture and predict larger CH--CA separations of 16 and 26~cm$^{-1}$. An interactive viewer lets the reader follow the spectra from parent to ternary compound and from indium to gallium. The analysis can be extended to other ordered ternary semiconductors derived from zinc-blende or wurtzite parents.",
+    "link": "http://arxiv.org/abs/2612.39718v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T18:44:38+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926185+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "表征方法"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 29.0,
+    "score": 50.1,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:b2a1b24a2780b3f16ee40c5cae13fda5fb4b5d60",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 48.0,
+        "evidence": 65.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "667a272cf0250ccc05591a7d529ac555f89d026b",
+    "title": "Surface spin currents and the magnetoelectric effect",
+    "summary": "A generalization of the spin current model of the polarization formation due to the spin current is suggested. The generalization appears via account of additional relativistic effects. One term appears in addition to combination of two factors $P^μ =\\fracγ{c}\\varepsilon^{μαβ}J^{αβ}$, where $P^μ$ is the electric polarization vector, $J^{αβ}$ is the spin current second rank tensor, $γ$ is the gyromagnetic ratio, $\\varepsilon^{μαβ}$ is the Levi-Civita symbol, $c$ is the speed of light. Novel term is related to the concentration (particle number density) gradient of the magnetic ions. Additional contribution appears for two regimes: 1) near the surface or the large defects with absence of magnetic ions, for the static regime; and 2) in the volume at the longitudinal phonon propagation, for the dynamical regime. This mechanism can give the electric polarization or spin current. Hence, it forms surface spin currents or spin currents going on the circle mesoscopic defects.",
+    "link": "http://arxiv.org/abs/2612.39711v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T18:39:05+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926257+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "界面与表面"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 35.0,
+    "score": 50.1,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:667a272cf0250ccc05591a7d529ac555f89d026b",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 48.0,
+        "evidence": 65.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "64708d8346569e86e63d55b7bda3514b378ac25a",
+    "title": "Navigating the Diffraction Efficiency vs. Damage Resistance Trade-off in Hybrid Pulse Compression Gratings using Machine Learning",
+    "summary": "Compression gratings are a critical bottleneck in high-power ultrafast laser systems, as their diffraction efficiency (DE), spectral bandwidth, and laser-induced damage threshold (LIDT) directly limit the achievable peak power. Hybrid compression gratings offer the potential to combine the broad spectral bandwidth of metallic gratings with the high damage resistance of multilayer dielectric gratings. We apply a novel optimization framework for grating geometry that directly considers both DE and laser damage resistance. By combining rigorous coupled-wave analysis (RCWA), finite-difference time-domain (FDTD) simulations incorporating electron dynamics, and Bayesian optimization, we investigate two hybrid grating architectures at 800 nm. The optimization reveals a Pareto trade-off between DE and laser damage resistance. For the Xu architecture, the optimized design achieves a 38% improvement in LIDT, whereas for the Guan architecture, the high-efficiency bandwidth is increased by 27% without sacrificing LIDT. These findings reveal material-dependent optimization pathways and provide physics-informed design guidelines for developing broadband, damage-resistant compression gratings for next-generation high-power ultrafast laser systems.",
+    "link": "http://arxiv.org/abs/2612.39695v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T18:32:51+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926316+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "item:64708d8346569e86e63d55b7bda3514b378ac25a",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "c09aa6890f04f702265b7f4eb43726e37813d061",
+    "title": "Twisted superlattices beyond homobilayers: Classification, energetic and geometric band flattening, and candidate materials",
+    "summary": "Engineering flat bands by hybridizing electronic pockets through the stacking and twisting of two-dimensional materials has seen remarkable progress in recent years. Thus far, the main focus has been on small twist angles and stacks of either identical materials or materials with the same symmetries and very similar band structures, most notably twisted multi-layer graphene or twisted transition metal dichalcogenides. Driven by the remarkably large space of possibilities, we here systematically study the opportunities provided by moiré superlattices of two different materials, with in general different band structures, symmetry groups, and lattice constants, also allowing for twist angles of arbitrary size. We start with a general classification of regions in parameter space with an asymptotically crystalline band structure description and show that they all fall into a finite number of classes based on the structure of the underlying continuum model. We distinguish two different mechanisms of band flattening -- energetic and geometric. The latter is universally determined by the geometry of the lattice and the high-symmetry momentum points with active bands. In contrast, the former is less universal as it depends on energetic details and can be reached by tuning a gate voltage or twist angle to \"magic\" values. We demonstrate that the geometric band flattening is reproduced in tight-binding models, even when lattice relaxation is included, and prove that it can be accompanied by non-trivial quantum geometry and topology. Finally, we identify multiple candidate material combinations, using systematic database screenings and large-scale first principles calculations. We hope that our work will set the stage for future experiments exploring the rich physics of these exotic flat-band moiré systems.",
+    "link": "http://arxiv.org/abs/2612.39666v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T18:20:03+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926369+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "item:c09aa6890f04f702265b7f4eb43726e37813d061",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "84c75308490ed1349d82d0cb6115d5dcf3133f53",
+    "title": "A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications",
+    "summary": "Reliable reference electrodes (REs) are essential for accurate electrochemical measurements in extreme environments, including space missions, polar regions, and cryogenic systems. The electrolyte in conventional aqueous reference electrodes typically freezes under these conditions, rendering them unusable. To address this gap, we report on the development and validation of a custom Ag/AgCl | 5.49 M LiCl reference electrode designed to operate between $-40^\\circ\\mathrm{C}$ (233 K) and $+80^\\circ\\mathrm{C}$ (353 K). This reference electrode demonstrated stable and reproducible performance during cyclic voltammetry of the ferrocyanide/ferricyanide ($\\mathrm{Fe(CN)_6^{3-/4-}}$) redox couple across the full temperature range. The reference potential of this RE was established through Nernstian calculations and measurements against the reversible hydrogen electrode (RHE), including liquid junction potential correction, and showed remarkable agreement between theoretical (0.155 V vs. standard hydrogen electrode, SHE) and experimental (0.152 V vs. SHE) values. The pH-dependent open circuit potential (OCP) measurements showed an ideal Nernstian response of $\\sim$60 mV/pH. This work introduces the Ag/AgCl | 5.49 M LiCl system as a new reference electrode standard for electrochemical applications in space missions to water worlds, including the Moon, Mars, Europa, Enceladus, and other ocean worlds, as well as in cryogenic systems and harsh terrestrial environments where conventional systems fail.",
+    "link": "http://arxiv.org/abs/2612.39644v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T18:08:15+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926419+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [
+        "标准与合规"
+      ],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 37.0,
+    "score": 58.0,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "233K、353K是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:84c75308490ed1349d82d0cb6115d5dcf3133f53",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 90.0,
+        "novelty": 40.0,
+        "evidence": 65.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "c34553d5a468b3ba07373a8a32d0f3f2cbc715df",
+    "title": "Disorder-driven emergence of spin glass states in ZnFe$_{2}$O$_{4}$ particles",
+    "summary": "Magnetic ordering in ZnFe$_{2}$O$_{4}$ plays a crucial role in its physical properties, such as intrinsic magnetic moment and transition temperature. Microcrystalline ZnFe$_{2}$O$_{4}$ exhibits antiferromagnetic ordering, while in the nanocrystalline counterpart this order is disturbed, resulting in enhanced magnetic moment and a shift in the transition temperature. The nanocrystalline sample also shows glassy characteristics, which are absent in the microcrystalline form. \\textit{H}/\\textit{T} scaling analysis of the hysteresis and the frequency dependence observed in the ac susceptibility measurements confirm spin glass behaviour rather than a superparamagnetic origin. In-field and zero-field M{ö}ssbauer spectroscopy studies corroborate the presence of spin canting and allow estimation of the cation distribution, which is linked to the emergence of spin-glass-like behaviour. While residual superparamagnetism cannot be completely excluded from the zero-field M{ö}ssbauer spectra, the overall magnetic dynamics are dominated by spin glass characteristics.",
+    "link": "http://arxiv.org/abs/2612.39641v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T18:07:22+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926465+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "表征方法"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 29.0,
+    "score": 50.1,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:c34553d5a468b3ba07373a8a32d0f3f2cbc715df",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 48.0,
+        "evidence": 65.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "b8e46f84bcc506366c7566d769d5ca81a29288f9",
+    "title": "Nucleation-Layer-Free Polycrystalline Diamond Membranes for High-Quality Heterointegration",
+    "summary": "Heterogeneous integration of polycrystalline diamond (PCD) is limited by the fine-grained, defect-rich nucleation layer at the film-substrate interface. This study examines how progressive etching of the nucleation side of freestanding PCD membranes (PCDms) affects the grain structure exposed for bonding and the electrical properties of the resulting heterointerfaces. Boron-doped PCDms are released from their growth substrates and inverted to provide direct access to the nucleation side. Plasma etching progressively exposes larger cross sections of the diamond grains and reduces the relative contribution of sp^2-bonded carbon. After 5 min of etching, the mean lateral grain size reaches approximately 1.16 um, comparable to that at the growth surface. Despite the reduction in membrane thickness, the sheet resistance remains comparable to that of the unetched control, while the Ti/Au contact resistance decreases by nearly half. As a proof of concept, Si/PCDm heterojunctions fabricated on PCDms etched for 5 min exhibit higher current magnitudes at negative bias and weaker frequency dispersion in capacitance than those formed on unetched membranes. This PCDm-based approach decouples diamond nucleation from heterointerface formation, providing a practical route toward high-quality heterointegration of polycrystalline diamond for advanced electronic applications.",
+    "link": "http://arxiv.org/abs/2612.39621v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T17:57:46+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926511+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "缺陷与掺杂",
+        "界面与表面"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 42.0,
+    "score": 53.5,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:b8e46f84bcc506366c7566d769d5ca81a29288f9",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 56.0,
+        "evidence": 65.0,
+        "mechanism": 59.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "0b2608f4af1a25e76b02ae228cb0e99befaeb080",
+    "title": "Step-strain relaxation by thermal avalanches in a mesoscale model of an amorphous solid and the Kovacs effect",
+    "summary": "We study stress relaxation in an elastoplastic model of an amorphous solid under mechanical deformations by shear strain. We find that under a change of the strain loading, the stress response can exhibit non-monotonic behavior, familiar from the Kovacs effect for the volume relaxation of polymer melts under variation of temperature. We formulate a mean-field version of our elastoplastic plastic model that reproduces key features of the stress relaxation and carry out a detailed theoretical analysis. The change of the control variable of the Kovacs protocol from temperature to mechanical deformation introduces a subtle dynamics between the triggering of plastic events by thermal avalanches and the alteration of local loading conditions that accompany them. These findings implicate the tensorial aspect of the loading as a key ingredient of the relaxation process. Our analysis of the mean-field model demonstrates how the stress relaxation and alteration of loading conditions change the microstructure of the material, thereby encoding a memory of the deformation history. We show how the microstructure in turn shapes the stress response, thereby making it possible to infer some structural properties from the bulk response. The co-evolution of local loading conditions and plastic activity bears features that are characteristic of the notion of directed aging, introduced recently.",
+    "link": "http://arxiv.org/abs/2612.39561v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T17:24:43+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926555+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [
+        "高分子"
+      ],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 29.0,
+    "score": 48.8,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "evt:736d59e66e132842",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 50.0,
+        "evidence": 65.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "7a9160357af6c645ebf58fa1e7486153d0dec166",
+    "title": "Voltage tuning, miscibility and mechanical stability of 3d transition-metal-substituted LiNiPO$_4$ cathodes from first principles",
+    "summary": "Olivine LiNiPO$_4$ could store about 850 Wh kg$^{-1}$, the highest of the phosphate olivines, because its Ni$^{2+}$/Ni$^{3+}$ redox couple lies near 5.1 V. This voltage is above the oxidation limit of common carbonate electrolytes, so the Ni capacity cannot be used in practice. Replacing part of the Ni with another transition metal can lower the voltage, but it can also cost capacity, raise the mixing energy or weaken the lattice. In this study, we compare nine 3d substituents (Sc-Zn) in ordered LiNi$_{1-x}$M$_x$PO$_4$ cells at substitution fractions $x$ = 0.25-1, using density-functional theory with linear-response Hubbard corrections. For each composition, we compute the average voltage, theoretical specific energy, mixing energy, delithiation strain and elastic stability. Fe gives the best balance. At $x$ = 0.50, it lowers the average voltage from 5.10 to 4.42 V and keeps one Li per formula unit. Assuming all the Li is extracted, it stores 744 Wh kg$^{-1}$, 17% more than LiFePO$_4$ computed the same way. Its mixing energy is about half that of Mn or Cr. V lowers the voltage further only if V$^{2+}$ survives synthesis, the Li vacancies that compensate Sc$^{3+}$ and Ti$^{3+}$ cut the capacity, and Cr- and Cu-rich cells are elastically unstable. Screening substituents on voltage, capacity, mixing and elastic stability, rather than on voltage alone, shows which are worth synthesizing.",
+    "link": "http://arxiv.org/abs/2612.39559v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T17:23:18+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926601+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [
+        "Sc"
+      ],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "合成与制备"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 42.0,
+    "score": 54.6,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "17%是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "evt:7cfbe1a4a4042670",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 57.0,
+        "novelty": 48.0,
+        "evidence": 65.0,
+        "mechanism": 47.0,
+        "transferability": 50.0
+      }
+    }
+  },
+  {
+    "id": "d3d531bba4cc8bb69e92a9cf4d463b96941a438a",
+    "title": "Wilson Loops of the Paramagnetic Velocity in Density Functional Theory",
+    "summary": "We show that real-space topology enters the exchange-correlation (xc) energy in current-density functional theory. We prove that the density and the complete family of Wilson loops determine the paramagnetic current up to gauge, establishing an exact gauge-invariant representation of the xc functional on both simply and multiply connected domains. On the punctured plane we compare two states with matched particle densities and identical zero vorticity but opposite loop phases. Fock exchange is lower at half flux than at zero flux. In a two-electron ring, correlation more than offsets the decrease in exchange, making the xc energy higher at half flux than at zero flux. For the Aharonov-Bohm gas we fit the exchange excess using the asymptotic Wilson loop. A gauge-invariant meta-generalized-gradient approximation retains an imprint of the loop phase in its kinetic-energy density and improves on local approximations. In simply connected systems such as Hooke's atom, vorticity fixes every loop phase. Yet the difficulty of computing vorticity reliably led Zhu and Trickey [J. Chem. Phys. 125, 094317 (2006)] to call for a gauge-invariant alternative. Motivated by the vorticity-squared correction of the local-vorticity approximation, we construct, as a proof of concept, an expression involving Wilson loops in place of vorticity. We thereby achieve self-consistency without evaluating vorticity or imposing a low-density cutoff.",
+    "link": "http://arxiv.org/abs/2612.39552v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T17:21:39+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926649+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "item:d3d531bba4cc8bb69e92a9cf4d463b96941a438a",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "36848d12651f070f21bcdfd2ee8c1dd5b4deb2dd",
+    "title": "A relativistic origin of chirality",
+    "summary": "Chirality is a fundamental concept and plays a central role in physics, chemistry and biology. In crystals, chirality is commonly associated with the spatial arrangement of atoms or magnetic moments. Here we show that chirality can also have a relativistic origin. Spin--orbit coupling, a relativistic interaction with no intrinsic handedness, can induce electronic chirality in a collinear magnet whose crystal structure and spin configuration are both achiral. This seemingly counterintuitive phenomenon arises because spin--orbit coupling ties the spin orientation to the crystal lattice, thereby breaking the symmetries that would otherwise forbid chirality. We identify 27 collinear spin point groups that permit relativistic chirality and divide them into ten classes according to its dependence on angular and spin--orbit coupling. To quantify this effect, we introduce a new and easily computable quantity based on the spin magnetization density. Our first-principles calculations reveal intrinsic relativistic chirality in the collinear antiferromagnet CaFeO\\(_2\\) and show that rotating the magnetization can reverse the chirality in the ferromagnet PtMnSb. Both the emergence and reversal of relativistic chirality are predicted to be experimentally detectable through natural optical activity. Beyond these two materials, high-throughput screening of materials databases identifies more than 400 candidates for relativistic chirality. Our work establishes a relativistic mechanism for the emergence of chirality and reveals a direct link between chirality and spin orientation, opening a general route to the magnetic control of chirality.",
+    "link": "http://arxiv.org/abs/2612.39542v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T17:16:35+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926691+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 46.8,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:36848d12651f070f21bcdfd2ee8c1dd5b4deb2dd",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 65.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "e2742e55cc375dd421b6f9e593040372e058b1cd",
+    "title": "Polarization and stacking control chiral phonons in the van der Waals ferroelectric NbOCl$_2$",
+    "summary": "Bulk NbOCl$_2$ is a polar and chiral van der Waals ferroelectric whose handedness is selected by its in-plane polarization, and which coexists at room temperature with a centrosymmetric antipolar phase. How this chirality is expressed in the angular momentum of its phonons, and what controls it, remain open. We use first-principles harmonic lattice dynamics with two exchange-correlation and dispersion schemes to calculate this angular momentum along the polar axis. We find that (i) at the midpoint of the polar line it requires the coupling between layers, since it vanishes when the interlayer force constants are removed, and a constrained 3% compression of the stack increases its three low-frequency sums by 50-70%; (ii) its sign follows the product of two independent binary structural variables, the polarization and the stacking sense of the Nb-Nb pairs, while a four-layer cell mixing both senses lies only 0.06-0.07 meV per formula unit above the uniform stack and is polar but, in its ideal symmetry, achiral; (iii) the sums over groups of branches separated by gaps, $\\sim10^{-2}\\hbar$, are the first-order response of a nonchiral lattice to the inversion-odd part of the force constants and agree between the two schemes at the midpoint, whereas single modes carry on average a few percent of the capacity of those groups, near $\\hbar$, and reach a few tenths of $\\hbar$ only near crossings ($0.34\\hbar$ at a commensurate point); (iv) the angular momentum redistributed across the gap at 200 cm$^{-1}$ is approximately proportional to the polarization along the sampled path; and (v) in the antipolar phase it is hidden, and the double chain with the handedness of the polar crystal carries sums of only 9-25% of the polar ones, with the opposite sign below 200 cm$^{-1}$. In a linear superposition model this is consistent with a substantial contribution induced on each polar unit by its neighbors.",
+    "link": "http://arxiv.org/abs/2612.39506v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T16:59:57+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926733+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [
+        "标准与合规"
+      ],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 37.0,
+    "score": 55.8,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "3%、70%是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:e2742e55cc375dd421b6f9e593040372e058b1cd",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 81.0,
+        "novelty": 40.0,
+        "evidence": 65.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "316130157190b05085faffbd93cc8925d64fa34b",
+    "title": "Material parameters governing flux expulsion in niobium SRF cavities: Insights from a low RRR cavity",
+    "summary": "Superconducting radio-frequency (SRF) cavities are critical components of particle accelerators whose performance relies, in part, on their ability to expel magnetic flux during the superconducting transition. Flux expulsion can be enhanced through high-temperature annealing, although the required temperature depends on the material. In this study, we investigate a cavity with a low residual resistance ratio (RRR), whose poor flux expulsion persists after 1000 $^{\\circ}$C annealing, a treatment shown to improve expulsion in high RRR niobium. By coupling RF measurements with materials characterization performed on samples made from the same sheet, we identify material parameters governing flux expulsion and their relevance to SRF-grade material. We find that a decrease in $Δκ$ pinning correlates with the decrease in strain and misorientation in the lattice as the crystal orientation shifts toward {111} and grain growth intensifies. Through these changes in material parameters, we find that 1200 $^{\\circ}$C annealing our low RRR cavity enables full expulsion alongside a decrease in residual resistance, while maintaining its low BCS resistance, and without compromising its mechanical strength. We use these correlations to develop a diagnostic for a material's flux expulsion efficiency by measuring the preferred crystalline orientation and dominant pinning mechanisms. These results extend beyond low RRR niobium, as the identified parameters could inform vendor specifications, enable evaluation of unfamiliar material batches, and guide heat treatments to improve flux expulsion in existing cavities.",
+    "link": "http://arxiv.org/abs/2612.39495v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T16:53:39+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926775+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "表征方法"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 35.0,
+    "score": 50.1,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:316130157190b05085faffbd93cc8925d64fa34b",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 48.0,
+        "evidence": 65.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "271b7e862da36b6661a139004d18893bf9f4dd8b",
+    "title": "Predictive Design of Chirality through Fluid Flow Induced Fiber Twisting",
+    "summary": "Chiral materials with strong chiroptical and electronic responses are of considerable interest for applications in sensing, spintronics, photonics, quantum technologies, and asymmetric catalysis. Meniscus-guided deposition, a scalable coating process, produces chiral fiber assemblies across biological, polymer, and nanocrystal systems and has yielded exceptionally strong chiroptical responses in nanocrystal films, but no unifying theory explains how the chirality emerges, which limits rational design. Here, we develop a predictive model for controlling chirality formation during the meniscus- guided deposition of fibrous magic-size clusters. We establish a quantitative relationship linking the geometric chirality of the deposited film to fiber orientation, fluid vorticity, and deposition rate. The model is first validated against a previously established deposition process and is then used to design a modified blade-coating geometry that produces uniform homochiral domains as large as 70 mm2, a record for bottom-up approaches, with g-factors up to 0.15. Because the underlying physical principles are general, we expect the framework to extend to a broad class of energetically degenerate chromophore systems composed of fiber-like building blocks or assemblies, providing a pathway toward the predictive and scalable manufacturing of highly chiral materials.",
+    "link": "http://arxiv.org/abs/2612.39421v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T16:09:25+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926816+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [
+        "高分子"
+      ],
+      "mechanisms": [
+        "催化机理"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 36.0,
+    "score": 52.1,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "evt:736d59e66e132842",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 58.0,
+        "evidence": 65.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "38a4afe5cf636e62d8df15d0315021d730f7fb2b",
+    "title": "北方稀土关于控股股东增持公司股份计划的公告",
+    "summary": "北方<em>稀土</em> (600111) 公告：北方稀土关于控股股东增持公司股份计划的公告",
+    "link": "http://static.cninfo.com.cn/finalpage/2026-12-24/1225740194.PDF",
+    "source": "巨潮资讯网公告",
+    "source_id": "cninfo",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "industry",
+    "published_at": "2026-12-23T16:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:30.998729+00:00",
+    "weight": 0.9,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [
+        "北方稀土"
+      ],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 35.0,
+    "score": 41.7,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "evt:fa37970796f8a7da",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 40.0,
+        "mechanism": 35.0,
+        "transferability": 48.0
+      }
+    }
+  },
+  {
+    "id": "96109cd7c5eb31d011a911ef9e2d8656840009c2",
+    "title": "Toward autonomous curation of large-scale thermoelectric plot data",
+    "summary": "Reliable machine learning and data-driven discovery of thermoelectric materials need large amounts of experimental data. In thermoelectrics, much of this data is locked in plots in papers, and digitizing them by hand is prone to error and cannot keep pace with the growing literature. Here we show for the first time, using 50 literature-style figures redrawn from real experimental data, that language models can extract thermoelectric plot data with high accuracy. Closed models are more accurate than open models when queried directly, but the gap largely disappears when the models are equipped with basic coding capabilities to read and measure the images. The best closed and open models accurately extract more than 98% of the symbols with few made-up values, and their performance carries over to six original, unpublished figures. To keep autonomous extraction checkable, we also propose the PixTrace provenance protocol, in which the agent records where in the image each value was read, together with the locations of supporting evidence. On the test figures, keeping this additional provenance record does not negatively impact the agent's extraction accuracy. Together, these results show that accurate, checkable and affordable plot extraction at large scale is possible today. Linked to the corresponding sample information in the text of each paper, the extracted plot data provides a key missing piece of a comprehensive experimental thermoelectric database that can accelerate the design of thermoelectric materials.",
+    "link": "http://arxiv.org/abs/2612.39387v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T15:50:14+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926852+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "item:96109cd7c5eb31d011a911ef9e2d8656840009c2",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "1a7bd073404c83659609424058c7ee2c205cc3fa",
+    "title": "A connectivity-aware multiscale framework for thermal design of TPMS lattice structures",
+    "summary": "Structural analysis and design with triply periodic minimal surface (TPMS) metamaterials require closed-form effective properties of the unit cell. Published expressions, however, cover only a few types and a single parent material, are assessed by fitting metrics alone, and do not ensure that together they describe a valid cubic material. This work proposes a unified homogenization framework based on finite element analysis (FEA), which consists of geometric pre-processing, homogenization processing, and formulation post-processing, each of which ends with explicit acceptance criteria. Its voxel-based homogenization refines the grid of each case until the relative density, the cubic symmetry, and the grid convergence are verified. Applied to 26 cubic sheet-based TPMS types over the whole density range and for five Poisson's ratios of the parent material, it yields a database of 2,600 homogenized cases. Closed-form formulas of the Young's modulus, shear modulus, and Poisson's ratio are then derived as functions of both the relative density and the Poisson's ratio of the parent material. Their coefficients are obtained by linear and constrained least squares, and their forms are selected automatically, so that every formula reproduces the fully solid limit, remains below the Voigt bound, increases with the density, and keeps the stiffness positive definite. The bulk modulus, the Zener anisotropy index, and the full stiffness matrix follow from the exact cubic relations. The FEA data agree with the most comprehensive published catalog within 1.8\\% on average, and the formulas reproduce them with mean errors below 0.7\\%, including the derived properties. Finally, the 26 types are compared in terms of stiffness, density scaling, sensitivity to the parent material, and orientational behavior.",
+    "link": "http://arxiv.org/abs/2612.39349v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T15:29:48+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926880+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "界面与表面"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 29.0,
+    "score": 50.1,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:1a7bd073404c83659609424058c7ee2c205cc3fa",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 48.0,
+        "evidence": 65.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "18a6aaaf52877be5603721d7d5801c33d011486b",
+    "title": "A unified homogenization framework for cubic-symmetric bio-inspired triply periodic minimal surface (TPMS) metamaterials",
+    "summary": "Structural analysis and design with triply periodic minimal surface (TPMS) metamaterials require closed-form effective properties of the unit cell. Published expressions, however, cover only a few types and a single parent material, are assessed by fitting metrics alone, and do not ensure that together they describe a valid cubic material. This work proposes a unified homogenization framework based on finite element analysis (FEA), which consists of geometric pre-processing, homogenization processing, and formulation post-processing, each of which ends with explicit acceptance criteria. Its voxel-based homogenization refines the grid of each case until the relative density, the cubic symmetry, and the grid convergence are verified. Applied to 26 cubic sheet-based TPMS types over the whole density range and for five Poisson's ratios of the parent material, it yields a public database of 2,600 homogenized cases. Closed-form formulas of the Young's modulus, shear modulus, and Poisson's ratio are then derived as functions of both the relative density and the Poisson's ratio of the parent material. Their coefficients are obtained by linear and constrained least squares, and their forms are selected automatically, so that every formula reproduces the fully solid limit, remains below the Voigt bound, increases with the density, and keeps the stiffness positive definite. The bulk modulus, the Zener anisotropy index, and the full stiffness matrix follow from the exact cubic relations. The FEA data agree with the most comprehensive published catalog within 1.8\\% on average, and the formulas reproduce them with mean errors below 0.7\\%, including the derived properties. Finally, the 26 types are compared in terms of stiffness, density scaling, sensitivity to the parent material, and orientational behavior.",
+    "link": "http://arxiv.org/abs/2612.39340v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T15:23:32+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926908+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "界面与表面"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 29.0,
+    "score": 50.1,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:18a6aaaf52877be5603721d7d5801c33d011486b",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 48.0,
+        "evidence": 65.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "91f6372baf0523c5226b7fe554ee5253e05345df",
+    "title": "Confined spin-kink spectra in quasi-one-dimensional antiferromagnets SrCo$_{2}$V$_{2}$O$_{8}$ and BaCo$_{2}$V$_{2}$O$_{8}$",
+    "summary": "Confined spin kinks in quasi-one-dimensional (1D) antiferromagnets enable the study of emergent symmetries, most prominently the integrable $E_8$ quantum field theory. However, it remains unclear to what extent sharp spectral modes in real materials arise from integrable $E_8$ physics or are shaped by microscopic non-integrable confined spin kinks. Using a projected two-domain-wall description, we analytically calculate transverse dynamical structure factors and compare them with measured neutron-scattering spectra for SrCo$_{2}$V$_{2}$O$_{8}$ and BaCo$_{2}$V$_{2}$O$_{8}$. The calculation microscopically accounts for the mixing of confined spin-kink configurations, capturing measured peak positions, line shapes, and scaling relations with good overall agreement for both compounds. Although the resulting sharp modes show an $E_8$-like mass hierarchy over a finite magnetic-field window, linking them to $E_8$ quantum field theory requires full agreement beyond selected mass ratios, spectral weights, dispersions, and scaling behavior. Our projected framework provides decisive spin configurations for these comparisons, with extensions incorporating the omitted higher domain-wall sectors are needed to interpret $E_8$-like spectra beyond the integrable limit.",
+    "link": "http://arxiv.org/abs/2612.39296v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T15:11:15+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926934+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "item:91f6372baf0523c5226b7fe554ee5253e05345df",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "90b08a66e7b96a99ae7135a0f33c262faf828f08",
+    "title": "A zoned non-stationary cross-correlated random field for stochastic phase-field fracture of surface-weakened brittle materials",
+    "summary": "Stationary random fields commonly used in stochastic phase-field fracture models cannot represent the depth-dependent material statistics associated with surface damage in brittle solids. This work extends the stochastic phase-field cohesive zone model by introducing a zoned, non-stationary, cross-correlated random field for tensile strength and fracture energy. Partition-of-unity weight functions are used to interpolate the statistical parameters in log space, allowing the marginal distributions to vary continuously with depth while preserving the stationary correlation structure of the underlying standardized Gaussian fields. The formulation enables surface weakening to be characterized independently of the loading-induced stress gradient and retains the original Karhunen-Loève basis without requiring a mesh conforming to the zone boundaries. Three-point bending experiments and Monte Carlo simulations are conducted on aluminum nitride ceramics and aluminosilicate glass. The predicted flexural strength distributions and Weibull parameters agree well with the experimental results for both materials. For glass, incorporating surface weakening while keeping the core statistics fixed brings the predicted mean and standard deviation of flexural strength closer to the measured values. The model also captures the variability in crack initiation locations around midspan and qualitatively reproduces the observed crack deflection in glass.",
+    "link": "http://arxiv.org/abs/2612.39246v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T14:51:31+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926962+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "界面与表面"
+      ],
+      "policies": [
+        "标准与合规"
+      ],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 44.0,
+    "score": 50.1,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:90b08a66e7b96a99ae7135a0f33c262faf828f08",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 48.0,
+        "evidence": 65.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "dcc251f3c69c611776ed9ef70b7f59596b0eaa4a",
+    "title": "Buckling-PIKAN: An energy-based Kolmogorov-Arnold network for post-buckling analysis",
+    "summary": "Post-buckling drives slender solids from smooth global waves near onset to localized curvature, wrinkling patterns, snap-back, or kink bands. Capturing this progression along a chosen equilibrium branch requires a displacement field whose spatial scales adapt with load. We present Buckling-PIKAN, an energy-based Kolmogorov-Arnold network built on trainable sinusoidal edge functions whose frequencies and phases evolve during total potential energy minimization, paired with hard kinematic boundary constraints and incremental continuation. Across simply supported, clamped, and periodic Euler-Bernoulli beams, Buckling-PIKAN detects first-mode buckling onset within 0.625% of the theoretical critical strain in all 45 runs. On representative fifth- and eighth-order simply supported paths, all three tested KAN bases match finite-element loads within 0.10% near onset, whereas a standard multilayer perceptron overshoots by up to 7.64% and 15.92%. Retaining the same sinusoidal edge architecture across two- and three-dimensional structures, Buckling-PIKAN resolves membrane-force and bending-energy redistribution in compressed square plates, spot, stripe, and labyrinth wrinkle morphologies in supported films, snap-back and diamond buckling in imperfect cylindrical shells, and thickness-dependent arching, folding, and kink localization in layered van der Waals solids. These results show that trainable sinusoidal KANs provide a compact, differentiable variational framework for nonlinear post-buckling across slender thin-walled structures and coupled interaction energies.",
+    "link": "http://arxiv.org/abs/2612.39244v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T14:51:11+00:00",
+    "discovered_at": "2026-12-24T08:24:22.926989+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [
+        "标准与合规"
+      ],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 37.0,
+    "score": 58.0,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "0.625%、0.10%是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:dcc251f3c69c611776ed9ef70b7f59596b0eaa4a",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 90.0,
+        "novelty": 40.0,
+        "evidence": 65.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "aaa89b0253dbf87db895fddb66089d8ffd490453",
+    "title": "Picosecond photoelastic response to terahertz coherent phonons in kagome semimetal Mn$_3$Sn",
+    "summary": "Ultrafast approaches for manipulating magnonic and spintronic responses enable the control of spin dynamics on intrinsic timescales, opening routes to information processing beyond limits of conventional electronics. Kagome semimetals with topologically nontrivial band structures and unconventional antiferromagnetic phases provide a promising platform for modulating spin-related properties in the terahertz (THz) range. Here, picosecond-steep acoustic pulses are injected into 20- and 30-nm-thick Mn$_3$Sn kagome semimetal layers by photoexcitation of an acoustic transducer, and the ultrafast photoelastic response is monitored via polarization-resolved measurements of reflected probe light. The experiments employ a \"remote\" THz acoustic excitation geometry, in which the acoustic transducer is separated from Mn$_3$Sn layer by thick crystalline MgO substrate, minimizing thermal and optical side effects. Remarkably, the polarization-rotation signal exhibits sharp picosecond-scale features with a characteristic rise time of ~2 ps, whereas considerably slower ellipticity modulation follows a typical photoelastic temporal response for layers thicker than 10 nm. Transfer-matrix calculations show that these picosecond-scale features originate from the interplay between real and imaginary parts of the dielectric and photoelastic parameters of Mn$_3$Sn. These results demonstrate ultrafast photoelastic dynamics in THz-acoustically driven kagome semimetals and provide a basis for future studies of acoustic control of their electronic and magnetic properties.",
+    "link": "http://arxiv.org/abs/2612.39220v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T14:40:55+00:00",
+    "discovered_at": "2026-12-24T08:24:22.927016+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "item:aaa89b0253dbf87db895fddb66089d8ffd490453",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "257cc3b7b41e3bfeb386e8852b4f7eb4b2e59cd0",
+    "title": "Interfacial control of polar distortions in a ferromagnetic metal",
+    "summary": "Interfacial structural coupling in oxide heterostructures provides a route to controlling polar symmetry breaking within a metal. Here, we grow epitaxial superlattices of metallic SrRuO$_3$ and insulating SrTiO$_3$ with varying constituent layer thicknesses, with SQUID magnetometry confirming ferromagnetic ordering at low temperatures. Atomic-resolution scanning transmission electron microscopy reveals sub-picometre Ru displacements extending approximately 2 nm into the SrRuO$_3$ layers and directed towards the centre of each layer. First-principles calculations support an interfacial structural origin for these polar distortions. By varying the relative thicknesses of the constituent layers, we show that the inward Ru displacement can be suppressed while low-temperature ferromagnetism is retained. These results demonstrate the tunability of polar distortions within a ferromagnetic metal through interfacial engineering.",
+    "link": "http://arxiv.org/abs/2612.39161v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T14:08:32+00:00",
+    "discovered_at": "2026-12-24T08:24:22.927043+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "item:257cc3b7b41e3bfeb386e8852b4f7eb4b2e59cd0",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "3dec6f5f571be13418aa086aa92438369f58f502",
+    "title": "Fast multi-GPU time integration for finite-difference and finite-element micromagnetics: stray-field extrapolation and a matrix-free implicit solver in JAX",
+    "summary": "We present two time-integration methods for GPU micromagnetics and their implementation in jaxmag, a JAX framework with a finite-difference (FD, FFT stray field) and a finite-element (FE, fast-multipole-method (FMM) stray field) backend behind one Python interface. First, for explicit integration the stray field is evaluated once per attempted Dormand-Prince 5(4) step and extrapolated linearly across the stages, reducing seven stray-field evaluations per step to one. With a fully fused lax.while_loop integrator the FD backend integrates the muMAG Standard Problem 4 at 1 nm resolution in 11.0 s of pure run time on a single GPU (NVIDIA B200), 2.5x faster than mumax3 on the same card at step counts within 3%. Second, for stiff problems an implicit integrator based on the numerical differentiation formulas (NDF) solves its Newton systems matrix-free by the generalized minimal residual method (GMRES), with the short-range Jacobian of the underlying operator splitting used as the Newton operator itself. No stray-field evaluation occurs inside the Krylov loop and no Newton matrix is ever assembled. On the FE backend this implicit integrator beats the explicit one already on Standard Problem 4 (37.8 vs 54.8 s, 2508 vs 35489 FMM calls), and on a stiff hard/soft bilayer (FD backend) it is up to 19x faster than mumax3. With block-Jacobi preconditioning it completes a 1.01 microsecond hysteresis sweep 32x faster (0.31 h vs 10.0 h, 268x fewer steps). The sharded FFT extends the FD backend to 216 million cells on eight GPUs (12.2 s per nanosecond, 27x faster than mumax3 on one GPU) and to Landau-Lifshitz-Gilbert (LLG) dynamics at $10^9$ cells.",
+    "link": "http://arxiv.org/abs/2612.39112v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T13:46:50+00:00",
+    "discovered_at": "2026-12-24T08:24:22.927071+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "界面与表面"
+      ],
+      "policies": [
+        "标准与合规"
+      ],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 44.0,
+    "score": 53.1,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "3%是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:3dec6f5f571be13418aa086aa92438369f58f502",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 57.0,
+        "novelty": 48.0,
+        "evidence": 65.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "7b2643c9320a88f8d0c0fabaa28eb63863917831",
+    "title": "When does the density functional matter for the microstructure? Si diffusion in Al from first principles, propagated through a phase-field model of Si precipitation",
+    "summary": "Diffusion coefficients from density functional theory (DFT) depend exponentially on the exchange-correlation functional, yet this dependence is rarely followed into a predicted microstructure. We compute the Si impurity diffusivity in fcc Al with the five-frequency model and two functionals, PBE and PBEsol. Both data sets enter a published Kim-Kim-Suzuki phase-field model of Si precipitation in laser powder bed fused AlSi10Mg heated from 400 to 700 K. The two diffusivities differ by a factor of 27 at 500 K. Precipitation hardly notices: the functional moves the temperature at which the matrix has lost half of its excess Si by less than 5 K, whereas a threefold interface mobility or the absence of quenched-in vacancies moves it by about 20 K. Coarsening above 600 K reverses this order: with PBEsol, 45% more interface remains at 700 K than with PBE, or 22% when the thin-interface correction of the model is not enlarged by its calibration. One length explains both regimes: the thickness of matrix whose diffusion resistance equals that of the interface reaction. While it is much larger than the distances between the precipitates, the interface reaction screens the diffusivity. It follows from the model inputs before any simulation and shows where better diffusion data are worth their cost. The diffusion prefactors rest on an assumed attempt frequency, and the simulations are two-dimensional.",
+    "link": "http://arxiv.org/abs/2612.39074v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T13:19:48+00:00",
+    "discovered_at": "2026-12-24T08:24:22.927099+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "界面与表面"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 29.0,
+    "score": 61.4,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "700 K、500 K是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:7b2643c9320a88f8d0c0fabaa28eb63863917831",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 90.0,
+        "novelty": 48.0,
+        "evidence": 65.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "405e9ad992b45b99addc268dbf7b46a44974848b",
+    "title": "Bright intensity-squeezed quantum light from perovskite quantum dots at room temperature",
+    "summary": "Light-based imaging or communication schemes are ultimately constrained by the stochastic nature of light, which exists in discrete units of energy known as photons. Fluctuations in detected photon numbers manifest as shot noise and represent the classical lower bound for intensity noise. This limit can be overcome by deterministic single-photon sources through the generation of a regular stream of individual photons,1 exhibiting suppressed vacuum components and multi-photon states. However, such intensity-squeezed light is vulnerable towards photon losses, making its realization - particularly at room temperature - a formidable challenge.2-5 Here, we employ single colloidal perovskite quantum dots (QDs) with pristine surface passivation, providing exceptional photostability. Exhibiting a bright triplet, these emitters deliver MHz antenna-free count rates, approaching the limit of commonly used single-photon detectors, and maintain a single-photon purity of ~90%. As a result, we detect sub-Poissonian intensity fluctuations during automatically identified high count-rate periods, matching the signal-to-noise ratio of the only prior room-temperature demonstration5 an order of magnitude faster. After accounting for setup losses and guided by Monte Carlo simulations, we demonstrate 43% intensity squeezing in the QD emission, corresponding to more than a twofold reduction in intensity fluctuations compared to an ideal laser. This unprecedented achievement of reduced intensity noise from a bright and scalable room-temperature quantum light source opens new avenues for quantum microscopy, sensing, and communication.",
+    "link": "http://arxiv.org/abs/2612.39057v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T13:12:15+00:00",
+    "discovered_at": "2026-12-24T08:24:22.927153+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [
+        "钙钛矿"
+      ],
+      "mechanisms": [
+        "界面与表面"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 42.0,
+    "score": 58.1,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "90%、43%是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "evt:a874b2540ce2f7cd",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 69.0,
+        "novelty": 58.0,
+        "evidence": 65.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "0335e70c3f51eaadce1c8230301baff4aa761cc3",
+    "title": "Tailoring Ni2+ and Cr3+ Luminescence through Spinel Compositional Engineering for Near-Infrared Thermometry",
+    "summary": "Near-infrared luminescence offers significant potential for remote temperature sensing due to reduced light scattering and improved signal penetration in optically complex media. Combining luminescent ions emitting in well-separated spectral regions is particularly attractive, as it enables independent signal detection and opens opportunities for ratiometric temperature imaging. Among ionic combinations which meet both these requirements, Cr3+ and Ni2+ ions are especially promising due to their distinct emission characteristics and complementary thermal responses. Here, we systematically investigate the Mg1-xZnxAl2-yGayO4 spinel family co-doped with Cr3+ and Ni2+ ions to elucidate the influence of host composition on their luminescence properties and thermometric performance. The temperature-dependent evolution of emission spectra and luminescence kinetics is exploited to develop multiple thermometric readouts. The highest relative thermal sensitivities for ratiometric approaches based exclusively on Cr3+ and Ni2+ emissions reach 1.13% K-1 for MgGa2O4 and 2.5% K-1 for Mg0.5Zn0.5Ga2O4, respectively, whereas the dual-ion ratiometric approach provides a sensitivity of approximately 2% K-1 at elevated temperatures. Furthermore, luminescence kinetics-based thermometry enables a maximum relative sensitivity of 1.44% K-1 for MgAlGaO4. Importantly, both the magnitude of the relative thermal sensitivity and the temperature at which its maximum is attained strongly depend on the host composition and the selected spectroscopic readout. These findings demonstrate that combining compositional engineering with the appropriate selection of thermometric parameters enables the rational design of highly sensitive luminescent thermometers optimized for specific operating temperature ranges.",
+    "link": "http://arxiv.org/abs/2612.39038v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T12:57:35+00:00",
+    "discovered_at": "2026-12-24T08:24:22.927187+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [
+        "标准与合规"
+      ],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 37.0,
+    "score": 58.0,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "1.13%、2.5%是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:0335e70c3f51eaadce1c8230301baff4aa761cc3",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 90.0,
+        "novelty": 40.0,
+        "evidence": 65.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "086c021f30ea8f3c23e11a3af16569f3a780afc9",
+    "title": "All-electron reconstruction for multireference calculations in plane-wave DFT",
+    "summary": "Quantum embedding methods provide an effective framework for describing strongly correlated localized states, such as defects in solids. A key requirement of these approaches is the construction of an accurate local many-body Hamiltonian. In this work, we develop a general framework for constructing all-electron Hamiltonians in a localized Wannier-like basis directly from plane-wave density-functional theory calculations within the projector augmented-wave (PAW) formalism. We provide both the one-body and two-body matrix elements required for multireference calculations and demonstrate the importance of the all-electron reconstruction provided by PAW for obtaining quantitatively reliable local Coulomb interactions. As a validation, we perform multireference calculations for the excitation energies of atoms and diatomic molecules, comparing the results with all-electron complete active space configuration interaction calculations in a Gaussian basis. The excitation energies obtained from the PAW Hamiltonian agree with the all-electron references to within a few tens of meV, an order of magnitude better than those obtained from norm conserving pseudopotentials. These results establish the present formalism as a robust foundation for constructing all-electron Hamiltonians for future quantum embedding calculations in extended systems.",
+    "link": "http://arxiv.org/abs/2612.38986v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T12:27:37+00:00",
+    "discovered_at": "2026-12-24T08:24:22.927215+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 46.8,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:086c021f30ea8f3c23e11a3af16569f3a780afc9",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 65.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "7f09cc996d75aac45964efdf57e0225c762da41d",
+    "title": "Amplification and self-oscillation of surface acoustic waves driven by antimagnons",
+    "summary": "Antimagnons are the negative-energy spin waves of a magnet that spin-orbit torque holds against its field, and the torque sustains them as an incoherent gas. We show that a surface acoustic wave (SAW) turns this gas into a wave-vector-selective and field-tunable source of acoustic gain. The SAW branch crosses the inverted antimagnon dispersion at exactly one wave vector, so the magnetoelastic coupling selects a single antimagnon and creates phonon-antimagnon pairs. For a CoFeB/Pt pad on LiNbO$_3$, closed-form theory and coupled-mode calculations predict three effects. First, the current turns the acoustic absorption of the pad into gain, which rises steeply relative to this absorption as the torque approaches the critical torque that keeps the magnetization reversed. The gain grows with the length of the pad and is largest just above the critical torque, so it needs no more current than the inversion itself. Second, without input, the gas emits narrowband acoustic noise at the frequency and wavelength of the selected antimagnon. Together with the transmission, the power of this noise measures the chemical potential of the antimagnon gas. Third, up to 1% above the critical torque, the backward group velocity of the antimagnons closes a feedback loop, and the pad emits a coherent SAW without input. These results point to tunable acoustic amplifiers and oscillators driven by spin-orbit torque and to acoustic detection of antimagnons.",
+    "link": "http://arxiv.org/abs/2612.38968v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T12:16:28+00:00",
+    "discovered_at": "2026-12-24T08:24:22.927243+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "界面与表面"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 35.0,
+    "score": 53.1,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "1%是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:7f09cc996d75aac45964efdf57e0225c762da41d",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 57.0,
+        "novelty": 48.0,
+        "evidence": 65.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "01b96156c685d7ab8515039c450987657dfc7362",
+    "title": "Anionic Au 6p honeycomb hosting nodal-line-derived electrons",
+    "summary": "We report the electronic properties of an anionic Au 6p honeycomb realized in the layered intermetallic compound BaAu2. X-ray photoemission spectroscopy and first-principles calculations support substantial charge transfer from Ba to Au. The bands near the Fermi level are predominantly derived from Au 6p orbitals, in contrast to the 6s-6p-hybridized bands of elemental Au. Calculations without spin-orbit coupling reveal two distinct types of band crossings: a graphene-like Dirac crossing arising from the in-plane honeycomb symmetry and a mirror-protected nodal loop generated by orbital-dependent interlayer coupling. The latter is characterized by a quantized Zak phase of pi in its projected interior. Including spin-orbit coupling opens a momentum-dependent gap of 15-75 meV along the loop, leaving a nodal-line-derived torus-like Fermi surface. Magnetotransport measurements reveal large nonsaturating magnetoresistance and electron-hole multiband transport consistent with the calculated Fermi surface. These results establish BaAu2 as a chemically stabilized heavy-element p-orbital honeycomb and demonstrate charge transfer as a route to nodal-line-derived electrons in anionic noble-metal networks.",
+    "link": "http://arxiv.org/abs/2612.38925v1",
+    "source": "arXiv cond-mat.mtrl-sci",
+    "source_id": "arxiv_mtrl",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-23T11:52:02+00:00",
+    "discovered_at": "2026-12-24T08:24:22.927271+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "界面与表面",
+        "表征方法"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 36.0,
+    "score": 53.5,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:01b96156c685d7ab8515039c450987657dfc7362",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 56.0,
+        "evidence": 65.0,
+        "mechanism": 59.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "5c0eea267bb477bd1cca5059a629326d5a54240d",
+    "title": "某公司签署稀土永磁产业园战略合作协议",
+    "summary": "某公司宣布与地方政府签署稀土永磁产业园战略合作框架协议，计划分期建设，未披露投资金额与技术指标。",
+    "link": "https://example.com/news/framework-agreement",
+    "source": "某产业媒体",
+    "source_id": "sciencenet",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "news",
+    "published_at": "2026-12-23T10:56:34.371771+00:00",
+    "discovered_at": "2026-12-24T06:56:34.372124+00:00",
+    "weight": 0.9,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [
+        "稀土永磁"
+      ],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 41.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "evt:77672115fef3012b",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "无数据公告:战略合作"
+    }
+  },
+  {
+    "id": "8bf187c4fcac1d9aecefed4ae9ef377997a05203",
+    "title": "2026年12月22日稀土价格指数",
+    "summary": "中国稀土行业协会发布：2026年12月22日稀土价格指数",
+    "link": "https://ac-rei.org.cn/article/3582ae28-af79-4637-91bf-f7ea2a3be2d5",
+    "source": "中国稀土行业协会",
+    "source_id": "china_rare_earth_assoc",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "policy",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:26:17.183602+00:00",
+    "weight": 1.6,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 52.5,
+    "selected": false,
+    "evidence_level": "policy_document",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:8bf187c4fcac1d9aecefed4ae9ef377997a05203",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 88.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "caf1e12110cc8bc6e60d540dd5825dc9699c721d",
+    "title": "2026年12月23日主要稀土产品价格",
+    "summary": "中国稀土行业协会发布：2026年12月23日主要稀土产品价格",
+    "link": "https://ac-rei.org.cn/article/4ed32bd3-6feb-461d-8e73-7b99d2d04ec4",
+    "source": "中国稀土行业协会",
+    "source_id": "china_rare_earth_assoc",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "policy",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:26:17.183240+00:00",
+    "weight": 1.6,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 52.5,
+    "selected": false,
+    "evidence_level": "policy_document",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:caf1e12110cc8bc6e60d540dd5825dc9699c721d",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 88.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "43d13c02d520b697e461485a2a8d69081aa00d55",
+    "title": "2026年12月23日稀土价格指数",
+    "summary": "中国稀土行业协会发布：2026年12月23日稀土价格指数",
+    "link": "https://ac-rei.org.cn/article/9bea117b-c2bc-4505-9b6a-aa086d759c23",
+    "source": "中国稀土行业协会",
+    "source_id": "china_rare_earth_assoc",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "policy",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:26:17.179842+00:00",
+    "weight": 1.6,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 52.5,
+    "selected": false,
+    "evidence_level": "policy_document",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:43d13c02d520b697e461485a2a8d69081aa00d55",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 88.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "0b7c9fcd3a06374054bec504fe1487131ebf7df5",
+    "title": "Alloyed electrodes stabilize high-resistance memristors for low-energy artificial intelligence hardware",
+    "summary": "Nature Materials, Published online: 23 December 2026; doi:10.1038/s41563-026-02842-w High-resistance memristors are needed for in-memory computing but have been difficult to realize. Now, alloying a ruthenium electrode with platinum enables memristors to switch stably at high resistance. Integrated into wafer-scale arrays, these devices perform a medical spectroscopy classification task while consuming over two orders of magnitude less array energy than conventional memristor arrays.",
+    "link": "https://www.nature.com/articles/s41563-026-02842-w",
+    "source": "Nature Materials",
+    "source_id": "nature_mater",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:21.751825+00:00",
+    "weight": 1.5,
+    "doi": "10.1038/s41563-026-02842-w",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "表征方法"
+      ],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 29.0,
+    "score": 57.6,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.1038/s41563-026-02842-w",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 48.0,
+        "evidence": 95.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "a5a8917defc15d6212a9e73e31ff8c14b05c0ac2",
+    "title": "有研新材料股份有限公司关于转让有研稀土新材料股份有限公司45%股份及有研国晶辉新材料有限公司51%股权交割完成的公告",
+    "summary": "有研新材 (600206) 公告：有研新材料股份有限公司关于转让有研稀土新材料股份有限公司45%股份及有研国晶辉新材料有限公司51%股权交割完成的公告",
+    "link": "http://static.cninfo.com.cn/finalpage/2026-12-23/1225738148.PDF",
+    "source": "巨潮资讯网公告",
+    "source_id": "cninfo",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "industry",
+    "published_at": "2026-12-22T16:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:30.998843+00:00",
+    "weight": 0.9,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 51.8,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": true,
+    "recommendation_reason": "45%、51%是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:a5a8917defc15d6212a9e73e31ff8c14b05c0ac2",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 90.0,
+        "novelty": 40.0,
+        "evidence": 40.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "b170505dfe779c4393ee2961711a4e0e07a450e6",
+    "title": "盛和资源拟协议转让股权涉及乐山盛和稀土有限公司股东全部权益资产评估项目资产评估报告",
+    "summary": "盛和资源 (600392) 公告：盛和资源拟协议转让股权涉及乐山盛和稀土有限公司股东全部权益资产评估项目资产评估报告",
+    "link": "http://static.cninfo.com.cn/finalpage/2026-12-23/1225739735.PDF",
+    "source": "巨潮资讯网公告",
+    "source_id": "cninfo",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "industry",
+    "published_at": "2026-12-22T16:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:30.998830+00:00",
+    "weight": 0.9,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 40.5,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:b170505dfe779c4393ee2961711a4e0e07a450e6",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 40.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "f3ffde5fe915f88bacad5369d943c418629881a6",
+    "title": "赣州晨光稀土新材料有限公司拟通过协议方式转让所持有的淄博加华新材料资源有限公司股权项目资产评估报告",
+    "summary": "盛和资源 (600392) 公告：赣州晨光稀土新材料有限公司拟通过协议方式转让所持有的淄博加华新材料资源有限公司股权项目资产评估报告",
+    "link": "http://static.cninfo.com.cn/finalpage/2026-12-23/1225739739.PDF",
+    "source": "巨潮资讯网公告",
+    "source_id": "cninfo",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "industry",
+    "published_at": "2026-12-22T16:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:30.998817+00:00",
+    "weight": 0.9,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 40.5,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:f3ffde5fe915f88bacad5369d943c418629881a6",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 40.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "7453b76221df5002ce8fe331ea11f2a0f18e5359",
+    "title": "赣州晨光稀土新材料有限公司拟通过协议方式转让所持有的江阴加华新材料资源有限公司股权资产评估报告",
+    "summary": "盛和资源 (600392) 公告：赣州晨光稀土新材料有限公司拟通过协议方式转让所持有的江阴加华新材料资源有限公司股权资产评估报告",
+    "link": "http://static.cninfo.com.cn/finalpage/2026-12-23/1225739740.PDF",
+    "source": "巨潮资讯网公告",
+    "source_id": "cninfo",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "industry",
+    "published_at": "2026-12-22T16:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:30.998803+00:00",
+    "weight": 0.9,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 40.5,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:7453b76221df5002ce8fe331ea11f2a0f18e5359",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 40.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "4f1ff6f06674834ffc6ac1deecbeaf37498ff6b8",
+    "title": "赣州晨光稀土新材料有限公司拟通过协议方式转让所持有的全南县新资源稀土有限责任公司股东全部权益价值评估项目资产评估报告",
+    "summary": "盛和资源 (600392) 公告：赣州晨光稀土新材料有限公司拟通过协议方式转让所持有的全南县新资源稀土有限责任公司股东全部权益价值评估项目资产评估报告",
+    "link": "http://static.cninfo.com.cn/finalpage/2026-12-23/1225739741.PDF",
+    "source": "巨潮资讯网公告",
+    "source_id": "cninfo",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "industry",
+    "published_at": "2026-12-22T16:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:30.998784+00:00",
+    "weight": 0.9,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 40.5,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "item:4f1ff6f06674834ffc6ac1deecbeaf37498ff6b8",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 40.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "c66681db8c8689351b6c874270004747f651eb60",
+    "title": "A multiple-resonance-effect-inspired strategy to enhance the brightness of near-infrared fluorophores",
+    "summary": "Nature Chemistry, Published online: 22 December 2026; doi:10.1038/s41557-026-02289-1 Near-infrared fluorescent dyes are valuable imaging tools because of their compatibility with biological systems, but these dyes have lower brightness than visible-wavelength dyes. Now a strategy has been developed that leverages the multiple resonance effect to improve fluorophore brightness.",
+    "link": "https://www.nature.com/articles/s41557-026-02289-1",
+    "source": "Nature Chemistry",
+    "source_id": "nature_chem",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:20.868177+00:00",
+    "weight": 1.5,
+    "doi": "10.1038/s41557-026-02289-1",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41557-026-02289-1",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "85f36ffdecfca5ce5cd8bb57f0861f3abede51e6",
+    "title": "Boosting near-infrared emission by strategic donor placement",
+    "summary": "Nature Chemistry, Published online: 22 December 2026; doi:10.1038/s41557-026-02309-0 Near-infrared fluorophores readily lose excited-state energy through molecular vibrations, limiting their brightness. Now, design principles inspired by the ‘multiple resonance effect’ have been used to carefully position electron donors to suppress this energy loss, opening a new way to design brighter NIR dyes.",
+    "link": "https://www.nature.com/articles/s41557-026-02309-0",
+    "source": "Nature Chemistry",
+    "source_id": "nature_chem",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:20.868034+00:00",
+    "weight": 1.5,
+    "doi": "10.1038/s41557-026-02309-0",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41557-026-02309-0",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "2a70e9a1391b1c6d6ee4323d9956f34c4a7a374a",
+    "title": "关于发行股份购买资产并募集配套资金暨关联交易事项的进展公告",
+    "summary": "中国<em>稀土</em> (000831) 公告：关于发行股份购买资产并募集配套资金暨关联交易事项的进展公告",
+    "link": "http://static.cninfo.com.cn/finalpage/2026-12-22/1225735725.PDF",
+    "source": "巨潮资讯网公告",
+    "source_id": "cninfo",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "industry",
+    "published_at": "2026-12-21T16:00:00+00:00",
+    "discovered_at": "2026-12-24T08:24:30.998865+00:00",
+    "weight": 0.9,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [
+        "中国稀土集团"
+      ],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 35.0,
+    "score": 41.7,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "evt:56c8837eb25bd99f",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 40.0,
+        "mechanism": 35.0,
+        "transferability": 48.0
+      }
+    }
+  },
+  {
+    "id": "779ce8208ac3f449031d06607a883709c93b52f0",
+    "title": "巴西愿同欧盟建立稀土等伙伴关系",
+    "summary": "中国稀土行业协会发布：巴西愿同欧盟建立稀土等伙伴关系",
+    "link": "https://ac-rei.org.cn/article/5d96d0d5-01ca-4405-b688-6b3d011617eb",
+    "source": "中国稀土行业协会",
+    "source_id": "china_rare_earth_assoc",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "policy",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:35:42.974677+00:00",
+    "weight": 1.6,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 52.5,
+    "selected": false,
+    "evidence_level": "policy_document",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:779ce8208ac3f449031d06607a883709c93b52f0",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 88.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "3a4e6caf703816250e75663851f6946e8bfbcb17",
+    "title": "北方稀土并购重组金蒙汇磁、江西奉兴两家公司 完善稀土全产业链布局",
+    "summary": "中国稀土行业协会发布：北方稀土并购重组金蒙汇磁、江西奉兴两家公司 完善稀土全产业链布局",
+    "link": "https://ac-rei.org.cn/article/1aab992c-ec36-44d1-9040-aa6a9411bb42",
+    "source": "中国稀土行业协会",
+    "source_id": "china_rare_earth_assoc",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "policy",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:35:42.973770+00:00",
+    "weight": 1.6,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [
+        "北方稀土"
+      ],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 35.0,
+    "score": 53.7,
+    "selected": false,
+    "evidence_level": "policy_document",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "evt:805ccd4ef61f71f4",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 88.0,
+        "mechanism": 35.0,
+        "transferability": 48.0
+      }
+    }
+  },
+  {
+    "id": "00f145e3a189b897646972bdefb8e290cafc89a1",
+    "title": "中国自然资源部将统筹制定24种战略性矿产探矿权出让计划",
+    "summary": "中国稀土行业协会发布：中国自然资源部将统筹制定24种战略性矿产探矿权出让计划",
+    "link": "https://ac-rei.org.cn/article/643da1ec-ba88-463e-80f7-a52346ceea3b",
+    "source": "中国稀土行业协会",
+    "source_id": "china_rare_earth_assoc",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "policy",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:35:42.973614+00:00",
+    "weight": 1.6,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 52.5,
+    "selected": false,
+    "evidence_level": "policy_document",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:00f145e3a189b897646972bdefb8e290cafc89a1",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 88.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "f793bc4feeff41ff2e258aacbd7ff65a012d9313",
+    "title": "Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries",
+    "summary": "Nature Materials, Published online: 21 December 2026; doi:10.1038/s41563-026-02814-0 Fluorinated graphite Li||CF1.1 batteries can have a high energy density but typically cannot be recharged. Here reversible fluorine intercalation in all-solid-state cells is enabled using bromine and iodine agents in a halide catholyte.",
+    "link": "https://www.nature.com/articles/s41563-026-02814-0",
+    "source": "Nature Materials",
+    "source_id": "nature_mater",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:35:10.967971+00:00",
+    "weight": 1.5,
+    "doi": "10.1038/s41563-026-02814-0",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [
+        "电池正极"
+      ],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 29.0,
+    "score": 56.2,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.1038/s41563-026-02814-0",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 50.0,
+        "evidence": 95.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "1c5f209595a842d8e918648baa7015e3ad562ecf",
+    "title": "Mapping mechanics of collagen fibres",
+    "summary": "Nature Materials, Published online: 21 December 2026; doi:10.1038/s41563-026-02843-9 Mapping mechanics of collagen fibres",
+    "link": "https://www.nature.com/articles/s41563-026-02843-9",
+    "source": "Nature Materials",
+    "source_id": "nature_mater",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:35:10.967825+00:00",
+    "weight": 1.5,
+    "doi": "10.1038/s41563-026-02843-9",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41563-026-02843-9",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "1a5840040f82bb1247429eed02843adf71620a6a",
+    "title": "Unlocking rechargeable fluorinated carbon",
+    "summary": "Nature Materials, Published online: 21 December 2026; doi:10.1038/s41563-026-02791-4 A solid halide catholyte generates an interhalogen species in situ that weakens carbon–fluorine bonding and facilitates lithium fluoride oxidation, enabling reversible fluorine conversion in a fluorinated graphite cathode.",
+    "link": "https://www.nature.com/articles/s41563-026-02791-4",
+    "source": "Nature Materials",
+    "source_id": "nature_mater",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:35:10.967668+00:00",
+    "weight": 1.5,
+    "doi": "10.1038/s41563-026-02791-4",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [
+        "电池正极"
+      ],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 29.0,
+    "score": 56.2,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.1038/s41563-026-02791-4",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 50.0,
+        "evidence": 95.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "b469e39873e2dca70131e2607fe03aa1d7f62245",
+    "title": "Retraction Note: Janus-type emission from a cyclometalated iron( iii ) complex",
+    "summary": "Nature Chemistry, Published online: 21 December 2026; doi:10.1038/s41557-026-02335-y Retraction Note: Janus-type emission from a cyclometalated iron( iii ) complex",
+    "link": "https://www.nature.com/articles/s41557-026-02335-y",
+    "source": "Nature Chemistry",
+    "source_id": "nature_chem",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:35:10.238187+00:00",
+    "weight": 1.5,
+    "doi": "10.1038/s41557-026-02335-y",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41557-026-02335-y",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "9549d94b4fb9443d3617e27dbfbd3a95843cef5c",
+    "title": "Supercurrent confined to edges in bulk-conducting SnTe(111) films",
+    "summary": "Nature Materials, Published online: 18 December 2026; doi:10.1038/s41563-026-02824-y An edge-dominated supercurrent is observed in SnTe(111)-based Josephson junctions through measurements of the critical supercurrent under applied magnetic fields. The critical supercurrent exhibits a clear sinusoidal dependence, in sharp contrast to conventional Fraunhofer patterns. A Josephson diode effect, in which the critical supercurrents in opposite directions differ at a fixed magnetic field, is also observed.",
+    "link": "https://www.nature.com/articles/s41563-026-02824-y",
+    "source": "Nature Materials",
+    "source_id": "nature_mater",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:35:10.968486+00:00",
+    "weight": 1.5,
+    "doi": "10.1038/s41563-026-02824-y",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41563-026-02824-y",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "d3256e3b8bce1c997a8acae7956305cc610d54a3",
+    "title": "Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor",
+    "summary": "Nature Materials, Published online: 18 December 2026; doi:10.1038/s41563-026-02833-x Detecting biomarkers at ultralow concentrations remains challenging with conventional biosensing approaches. A biosensor integrating spray-coated MXene nanosheets with a non-Hermitian platform detects exosomes derived from human gastric carcinoma and gastric epithelial cells at concentrations as low as 103 particles per millilitre.",
+    "link": "https://www.nature.com/articles/s41563-026-02833-x",
+    "source": "Nature Materials",
+    "source_id": "nature_mater",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:35:10.968361+00:00",
+    "weight": 1.5,
+    "doi": "10.1038/s41563-026-02833-x",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41563-026-02833-x",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "52fc4c735cb64c357a44f20a3adb5a480a2c6aef",
+    "title": "Ultrastrong light–matter coupling in materials",
+    "summary": "Nature Materials, Published online: 18 December 2026; doi:10.1038/s41563-026-02811-3 This Perspective reframes ultrastrong light–matter coupling as an intrinsic property of bulk solids, revealing how light–matter hybridization shapes excited and ground states and can enable the design of material phases and photonic functionalities.",
+    "link": "https://www.nature.com/articles/s41563-026-02811-3",
+    "source": "Nature Materials",
+    "source_id": "nature_mater",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:35:10.968232+00:00",
+    "weight": 1.5,
+    "doi": "10.1038/s41563-026-02811-3",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41563-026-02811-3",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "7a8173e8b84b3be17d05dcd1a014391e65dc2c32",
+    "title": "In-body printing",
+    "summary": "Nature Materials, Published online: 18 December 2026; doi:10.1038/s41563-026-02845-7 A near-infrared photopolymerization strategy enables non-invasive bioprinting of soft, biodegradable bioelectronics directly inside the body for continuous physiological monitoring.",
+    "link": "https://www.nature.com/articles/s41563-026-02845-7",
+    "source": "Nature Materials",
+    "source_id": "nature_mater",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "discovered_at": "2026-12-24T08:35:10.968103+00:00",
+    "weight": 1.5,
+    "doi": "10.1038/s41563-026-02845-7",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41563-026-02845-7",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  }
+]

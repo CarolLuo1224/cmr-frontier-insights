@@ -1,0 +1,277 @@
+/* CMR Frontier Insights 静态前端：零依赖，直接读取 data/bundle.js */
+(function () {
+  "use strict";
+  const D = window.CMR_DATA || { generatedAt: "", date: "", counts: {}, items: [], hot: {}, cumulative: {}, daily: "", sources: [] };
+  const ITEMS = D.items || [];
+  const SELECTED = ITEMS.filter(i => i.selected).sort((a, b) => b.score - a.score);
+  const HOT = D.hot || { realtime: [], weekly: [], monthly: [] };
+  const CUM = D.cumulative || {};
+  const CUM_LABELS = {
+    element: "元素", material: "材料体系", mechanism: "机理", institution: "机构",
+    policy: "政策", company: "企业", price_target: "价格标的"
+  };
+  const ELEMENT_NAMES = {
+    La: "镧", Ce: "铈", Pr: "镨", Nd: "钕", Pm: "钷", Sm: "钐", Eu: "铕", Gd: "钆",
+    Tb: "铽", Dy: "镝", Ho: "钬", Er: "铒", Tm: "铥", Yb: "镱", Lu: "镥", Sc: "钪", Y: "钇"
+  };
+  const GROUPS = [
+    ["论文与预印本", i => ["paper", "preprint"].includes(i.category)],
+    ["政策与指标", i => i.category === "policy"],
+    ["产业与行情", i => i.category === "industry"],
+    ["科研 · 社区 · 会议", i => ["news", "social", "conference"].includes(i.category)]
+  ];
+  const CATEGORY_ZH = {
+    paper: "论文", preprint: "预印本", policy: "政策", industry: "产业行情",
+    news: "科研资讯", social: "社区社媒", conference: "会议"
+  };
+  const METHOD_ZH = {
+    heuristic: "规则启发式", llm_dual: "LLM 双次独立打分", llm_dual_arbitrated: "LLM 双评 + 分歧仲裁",
+    llm_single: "LLM 单次（已标待核查）", llm_fallback_heuristic: "LLM 不可用 · 降级"
+  };
+  const state = { view: "daily", category: "all", hotBoard: "realtime", cumCategory: "element", element: "", q: "" };
+
+  const $ = s => document.querySelector(s);
+  const esc = v => String(v == null ? "" : v).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const fmtDate = s => { try { return new Date(s).toLocaleString("zh-CN", { hour12: false, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }); } catch (_) { return s || ""; } };
+  const fmtDay = s => { try { return new Date(s).toLocaleDateString("zh-CN", { year: "numeric", month: "long", day: "numeric" }); } catch (_) { return s || ""; } };
+
+  function chips(i) {
+    const c = [`<span class="chip blue">${esc(CATEGORY_ZH[i.category] || i.category)}</span>`,
+               `<span class="chip">${esc(i.source)}</span>`,
+               `<span class="chip">评分 ${Number(i.score || 0).toFixed(0)}</span>`];
+    if (i.needs_verification) c.push('<span class="chip amber">待核查</span>');
+    (i.entities && i.entities.elements || []).slice(0, 5).forEach(e => c.push(`<span class="chip teal">${esc(e)}</span>`));
+    (i.entities && i.entities.materials || []).slice(0, 2).forEach(m => c.push(`<span class="chip">${esc(m)}</span>`));
+    return c.join("");
+  }
+
+  function card(i, lead) {
+    return `<article class="card ${lead ? "lead" : ""}">
+      ${lead ? '<div class="lead-label">今日头条 · TOP STORY</div>' : ""}
+      <h3><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a></h3>
+      <div class="meta">${chips(i)}<span>${esc(fmtDate(i.published_at))}</span></div>
+      <p class="summary">${esc((i.summary || "").slice(0, 420))}</p>
+      ${i.recommendation_reason ? `<p class="reason">推荐理由：${esc(i.recommendation_reason)}</p>` : ""}
+      <div class="card-foot">
+        <span class="muted">${esc(i.evidence_level || "未分级")} · ${esc(i.lang || "")}</span>
+        <span><button class="link-btn" data-detail="${esc(i.id)}">评分与证据详情</button> · <a href="${esc(i.link)}" target="_blank" rel="noopener">打开原文 ↗</a></span>
+      </div>
+    </article>`;
+  }
+
+  function renderHero() {
+    $("#hero-date").textContent = fmtDay(D.date || D.generatedAt);
+    const c = D.counts || { items: ITEMS.length, selected: SELECTED.length, hot: (HOT.realtime || []).length };
+    $("#stats").innerHTML = [
+      [c.items, "收录条目"], [c.selected, "精选"], [c.hot, "热点事件"], [(D.sources || []).filter(s => s.enabled).length, "启用通道"]
+    ].map(([n, l]) => `<div class="stat"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("");
+  }
+
+  function renderDaily() {
+    const box = $("#daily-content");
+    let html = "";
+    if (state.q || state.element) {
+      let res = ITEMS;
+      if (state.q) {
+        const q = state.q.toLowerCase();
+        res = res.filter(i => (i.title + " " + i.summary + " " + i.source + " " + JSON.stringify(i.entities || {})).toLowerCase().includes(q));
+      }
+      if (state.element) res = res.filter(i => (i.entities && i.entities.elements || []).includes(state.element));
+      res = res.sort((a, b) => (b.score || 0) - (a.score || 0));
+      html += `<div class="section-head"><div><h2>检索结果 · ${res.length} 条</h2>
+        <p class="muted">${state.q ? "关键词：" + esc(state.q) : ""} ${state.element ? "元素：" + esc(state.element) : ""}
+        <button class="link-btn" id="clear-filter">清除筛选</button></p></div></div>`;
+      html += res.slice(0, 40).map(i => card(i, false)).join("") || '<div class="card muted">没有匹配条目</div>';
+      box.innerHTML = html;
+      const clr = $("#clear-filter");
+      if (clr) clr.onclick = () => { state.q = ""; state.element = ""; $("#search").value = ""; renderDaily(); };
+      return;
+    }
+    html += '<div class="section-head"><div><h2>今日精选</h2><p class="muted">五维评分 · 双次独立打分与仲裁 · 附推荐理由与待核查标注</p></div></div>';
+    if (SELECTED.length) html += card(SELECTED[0], true);
+    const tabs = ['<button class="tab active" data-cat="all">全部</button>'].concat(
+      GROUPS.map(([label], idx) => `<button class="tab" data-cat="${idx}">${esc(label)}</button>`)).join("");
+    html += `<div style="margin:18px 0 6px"><div class="tabs" id="cat-tabs">${tabs}</div></div>`;
+    const pick = state.category === "all" ? null : GROUPS[Number(state.category)][1];
+    let groupHtml = "";
+    GROUPS.forEach(([label, pred], idx) => {
+      if (state.category !== "all" && Number(state.category) !== idx) return;
+      const list = SELECTED.filter(i => pred(i));
+      if (!list.length) return;
+      groupHtml += `<div class="group-title">${esc(label)} · ${list.length}</div>` + list.map(i => card(i, false)).join("");
+    });
+    if (!groupHtml) groupHtml = '<div class="card muted">当前暂无精选条目</div>';
+    html += `<div id="group-list">${groupHtml}</div>`;
+    const rest = ITEMS.filter(i => !i.selected && i.relevance >= 40);
+    if (rest.length) {
+      html += `<div class="group-title">其余动态一览 · ${rest.length}</div><div class="card"><ul class="rest-list">` +
+        rest.slice(0, 40).map(i => `<li><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a> · <span class="muted">${esc(i.source)}</span></li>`).join("") + "</ul></div>";
+    }
+    html += `<details class="report-box"><summary>展开完整日报 Markdown（${esc(D.date || "")}）</summary><div class="markdown">${esc(D.daily || "")}</div></details>`;
+    box.innerHTML = html;
+    $("#cat-tabs").addEventListener("click", e => {
+      const b = e.target.closest("[data-cat]"); if (!b) return;
+      state.category = b.dataset.cat;
+      $("#cat-tabs").querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t === b));
+      renderDaily();
+    });
+  }
+
+  function renderHot() {
+    const rows = HOT[state.hotBoard] || [];
+    $("#hot-list").innerHTML = rows.map((e, idx) => `
+      <div class="rank-row">
+        <div class="rank-num">${String(idx + 1).padStart(2, "0")}</div>
+        <div>
+          <h4>${esc(e.title)}</h4>
+          <div class="meta">
+            <span class="chip blue">${e.source_count} 个独立信源</span>
+            ${(e.languages || []).map(l => `<span class="chip teal">${l === "zh" ? "中文" : "English"}</span>`).join("")}
+            ${(e.entities && e.entities.elements || []).slice(0, 4).map(x => `<span class="chip">${esc(x)}</span>`).join("")}
+            <span>${esc((e.sources || []).join(" · ").slice(0, 120))}</span>
+          </div>
+        </div>
+        <div class="heat">${Number(e.heat).toFixed(1)}<small>热度指数</small></div>
+      </div>`).join("") || '<div class="card muted">暂无热点事件（需 ≥2 个独立信源）</div>';
+  }
+
+  function renderCum() {
+    const rows = CUM[state.cumCategory] || [];
+    const max = Math.max(1, ...rows.map(r => r.heat));
+    $("#cum-list").innerHTML = rows.map((r, idx) => `
+      <div class="bar-row">
+        <div class="bar-name">${String(idx + 1).padStart(2, "0")} · ${esc(r.name)}</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${(r.heat / max * 100).toFixed(1)}%"></div></div>
+        <div class="bar-val">${Number(r.heat).toFixed(1)} · ${r.reports} 条</div>
+      </div>`).join("") || '<div class="card muted">暂无累积数据</div>';
+  }
+
+  function renderElements() {
+    const ranks = CUM.element || [];
+    const byName = Object.fromEntries(ranks.map(r => [r.name, r]));
+    const max = Math.max(1, ...ranks.map(r => r.heat));
+    $("#element-grid").innerHTML = Object.keys(ELEMENT_NAMES).map(sym => {
+      const r = byName[sym] || { heat: 0, reports: 0 };
+      return `<div class="el-card ${state.element === sym ? "active" : ""}" data-el="${sym}" title="点击查看 ${sym} 相关条目">
+        <div class="el-sym">${sym}</div><div class="el-name">${ELEMENT_NAMES[sym]}</div>
+        <div class="el-bar"><i style="width:${(r.heat / max * 100).toFixed(1)}%"></i></div>
+        <div class="el-stat">热度 ${Number(r.heat).toFixed(1)} · ${r.reports} 条</div>
+      </div>`;
+    }).join("");
+    $("#element-items").innerHTML = state.element
+      ? `<div class="group-title">${esc(state.element)} · ${ELEMENT_NAMES[state.element]} 相关条目</div>` +
+        ITEMS.filter(i => (i.entities && i.entities.elements || []).includes(state.element)).slice(0, 20).map(i => card(i, false)).join("")
+      : "";
+  }
+
+  function renderSources() {
+    const rows = D.sources || [];
+    $("#source-table").innerHTML = `<thead><tr><th>ID</th><th>名称</th><th>区域</th><th>类型</th><th>权重</th><th>状态</th><th>合规口径</th></tr></thead><tbody>` +
+      rows.map(s => `<tr><td><code>${esc(s.id)}</code></td><td>${esc(s.name)}</td>
+        <td>${s.region === "domestic" ? "国内" : "海外"}</td><td>${esc(s.kind)}</td>
+        <td>${Number(s.weight || 1).toFixed(1)}</td>
+        <td>${s.enabled ? '<span class="chip teal">启用</span>' : '<span class="chip">待授权/停用</span>'}</td>
+        <td>${esc(s.compliance || "公开来源")}</td></tr>`).join("") + "</tbody>";
+  }
+
+  function renderApi() {
+    $("#api-grid").innerHTML = [
+      ["REST API v1", "同一份数据通过只读 JSON 接口开放，可直接接入 BI 或脚本。",
+       "python -m src serve --port 8765\nGET /api/v1/items?mode=selected&window=7d\nGET /api/v1/hot-topics\nGET /api/v1/dailies/latest\nGET /llms.txt"],
+      ["MCP Server", "stdio JSON-RPC，暴露 6 个工具与 5 个资源，供 Claude / Cursor / WorkBuddy 直接调用。",
+       '{"mcpServers":{"cmr-frontier-insights":{\n  "command":"python","args":["-m","src","mcp"]\n}}}'],
+      ["定时成刊", "GitHub Actions 每 30 分钟采集，每日北京时间 08:00 出日报并推送 Top5 到飞书。",
+       ".github/workflows/ingest.yml\n.github/workflows/daily.yml\npython -m src pipeline --hours 72"],
+      ["授权 RSS 桥", "微信公众号与 X 白名单 List 通过自有/授权桥接入，令牌只存 .env。",
+       "python -m src bridge --check\n详见 docs/rss-bridges.md"]
+    ].map(([t, d, code]) => `<div class="api-card"><h3>${esc(t)}</h3><p class="muted">${esc(d)}</p><pre>${esc(code)}</pre></div>`).join("");
+  }
+
+  function showDetail(id) {
+    const i = ITEMS.find(x => x.id === id);
+    if (!i) return;
+    const dims = (i.score_details && i.score_details.dimensions) || {};
+    const DIM = { substance: "实质份量", novelty: "信息增量", evidence: "证据强度", mechanism: "机制信息量", transferability: "可迁移性" };
+    const dimHtml = Object.keys(DIM).map(k => `<div class="dim-row"><span>${DIM[k]}</span>
+      <div class="bar-track"><div class="bar-fill" style="width:${Number(dims[k] || 0)}%"></div></div><b>${Number(dims[k] || 0).toFixed(0)}</b></div>`).join("");
+    const ents = Object.entries(i.entities || {}).filter(([, v]) => v && v.length)
+      .map(([k, v]) => `<div class="meta"><b>${esc(k)}</b> ${v.map(esc).join(" · ")}</div>`).join("");
+    $("#modal-body").innerHTML = `
+      <div class="lead-label">条目详情 · ${esc(i.id.slice(0, 10))}</div>
+      <h2 style="margin:6px 0 10px;font-size:20px">${esc(i.title)}</h2>
+      <div class="meta">${chips(i)}<span>${esc(fmtDate(i.published_at))}</span></div>
+      <p class="summary">${esc(i.summary)}</p>
+      ${i.recommendation_reason ? `<p class="reason">推荐理由：${esc(i.recommendation_reason)}</p>` : ""}
+      <div class="group-title">五维评分 · 总分 ${Number(i.score || 0).toFixed(1)}</div>${dimHtml}
+      <p class="muted">评分方法：${esc(METHOD_ZH[(i.score_details || {}).method] || (i.score_details || {}).method || "—")}
+      ${(i.score_details || {}).delta != null ? " · 双评分歧 " + Number(i.score_details.delta).toFixed(1) : ""}</p>
+      <div class="group-title">命中实体</div>${ents || '<p class="muted">无</p>'}
+      <div class="card-foot" style="margin-top:16px">
+        <span class="muted">DOI：${esc(i.doi || "—")} · 事件键：${esc((i.event_key || "").slice(0, 20))}</span>
+        <a href="${esc(i.link)}" target="_blank" rel="noopener">打开原文 ↗</a>
+      </div>`;
+    $("#modal").hidden = false;
+  }
+
+  function switchView(view) {
+    state.view = view;
+    document.querySelectorAll(".view").forEach(s => s.classList.toggle("active", s.id === "view-" + view));
+    document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.view === view));
+    if (view === "hot") renderHot();
+    if (view === "cumulative") renderCum();
+    if (view === "elements") renderElements();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function init() {
+    const saved = localStorage.getItem("cmr-theme");
+    if (saved) document.documentElement.setAttribute("data-theme", saved);
+    $("#theme").onclick = () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("cmr-theme", next);
+    };
+    $("#nav").addEventListener("click", e => {
+      const b = e.target.closest("[data-view]"); if (b) switchView(b.dataset.view);
+    });
+    document.querySelector(".brand").addEventListener("click", e => { e.preventDefault(); switchView("daily"); });
+    $("#hot-tabs").addEventListener("click", e => {
+      const b = e.target.closest("[data-board]"); if (!b) return;
+      state.hotBoard = b.dataset.board;
+      $("#hot-tabs").querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t === b));
+      renderHot();
+    });
+    $("#cum-tabs").innerHTML = Object.keys(CUM_LABELS).map(k =>
+      `<button class="tab ${k === state.cumCategory ? "active" : ""}" data-cum="${k}">${CUM_LABELS[k]}</button>`).join("");
+    $("#cum-tabs").addEventListener("click", e => {
+      const b = e.target.closest("[data-cum]"); if (!b) return;
+      state.cumCategory = b.dataset.cum;
+      $("#cum-tabs").querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t === b));
+      renderCum();
+    });
+    $("#element-grid").addEventListener("click", e => {
+      const c = e.target.closest("[data-el]"); if (!c) return;
+      state.element = state.element === c.dataset.el ? "" : c.dataset.el;
+      renderElements();
+      if (state.element) { switchView("elements"); }
+    });
+    let timer = null;
+    $("#search").addEventListener("input", e => {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        state.q = e.target.value.trim();
+        switchView("daily");
+        renderDaily();
+      }, 180);
+    });
+    document.addEventListener("click", e => {
+      const d = e.target.closest("[data-detail]"); if (d) showDetail(d.dataset.detail);
+    });
+    $("#modal-close").onclick = () => { $("#modal").hidden = true; };
+    $("#modal").addEventListener("click", e => { if (e.target === $("#modal")) $("#modal").hidden = true; });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") $("#modal").hidden = true; });
+
+    renderHero(); renderDaily(); renderHot(); renderCum(); renderElements(); renderSources(); renderApi();
+  }
+  init();
+})();

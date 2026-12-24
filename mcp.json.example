@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "cmr-frontier-insights": {
+      "command": "python",
+      "args": ["-m", "src", "mcp", "--data-dir", "C:/Users/huanh/WorkBuddy/2026-12-24-14-32-10/cmr-frontier-insights/data"],
+      "cwd": "C:/Users/huanh/WorkBuddy/2026-12-24-14-32-10/cmr-frontier-insights"
+    }
+  }
+}

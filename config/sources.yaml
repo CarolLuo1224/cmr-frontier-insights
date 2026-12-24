@@ -1,0 +1,211 @@
+version: 1
+timezone: Asia/Shanghai
+user_agent: CMR-Frontier-Insights/0.1 (+https://github.com/example/cmr-frontier-insights)
+
+channels:
+  - id: nature_chem
+    name: Nature Chemistry
+    kind: rss
+    url: https://www.nature.com/nchem.rss
+    region: overseas
+    lang: en
+    weight: 1.5
+    interval_min: 15
+    enabled: true
+    category: paper
+    tags: chemistry
+
+  - id: nature_mater
+    name: Nature Materials
+    kind: rss
+    url: https://www.nature.com/nmat.rss
+    region: overseas
+    lang: en
+    weight: 1.5
+    interval_min: 15
+    enabled: true
+    category: paper
+    tags: materials
+
+  - id: angew_chemie
+    name: Angewandte Chemie International Edition
+    kind: crossref
+    url: https://api.crossref.org/journals/1433-7851/works
+    issn: 1433-7851
+    region: overseas
+    lang: en
+    weight: 1.3
+    interval_min: 30
+    enabled: true
+    category: paper
+    tags: chemistry
+
+  - id: chemrxiv
+    name: ChemRxiv
+    kind: crossref
+    url: https://api.crossref.org/prefixes/10.26434/works
+    prefix: "10.26434"
+    region: overseas
+    lang: en
+    weight: 1.1
+    interval_min: 30
+    enabled: true
+    category: preprint
+    tags: chemistry,preprint
+
+  - id: arxiv_mtrl
+    name: arXiv cond-mat.mtrl-sci
+    kind: arxiv
+    url: https://export.arxiv.org/api/query
+    query: cat:cond-mat.mtrl-sci
+    region: overseas
+    lang: en
+    weight: 1.1
+    interval_min: 30
+    enabled: true
+    category: preprint
+    tags: materials,preprint
+
+  - id: crossref_openalex
+    name: Crossref + OpenAlex 关键词流
+    kind: scholar
+    url: https://api.openalex.org/works
+    query: rare earth OR perovskite OR electrocatalyst OR solid electrolyte
+    region: overseas
+    lang: en
+    weight: 1.0
+    interval_min: 60
+    enabled: true
+    category: paper
+    tags: cross_disciplinary
+
+  - id: china_rare_earth_assoc
+    name: 中国稀土行业协会
+    kind: ac_rei
+    url: https://ac-rei.org.cn/
+    region: domestic
+    lang: zh
+    weight: 1.6
+    interval_min: 30
+    enabled: true
+    category: policy
+    tags: rare_earth,price,policy
+
+  - id: miit
+    name: 工业和信息化部
+    kind: html_links
+    url: https://www.miit.gov.cn/
+    region: domestic
+    lang: zh
+    weight: 1.6
+    interval_min: 60
+    enabled: true
+    category: policy
+    tags: rare_earth,policy
+
+  - id: mofcom
+    name: 商务部
+    kind: html_links
+    url: https://www.mofcom.gov.cn/
+    region: domestic
+    lang: zh
+    weight: 1.6
+    interval_min: 60
+    enabled: true
+    category: policy
+    tags: export_control,policy
+
+  - id: sciencenet
+    name: 科学网
+    kind: html_links
+    url: https://news.sciencenet.cn/
+    region: domestic
+    lang: zh
+    weight: 1.0
+    interval_min: 30
+    enabled: true
+    category: news
+    tags: chemistry,materials
+
+  - id: cninfo
+    name: 巨潮资讯网公告
+    kind: cninfo
+    url: http://www.cninfo.com.cn/new/hisAnnouncement/query
+    region: domestic
+    lang: zh
+    weight: 0.9
+    interval_min: 60
+    enabled: true
+    category: industry
+    tags: rare_earth,listed_company
+
+  - id: wechat_whitelist
+    name: 微信公众号白名单 RSS 桥
+    kind: rss_bridge
+    url: ""
+    urls_env: CMR_WECHAT_BRIDGE_URLS
+    region: domestic
+    lang: zh
+    weight: 1.0
+    interval_min: 30
+    enabled: false
+    category: news
+    tags: wechat,whitelist
+    compliance: whitelist_authorized
+    auth_token_env: CMR_WECHAT_BRIDGE_TOKEN
+    auth_header: Authorization
+    auth_scheme: Bearer
+    allow_accounts: []
+    allow_keywords: []
+    note: 仅接已授权 WeWeRSS/自建桥；.env 配 CMR_WECHAT_BRIDGE_URLS 与 TOKEN；详见 docs/rss-bridges.md
+
+  - id: x_whitelist
+    name: X 白名单 List RSS 桥
+    kind: rss_bridge
+    url: ""
+    urls_env: CMR_X_BRIDGE_URLS
+    region: overseas
+    lang: en
+    weight: 0.8
+    interval_min: 15
+    enabled: false
+    category: social
+    tags: x,whitelist
+    compliance: official_api_or_authorized_list
+    auth_token_env: CMR_X_BRIDGE_TOKEN
+    auth_header: Authorization
+    auth_scheme: Bearer
+    allow_authors: []
+    allow_keywords: []
+    note: X API v2 白名单 List 或授权 RSS 桥；.env 配 CMR_X_BRIDGE_URLS 与 TOKEN；详见 docs/rss-bridges.md
+
+  - id: usgs
+    name: USGS Mineral Commodity Summaries
+    kind: rss_bridge
+    url: ""
+    urls_env: CMR_USGS_FEED_URLS
+    region: overseas
+    lang: en
+    weight: 1.5
+    interval_min: 1440
+    enabled: false
+    category: policy
+    tags: rare_earth,critical_minerals
+    compliance: public_government_source
+    allow_keywords: [rare earth, critical mineral, 稀土, 关键矿产]
+    note: 官方以年度报告/PDF 发布，可配置官方更新 RSS 或手工登记入口
+
+  - id: mrs_meeting
+    name: MRS / ACS / TMS 会议摘要
+    kind: rss_bridge
+    url: ""
+    urls_env: CMR_CONFERENCE_FEED_URLS
+    region: overseas
+    lang: en
+    weight: 1.2
+    interval_min: 1440
+    enabled: false
+    category: conference
+    tags: conference
+    compliance: public_conference_program
+    note: 会期按会议官网议程与摘要 PDF 单独跑批处理

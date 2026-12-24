@@ -1,0 +1,37 @@
+"""采集器分发：按 sources.yaml 的 kind 路由到对应实现。"""
+from __future__ import annotations
+
+import datetime as dt
+import logging
+from typing import Any
+
+from ..models import Item
+from ..util import UTC
+from . import bridge, rss, scholar, web
+
+log = logging.getLogger("cmr.collectors")
+
+
+def collect_channel(channel: dict[str, Any], since: dt.datetime | None = None,
+                    ua: str = "CMR-Frontier-Insights/0.1") -> list[Item]:
+    if not channel.get("enabled", True) or not channel.get("url"):
+        return []
+    since = since or (dt.datetime.now(UTC) - dt.timedelta(days=3))
+    kind = channel.get("kind", "rss")
+    try:
+        if kind == "rss":
+            raw = rss.collect(channel, since, ua)
+        elif kind == "rss_bridge":
+            raw = bridge.collect(channel, since, ua)
+        elif kind in ("crossref", "arxiv", "scholar"):
+            raw = scholar.collect(channel, since, ua)
+        elif kind in ("html_links", "cninfo", "ac_rei"):
+            raw = web.collect(channel, since, ua)
+        else:
+            log.warning("未知采集类型 %s (%s)", kind, channel["id"])
+            return []
+    except Exception as exc:  # 单通道失败不影响其他通道
+        log.warning("采集失败 %s: %s", channel["id"], exc)
+        return []
+    log.info("通道 %-24s 抓取 %d 条", channel["id"], len(raw))
+    return raw

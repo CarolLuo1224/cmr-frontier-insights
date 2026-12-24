@@ -1,0 +1,39 @@
+version: 1
+description: 热度口径；所有权重可按实际噪音水平调整
+
+windows:
+  realtime_hours: 48
+  weekly_days: 7
+  monthly_days: 30
+  cumulative_days: 7
+  peak_hours: 24
+
+formula:
+  decay_half_life_hours: 24
+  bilingual_bonus: 0.5
+  price_policy_shock_bonus: 0.3
+
+region_weights:
+  overseas: 1.0
+  domestic: 1.0
+
+kind_weights:
+  policy: 1.5
+  paper: 1.2
+  preprint: 1.1
+  industry: 1.0
+  news: 0.9
+  social: 0.7
+
+leaderboards:
+  realtime_min_sources: 2
+  realtime_limit: 20
+  weekly_limit: 20
+  monthly_limit: 20
+  cumulative_limit: 20
+  cumulative_categories: [element, material, mechanism, institution, policy, company, price_target]
+
+dedup:
+  same_event_hours: 72
+  title_similarity_threshold: 0.72
+  entity_overlap_min: 2

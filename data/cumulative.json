@@ -1,0 +1,221 @@
+{
+  "element": [
+    {
+      "name": "Dy",
+      "heat": 4.32,
+      "reports": 3
+    },
+    {
+      "name": "Nd",
+      "heat": 2.45,
+      "reports": 2
+    },
+    {
+      "name": "Tb",
+      "heat": 1.87,
+      "reports": 1
+    },
+    {
+      "name": "Y",
+      "heat": 1.2,
+      "reports": 1
+    },
+    {
+      "name": "Eu",
+      "heat": 1.2,
+      "reports": 1
+    },
+    {
+      "name": "Gd",
+      "heat": 1.2,
+      "reports": 1
+    },
+    {
+      "name": "Sm",
+      "heat": 1.2,
+      "reports": 1
+    },
+    {
+      "name": "Ce",
+      "heat": 1.05,
+      "reports": 1
+    },
+    {
+      "name": "Sc",
+      "heat": 0.78,
+      "reports": 1
+    }
+  ],
+  "material": [
+    {
+      "name": "稀土永磁",
+      "heat": 5.31,
+      "reports": 4
+    },
+    {
+      "name": "高分子",
+      "heat": 1.53,
+      "reports": 2
+    },
+    {
+      "name": "稀土催化",
+      "heat": 1.05,
+      "reports": 1
+    },
+    {
+      "name": "稀土矿物",
+      "heat": 0.94,
+      "reports": 1
+    },
+    {
+      "name": "分子筛",
+      "heat": 0.89,
+      "reports": 1
+    },
+    {
+      "name": "钙钛矿",
+      "heat": 0.69,
+      "reports": 1
+    },
+    {
+      "name": "电池正极",
+      "heat": 0.35,
+      "reports": 2
+    }
+  ],
+  "mechanism": [
+    {
+      "name": "界面与表面",
+      "heat": 14.47,
+      "reports": 16
+    },
+    {
+      "name": "表征方法",
+      "heat": 7.19,
+      "reports": 8
+    },
+    {
+      "name": "合成与制备",
+      "heat": 5.74,
+      "reports": 5
+    },
+    {
+      "name": "缺陷与掺杂",
+      "heat": 4.44,
+      "reports": 4
+    },
+    {
+      "name": "催化机理",
+      "heat": 3.59,
+      "reports": 4
+    },
+    {
+      "name": "4f 电子与晶场",
+      "heat": 1.67,
+      "reports": 1
+    },
+    {
+      "name": "离子输运",
+      "heat": 1.2,
+      "reports": 1
+    }
+  ],
+  "institution": [
+    {
+      "name": "工信部",
+      "heat": 10.54,
+      "reports": 4
+    },
+    {
+      "name": "北方稀土",
+      "heat": 1.96,
+      "reports": 3
+    },
+    {
+      "name": "中国稀土集团",
+      "heat": 0.18,
+      "reports": 1
+    }
+  ],
+  "policy": [
+    {
+      "name": "稀土管理条例",
+      "heat": 6.2,
+      "reports": 2
+    },
+    {
+      "name": "标准与合规",
+      "heat": 4.4,
+      "reports": 6
+    },
+    {
+      "name": "总量调控指标",
+      "heat": 4.34,
+      "reports": 2
+    }
+  ],
+  "company": [
+    {
+      "name": "工信部",
+      "heat": 10.54,
+      "reports": 4
+    },
+    {
+      "name": "北方稀土",
+      "heat": 1.96,
+      "reports": 3
+    },
+    {
+      "name": "中国稀土集团",
+      "heat": 0.18,
+      "reports": 1
+    }
+  ],
+  "price_target": [
+    {
+      "name": "Dy",
+      "heat": 4.32,
+      "reports": 3
+    },
+    {
+      "name": "Nd",
+      "heat": 2.45,
+      "reports": 2
+    },
+    {
+      "name": "Tb",
+      "heat": 1.87,
+      "reports": 1
+    },
+    {
+      "name": "Y",
+      "heat": 1.2,
+      "reports": 1
+    },
+    {
+      "name": "Eu",
+      "heat": 1.2,
+      "reports": 1
+    },
+    {
+      "name": "Gd",
+      "heat": 1.2,
+      "reports": 1
+    },
+    {
+      "name": "Sm",
+      "heat": 1.2,
+      "reports": 1
+    },
+    {
+      "name": "Ce",
+      "heat": 1.05,
+      "reports": 1
+    },
+    {
+      "name": "Sc",
+      "heat": 0.78,
+      "reports": 1
+    }
+  ]
+}

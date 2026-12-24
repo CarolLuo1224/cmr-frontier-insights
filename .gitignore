@@ -1,0 +1,8 @@
+data/*.sqlite3
+data/*.sqlite3-*
+data/bundle.js
+web/data/bundle.js
+.env
+__pycache__/
+*.pyc
+.pytest_cache/

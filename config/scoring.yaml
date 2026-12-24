@@ -1,0 +1,32 @@
+version: 1
+description: 精选评分规则；双次独立打分取均值，分歧超过 15 分交由仲裁
+
+prefilter:
+  min_domain_keyword_hits: 1
+  min_title_or_summary_chars: 30
+  drop_title_patterns: [招聘, 广告, 促销, 课程推广, 展会招商]
+  drop_if_no_data_patterns: [签约, 战略合作, 意向协议, 挂牌成立]
+  keep_policy_override: true
+  min_relevance_score: 25
+
+dimensions:
+  - {id: substance, zh: 实质份量, weight: 0.25, rubric: 性能提升幅度、是否有对照与误差棒、是否可重复可放大}
+  - {id: novelty, zh: 信息增量, weight: 0.20, rubric: 相对已有文献与材料数据库是否为新体系或新机制}
+  - {id: evidence, zh: 证据强度, weight: 0.25, rubric: 同行评审实验 > 预印本 > 会议摘要 > 企业宣称；计算与实验须区分}
+  - {id: mechanism, zh: 机制信息量, weight: 0.15, rubric: 是否解释构效关系、4f 电子与晶场、缺陷界面或反应路径}
+  - {id: transferability, zh: 可迁移性与影响面, weight: 0.15, rubric: 元素替代、工艺兼容、供应链可行性与下游撬动}
+
+evidence_bonus:
+  peer_reviewed_experiment: 10
+  preprint: 0
+  conference_abstract: -5
+  company_claim: -10
+  includes_raw_data_or_code: 5
+  independent_validation: 8
+  strategic_element_trigger: 5
+
+thresholds:
+  selected: 70
+  daily_lead: 85
+  arbitration_delta: 15
+  max_selected_per_day: 30
