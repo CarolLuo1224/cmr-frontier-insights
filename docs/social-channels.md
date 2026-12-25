@@ -23,9 +23,11 @@
 
 ### 1. X / Twitter（X API v2）
 
-1. 登录 https://developer.x.com → 创建 Free / Basic Project 与 App。
-2. 在 App 的 **Keys and tokens** 生成 **Bearer Token**（只需要 Bearer，不需要 OAuth 1.0a）。
-3. 在 GitHub 仓库 **Settings → Secrets and variables → Actions → Secrets（不是 Variables 标签）→ New repository secret** 添加 `CMR_X_BEARER_TOKEN`。
+1. 登录 https://developer.x.com（或新版 https://console.x.com）→ 接受开发者协议 → 创建 Project 与 App。
+2. 在 App 的 **Keys and tokens** 标签页生成 **Bearer Token**（只需要 Bearer，不需要 OAuth 1.0a / Access Token）。它只显示一次，立刻复制。
+   - 外观：一串以 `AAAAAAAAAAAAAAAAAAAAA` 开头的超长字母数字串（通常 100+ 字符），**不含 `Bearer ` 前缀**。
+   - 注意：X API 现为按量计费，读取推文需在 Console → Billing 充值额度（约 $0.005/条），否则会返回 `402 CreditsDepleted` 或 `403 client-not-enrolled`；建议设置月支出上限。
+3. 在 GitHub 仓库 **Settings → Secrets and variables → Actions → Secrets（不是 Variables 标签）→ New repository secret** 添加 `CMR_X_BEARER_TOKEN`，Secret 栏只粘贴纯 Token。
 4. 编辑 `config/sources.yaml` 中 `x_api_v2` 的 `enabled: true` 并推送。
 
 > `ingest.yml` 与 `daily.yml` 已把这些 Secrets 注入为同名环境变量，无需再改工作流。Secrets 加密存储且不会回显到日志；Variables 是明文，切勿把 Token / API Key 放进去。
@@ -38,8 +40,10 @@
 
 ### 2. YouTube（Data API v3）
 
-1. 打开 https://console.cloud.google.com → 新建项目 → **启用 YouTube Data API v3** → **Credentials → Create credentials → API key**。
-2. 在 Actions Secrets 添加 `CMR_YOUTUBE_API_KEY`。
+1. 打开 https://console.cloud.google.com → 新建项目 → **API 和服务 → 库** 启用 **YouTube Data API v3** → **API 和服务 → 凭据 → 创建凭据 → API 密钥**。
+   - 外观：以 `AIza` 开头的约 39 位字母数字串（可含 `-`、`_`），例如 `AIza...`；不要复制「OAuth 2.0 客户端 ID」里那串 `xxx.apps.googleusercontent.com`。
+   - 免费配额 10,000 units/天，本通道每小时检索一次（search.list 100 units/次）约 2,400 units/天，额度内足够。
+2. 在 Actions Secrets 添加 `CMR_YOUTUBE_API_KEY`，Secret 栏只粘贴纯 Key。
 3. 将 `youtube_api` 的 `enabled: true` 并推送。
 
 默认按 `query` 抓最新公开视频并补 `statistics`（播放/点赞/评论数）；若只跟特定机构频道，可加 `channel_id` 限定。免费配额 10,000 units/天，按每 60 分钟轮询一次足够。
