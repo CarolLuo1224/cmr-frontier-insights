@@ -26,6 +26,8 @@ jobs:
       CMR_WECHAT_BRIDGE_TOKEN: ${{ secrets.CMR_WECHAT_BRIDGE_TOKEN }}
       CMR_X_BRIDGE_URLS: ${{ secrets.CMR_X_BRIDGE_URLS }}
       CMR_X_BRIDGE_TOKEN: ${{ secrets.CMR_X_BRIDGE_TOKEN }}
+      CMR_XMOL_BRIDGE_URLS: ${{ secrets.CMR_XMOL_BRIDGE_URLS }}
+      CMR_XMOL_BRIDGE_TOKEN: ${{ secrets.CMR_XMOL_BRIDGE_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

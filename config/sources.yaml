@@ -320,6 +320,26 @@ channels:
     allow_keywords: [rare earth, neodymium, dysprosium, perovskite, electrolyte, 稀土, 钕铁硼, materials]
     note: 在外网机器部署 RSSHub，把 X List / YouTube 频道 / LinkedIn 公司页转成 RSS；.env 配 CMR_SOCIAL_RSS_URLS
 
+  - id: xmol_wechat_bridge
+    name: X-MOL资讯（微信公众号授权桥）
+    kind: rss_bridge
+    url: ""
+    urls_env: CMR_XMOL_BRIDGE_URLS
+    region: domestic
+    lang: zh
+    weight: 1.2
+    interval_min: 60
+    enabled: false
+    category: news
+    tags: xmol,wechat,authorized_bridge,chemistry,materials
+    compliance: whitelist_authorized
+    auth_token_env: CMR_XMOL_BRIDGE_TOKEN
+    auth_header: Authorization
+    auth_scheme: Bearer
+    allow_accounts: [X-MOL资讯]
+    allow_keywords: [稀土, 催化, 电池, 钙钛矿, 材料, 化学, 分子, 合成, 表征, Nature, Science, JACS, Angew]
+    note: 通过自建 WeWeRSS 等授权桥订阅「X-MOL资讯」公众号；仅收标题/摘要/原文链接，不全文转载；详见 docs/xmol-integration.md
+
   - id: linkedin_bridge
     name: LinkedIn 公司/人物授权桥
     kind: rss_bridge

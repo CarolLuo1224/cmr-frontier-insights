@@ -55,12 +55,13 @@ def process_store(store: Store, hours: int = 168) -> list[Item]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser("cmr", description="化学·材料·稀土前沿动态系统")
-    parser.add_argument("command", choices=["ingest", "score", "daily", "pipeline", "status", "serve", "bridge", "mcp"])
+    parser.add_argument("command", choices=["ingest", "score", "daily", "pipeline", "status", "serve", "bridge", "mcp", "import-xmol"])
     parser.add_argument("--offline", action="store_true", help="使用内置样例数据，不联网")
     parser.add_argument("--hours", type=int, default=72, help="采集回溯窗口（小时）")
     parser.add_argument("--data-dir", default=str(ROOT / "data"))
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--check", action="store_true", help="仅自检 RSS 桥配置与连通性")
+    parser.add_argument("--file", default="", help="import-xmol 的题录文件路径（DOI 列表 / BibTeX / CSV）")
     args = parser.parse_args(argv)
 
     if args.command == "mcp":
@@ -86,6 +87,16 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "status":
             print(json.dumps({"total_items": store.count(), "config": str(ROOT / "config")},
                              ensure_ascii=False, indent=2))
+            return 0
+        if args.command == "import-xmol":
+            if not args.file:
+                parser.error("import-xmol 需要 --file <题录文件>")
+            from .collectors.xmol_import import import_xmol
+            cfg = load_config()
+            result = import_xmol(args.file, store, cfg.get("user_agent", "CMR-Frontier-Insights/0.1"))
+            items = process_store(store)
+            result.update(render_daily(items, Path(args.data_dir)))
+            print(json.dumps(result, ensure_ascii=False, indent=2))
             return 0
         if args.command == "serve":
             from .server import serve

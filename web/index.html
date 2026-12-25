@@ -22,6 +22,7 @@
         <button class="nav-btn" data-view="hot" title="热点榜"><span class="nav-ico">♨</span><span class="nav-txt">热点</span></button>
         <button class="nav-btn" data-view="cumulative" title="累积热度"><span class="nav-ico">▥</span><span class="nav-txt">累积</span></button>
         <button class="nav-btn" data-view="elements" title="元素追踪"><span class="nav-ico">◈</span><span class="nav-txt">元素</span></button>
+        <button class="nav-btn" data-view="analysis" title="X-MOL 联动与数据分析"><span class="nav-ico">◫</span><span class="nav-txt">分析</span></button>
         <button class="nav-btn" data-view="api" title="开放接口"><span class="nav-ico">⌘</span><span class="nav-txt">接口</span></button>
       </nav>
 
@@ -93,6 +94,29 @@
           </div>
           <div id="element-grid" class="element-grid"></div>
           <div id="element-items" class="element-items"></div>
+        </section>
+
+        <section id="view-analysis" class="view">
+          <div class="section-head">
+            <div>
+              <h2>X-MOL 联动与数据分析</h2>
+              <p class="muted">检索入口直达 X-MOL；统计完全基于本站已收录条目，不抓取站内检索结果</p>
+            </div>
+          </div>
+
+          <div class="console-card">
+            <div class="console-head"><div class="lead-label">X-MOL 检索台</div>
+              <span class="muted">输入关键词或 DOI，跳转 X-MOL 查询，并在下方即时分析本站相关条目</span></div>
+            <div class="console-form">
+              <input id="xmol-q" type="search" placeholder="例如：rare earth、钙钛矿、perovskite、10.1038/…" aria-label="X-MOL 检索词">
+              <button class="tab active" id="xmol-news" type="button">资讯检索 ↗</button>
+              <button class="tab" id="xmol-paper" type="button">期刊频道 ↗</button>
+              <button class="tab" id="xmol-zd" type="button">文献直达 ↗</button>
+            </div>
+            <div id="xmol-topic" class="topic-panel"></div>
+          </div>
+
+          <div id="analysis-body"></div>
         </section>
 
         <!-- 信源注册表由持口令解锁后动态注入，默认不出现在页面 DOM 中 -->
