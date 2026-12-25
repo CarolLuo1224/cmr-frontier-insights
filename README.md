@@ -73,7 +73,7 @@ tests/           test_pipeline.py · test_bridges.py · test_llm_scoring.py · t
 
 ## 定时任务
 
-- `ingest.yml`：每 30 分钟采集一次
+- `ingest.yml`：每 2 小时采集一次
 - `daily.yml`：每天 UTC 00:00（北京时间 08:00）打分成刊并推送飞书
 - `ci.yml`：PR/Push 跑单元测试、离线全链路与 MCP 冒烟测试
 - `pages.yml`：部署静态站到 GitHub Pages

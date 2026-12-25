@@ -9,105 +9,124 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
+  <div class="app">
+    <!-- 左侧固定导航栏 -->
+    <aside class="sidebar">
       <a class="brand" href="#daily" data-view="daily">
         <span class="brand-mark">CMR</span>
         <span class="brand-text"><strong>Frontier Insights</strong><small>化学 · 材料 · 稀土</small></span>
       </a>
-      <nav class="nav" id="nav">
-        <button class="nav-btn active" data-view="daily">日报精选</button>
-        <button class="nav-btn" data-view="hot">热点榜</button>
-        <button class="nav-btn" data-view="cumulative">累积热度</button>
-        <button class="nav-btn" data-view="elements">元素追踪</button>
-        <button class="nav-btn" data-view="sources">信源</button>
-        <button class="nav-btn" data-view="api">开放接口</button>
-      </nav>
-      <div class="top-actions">
+
+      <div class="side-search">
         <input id="search" type="search" placeholder="检索标题 / 摘要 / 元素…" aria-label="检索条目">
-        <button id="theme" class="icon-btn" title="切换主题" aria-label="切换主题">◐</button>
       </div>
+
+      <nav class="nav" id="nav" aria-label="主导航">
+        <div class="nav-group-label">情报浏览</div>
+        <button class="nav-btn active" data-view="daily"><span class="nav-ico">▤</span>日报精选</button>
+        <button class="nav-btn" data-view="hot"><span class="nav-ico">♨</span>热点榜</button>
+        <button class="nav-btn" data-view="cumulative"><span class="nav-ico">▥</span>累积热度</button>
+        <button class="nav-btn" data-view="elements"><span class="nav-ico">◈</span>元素追踪</button>
+        <div class="nav-group-label">数据与系统</div>
+        <button class="nav-btn" data-view="sources"><span class="nav-ico">☷</span>信源注册表</button>
+        <button class="nav-btn" data-view="api"><span class="nav-ico">⌘</span>开放接口</button>
+      </nav>
+
+      <div class="side-foot">
+        <div class="status-box">
+          <div class="status-line"><span class="pulse"></span> 自动运行 · 每 2 小时</div>
+          <div class="muted" id="hero-date">—</div>
+        </div>
+        <div class="side-links">
+          <button id="theme" class="icon-btn" title="切换主题" aria-label="切换主题">◐</button>
+          <a class="icon-btn" href="llms.txt" title="llms.txt" aria-label="llms.txt">TXT</a>
+          <a class="icon-btn" href="https://github.com/CarolLuo1224/cmr-frontier-insights" target="_blank" rel="noopener" title="GitHub 仓库" aria-label="GitHub 仓库">GH</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 右侧内容栏 -->
+    <div class="main-wrap">
+      <section class="hero">
+        <div class="hero-inner">
+          <div class="hero-left">
+            <div class="eyebrow"><span class="dot"></span> DAILY INTELLIGENCE · <span id="hero-date-main">—</span></div>
+            <h1>化学 · 材料 · 稀土前沿情报</h1>
+            <p class="subtitle">盯住顶刊、预印本、监管指标与价格行情；按机制与证据打分精选，将同一事件的多方报道归并，每天早上成刊。</p>
+          </div>
+          <div class="stats" id="stats"></div>
+        </div>
+      </section>
+
+      <main class="container">
+        <section id="view-daily" class="view active">
+          <div id="daily-content"></div>
+        </section>
+
+        <section id="view-hot" class="view">
+          <div class="section-head">
+            <div>
+              <h2>热点事件榜</h2>
+              <p class="muted">多源独立报道归并 · 权重 × 跨语种扩散 × 时间衰减</p>
+            </div>
+            <div class="tabs" id="hot-tabs">
+              <button class="tab active" data-board="realtime">实时 48h</button>
+              <button class="tab" data-board="weekly">周榜</button>
+              <button class="tab" data-board="monthly">月榜</button>
+            </div>
+          </div>
+          <div id="hot-list" class="rank-list"></div>
+        </section>
+
+        <section id="view-cumulative" class="view">
+          <div class="section-head">
+            <div>
+              <h2>累积热度榜</h2>
+              <p class="muted">近 7 天按元素 / 材料 / 机理 / 机构 / 政策等维度累计</p>
+            </div>
+            <div class="tabs" id="cum-tabs"></div>
+          </div>
+          <div id="cum-list" class="rank-list"></div>
+        </section>
+
+        <section id="view-elements" class="view">
+          <div class="section-head">
+            <div>
+              <h2>17 种稀土元素追踪</h2>
+              <p class="muted">La–Lu + Sc + Y · 点击元素查看相关精选条目</p>
+            </div>
+          </div>
+          <div id="element-grid" class="element-grid"></div>
+          <div id="element-items" class="element-items"></div>
+        </section>
+
+        <section id="view-sources" class="view">
+          <div class="section-head">
+            <div>
+              <h2>信源注册表</h2>
+              <p class="muted">来自 <code>config/sources.yaml</code> · 授权桥凭据不入库</p>
+            </div>
+          </div>
+          <div class="table-wrap"><table id="source-table"></table></div>
+        </section>
+
+        <section id="view-api" class="view">
+          <div class="section-head">
+            <div>
+              <h2>开放接口</h2>
+              <p class="muted">同一份数据同时供人、Agent 与订阅器使用</p>
+            </div>
+          </div>
+          <div class="api-grid" id="api-grid"></div>
+        </section>
+      </main>
+
+      <footer class="footer container">
+        <p><strong>合规说明</strong>：仅展示标题、摘要、原文链接与署名，不全文转载付费正文；价格与上市公司信息仅作新闻线索，不构成投资建议；社媒与公众号通道仅使用官方 API 或授权白名单。</p>
+        <p class="muted">CMR Frontier Insights · 零外部依赖 · 由 GitHub Actions 每 2 小时定时更新 · <a href="llms.txt">llms.txt</a></p>
+      </footer>
     </div>
-  </header>
-
-  <section class="hero">
-    <div class="hero-inner">
-      <div class="hero-left">
-        <div class="eyebrow"><span class="dot"></span> DAILY INTELLIGENCE · <span id="hero-date">—</span></div>
-        <h1>化学 · 材料 · 稀土前沿情报</h1>
-        <p class="subtitle">盯住顶刊、预印本、监管指标与价格行情；按机制与证据打分精选，将同一事件的多方报道归并，每天早上成刊。</p>
-      </div>
-      <div class="stats" id="stats"></div>
-    </div>
-  </section>
-
-  <main class="container">
-    <section id="view-daily" class="view active">
-      <div id="daily-content"></div>
-    </section>
-
-    <section id="view-hot" class="view">
-      <div class="section-head">
-        <div>
-          <h2>热点事件榜</h2>
-          <p class="muted">多源独立报道归并 · 权重 × 跨语种扩散 × 时间衰减</p>
-        </div>
-        <div class="tabs" id="hot-tabs">
-          <button class="tab active" data-board="realtime">实时 48h</button>
-          <button class="tab" data-board="weekly">周榜</button>
-          <button class="tab" data-board="monthly">月榜</button>
-        </div>
-      </div>
-      <div id="hot-list" class="rank-list"></div>
-    </section>
-
-    <section id="view-cumulative" class="view">
-      <div class="section-head">
-        <div>
-          <h2>累积热度榜</h2>
-          <p class="muted">近 7 天按元素 / 材料 / 机理 / 机构 / 政策等维度累计</p>
-        </div>
-        <div class="tabs" id="cum-tabs"></div>
-      </div>
-      <div id="cum-list" class="rank-list"></div>
-    </section>
-
-    <section id="view-elements" class="view">
-      <div class="section-head">
-        <div>
-          <h2>17 种稀土元素追踪</h2>
-          <p class="muted">La–Lu + Sc + Y · 点击元素查看相关精选条目</p>
-        </div>
-      </div>
-      <div id="element-grid" class="element-grid"></div>
-      <div id="element-items" class="element-items"></div>
-    </section>
-
-    <section id="view-sources" class="view">
-      <div class="section-head">
-        <div>
-          <h2>信源注册表</h2>
-          <p class="muted">来自 <code>config/sources.yaml</code> · 授权桥凭据不入库</p>
-        </div>
-      </div>
-      <div class="table-wrap"><table id="source-table"></table></div>
-    </section>
-
-    <section id="view-api" class="view">
-      <div class="section-head">
-        <div>
-          <h2>开放接口</h2>
-          <p class="muted">同一份数据同时供人、Agent 与订阅器使用</p>
-        </div>
-      </div>
-      <div class="api-grid" id="api-grid"></div>
-    </section>
-  </main>
-
-  <footer class="footer container">
-    <p><strong>合规说明</strong>：仅展示标题、摘要、原文链接与署名，不全文转载付费正文；价格与上市公司信息仅作新闻线索，不构成投资建议；社媒与公众号通道仅使用官方 API 或授权白名单。</p>
-    <p class="muted">CMR Frontier Insights · 零外部依赖 · 由 GitHub Actions 定时更新 · <a href="../llms.txt">llms.txt</a></p>
-  </footer>
+  </div>
 
   <div class="modal-backdrop" id="modal" hidden>
     <div class="modal-card" role="dialog" aria-modal="true">

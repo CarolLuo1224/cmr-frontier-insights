@@ -1,0 +1,11 @@
+# CMR Frontier Insights
+
+> 化学·材料·稀土前沿情报：顶刊、预印本、监管指标与价格行情，按机制与证据打分精选，每日成刊。
+
+- 站点：https://carolluo1224.github.io/cmr-frontier-insights/
+- 仓库：https://github.com/CarolLuo1224/cmr-frontier-insights
+- 数据包：data/bundle.js（同源 JSON，供静态站与脚本读取）
+- 日报：data/daily-latest.md
+- 本地 API：`python -m src serve --port 8765` 提供 /api/v1/items、/api/v1/hot-topics、/api/v1/dailies/latest、/llms.txt
+- MCP Server：`python -m src mcp`（stdio JSON-RPC，6 个工具 / 5 个资源）
+- 更新频率：每 2 小时采集，每日北京时间 08:00 出日报

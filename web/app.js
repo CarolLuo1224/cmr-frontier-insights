@@ -60,7 +60,8 @@
   }
 
   function renderHero() {
-    $("#hero-date").textContent = fmtDay(D.date || D.generatedAt);
+    const dayText = fmtDay(D.date || D.generatedAt);
+    ["#hero-date", "#hero-date-main"].forEach(sel => { const el = $(sel); if (el) el.textContent = dayText; });
     const c = D.counts || { items: ITEMS.length, selected: SELECTED.length, hot: (HOT.realtime || []).length };
     $("#stats").innerHTML = [
       [c.items, "收录条目"], [c.selected, "精选"], [c.hot, "热点事件"], [(D.sources || []).filter(s => s.enabled).length, "启用通道"]
@@ -180,7 +181,7 @@
        "python -m src serve --port 8765\nGET /api/v1/items?mode=selected&window=7d\nGET /api/v1/hot-topics\nGET /api/v1/dailies/latest\nGET /llms.txt"],
       ["MCP Server", "stdio JSON-RPC，暴露 6 个工具与 5 个资源，供 Claude / Cursor / WorkBuddy 直接调用。",
        '{"mcpServers":{"cmr-frontier-insights":{\n  "command":"python","args":["-m","src","mcp"]\n}}}'],
-      ["定时成刊", "GitHub Actions 每 30 分钟采集，每日北京时间 08:00 出日报并推送 Top5 到飞书。",
+      ["定时成刊", "GitHub Actions 每 2 小时采集，每日北京时间 08:00 出日报并推送 Top5 到飞书。",
        ".github/workflows/ingest.yml\n.github/workflows/daily.yml\npython -m src pipeline --hours 72"],
       ["授权 RSS 桥", "微信公众号与 X 白名单 List 通过自有/授权桥接入，令牌只存 .env。",
        "python -m src bridge --check\n详见 docs/rss-bridges.md"]
