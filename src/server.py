@@ -62,6 +62,7 @@ def make_handler(data_dir: Path):
                 "/app.js": (WEB / "app.js", "application/javascript; charset=utf-8"),
                 "/bundle.js": (data_dir / "bundle.js", "application/javascript; charset=utf-8"),
                 "/data/bundle.js": (WEB / "data" / "bundle.js", "application/javascript; charset=utf-8"),
+                "/data/registry.js": (WEB / "data" / "registry.js", "application/javascript; charset=utf-8"),
                 "/favicon.ico": (WEB / "favicon.ico", "image/x-icon"),
             }
             if path in static:

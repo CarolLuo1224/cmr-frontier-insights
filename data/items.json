@@ -68,7 +68,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -106,7 +106,7 @@
       "policy_numbers": []
     },
     "relevance": 35.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -144,7 +144,7 @@
       "policy_numbers": []
     },
     "relevance": 35.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -180,7 +180,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -218,7 +218,7 @@
       "policy_numbers": []
     },
     "relevance": 35.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -256,7 +256,7 @@
       "policy_numbers": []
     },
     "relevance": 35.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -292,7 +292,7 @@
       "policy_numbers": []
     },
     "relevance": 34.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -330,7 +330,7 @@
       "policy_numbers": []
     },
     "relevance": 35.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -368,7 +368,7 @@
       "policy_numbers": []
     },
     "relevance": 35.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -496,7 +496,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -578,7 +578,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -614,7 +614,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -650,7 +650,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -730,7 +730,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -766,7 +766,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -802,7 +802,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -889,7 +889,7 @@
       "policy_numbers": []
     },
     "relevance": 29.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -925,7 +925,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -961,7 +961,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -997,7 +997,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -1077,7 +1077,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -1113,7 +1113,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -1194,7 +1194,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -1230,7 +1230,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -1402,7 +1402,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -1484,7 +1484,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -1520,7 +1520,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -1600,7 +1600,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -1730,7 +1730,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -1810,7 +1810,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -1934,7 +1934,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -2014,7 +2014,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -2050,7 +2050,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -2128,7 +2128,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -2164,7 +2164,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -2200,7 +2200,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -2236,7 +2236,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -2360,7 +2360,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -2396,7 +2396,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -2655,7 +2655,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -2691,7 +2691,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -2905,7 +2905,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -2943,7 +2943,7 @@
       "policy_numbers": []
     },
     "relevance": 29.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -2981,7 +2981,7 @@
       "policy_numbers": []
     },
     "relevance": 29.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -3017,7 +3017,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -3143,7 +3143,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -3532,7 +3532,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -3656,7 +3656,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -4001,7 +4001,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -4037,7 +4037,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -4157,7 +4157,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -4954,7 +4954,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -5301,7 +5301,7 @@
       "policy_numbers": []
     },
     "relevance": 29.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -5427,7 +5427,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -5551,7 +5551,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -5763,7 +5763,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -5799,7 +5799,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -5923,7 +5923,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -5959,7 +5959,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -5995,7 +5995,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6031,7 +6031,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6067,7 +6067,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6103,7 +6103,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6139,7 +6139,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6175,7 +6175,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6211,7 +6211,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6247,7 +6247,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6283,7 +6283,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6319,7 +6319,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6355,7 +6355,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6391,7 +6391,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6427,7 +6427,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6463,7 +6463,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6501,7 +6501,7 @@
       "policy_numbers": []
     },
     "relevance": 53.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6537,7 +6537,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6573,7 +6573,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6609,7 +6609,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6645,7 +6645,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6681,7 +6681,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6717,7 +6717,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6753,7 +6753,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6789,7 +6789,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6825,7 +6825,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6861,7 +6861,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6897,7 +6897,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -6975,7 +6975,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7011,7 +7011,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7047,7 +7047,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7083,7 +7083,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7119,7 +7119,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7155,7 +7155,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7191,7 +7191,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7227,7 +7227,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7263,7 +7263,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7299,7 +7299,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7335,7 +7335,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7371,7 +7371,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7407,7 +7407,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7443,7 +7443,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7479,7 +7479,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7515,7 +7515,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7595,7 +7595,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7675,7 +7675,7 @@
       "policy_numbers": []
     },
     "relevance": 28.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7799,7 +7799,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7879,7 +7879,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7915,7 +7915,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7951,7 +7951,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -7987,7 +7987,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -8023,7 +8023,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -8059,7 +8059,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -8095,7 +8095,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -8131,7 +8131,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -8167,7 +8167,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -8203,7 +8203,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,
@@ -8239,7 +8239,7 @@
       "policy_numbers": []
     },
     "relevance": 22.0,
-    "score": 0,
+    "score": 0.0,
     "selected": false,
     "evidence_level": "",
     "needs_verification": false,

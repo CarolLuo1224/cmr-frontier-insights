@@ -233,6 +233,11 @@ pre { background: var(--surface-2); border-radius: 8px; padding: 10px 12px; over
 }
 .modal-close { position: absolute; top: 12px; right: 14px; border: 0; background: transparent; color: var(--muted); font-size: 24px; cursor: pointer; }
 .dim-row { display: grid; grid-template-columns: 110px 1fr 42px; gap: 10px; align-items: center; font-size: 12.5px; margin: 6px 0; }
+.owner-card { max-width: 420px; }
+.owner-tag {
+  margin-left: auto; font-size: 10px; font-weight: 700; padding: 1px 6px; border-radius: 99px;
+  background: var(--amber-soft); color: var(--amber); letter-spacing: .2px;
+}
 
 @media (max-width: 900px) {
   :root { --sidebar-w: 100%; }

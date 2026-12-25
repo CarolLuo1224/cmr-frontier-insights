@@ -77,22 +77,29 @@ def render_daily(items: list[Item], out_dir: str | Path, date: dt.date | None = 
     (out / "hot.json").write_text(json.dumps(boards, ensure_ascii=False, indent=2), encoding="utf-8")
     (out / "cumulative.json").write_text(json.dumps(cumulative, ensure_ascii=False, indent=2), encoding="utf-8")
     # 供零依赖静态前端直接加载（file:// 与 GitHub Pages 均可）
+    # 信源注册表不进入公开 bundle，单独写入 registry.js，仅持口令解锁后按需加载
+    sources = _source_summary()
     bundle = {
         "generatedAt": dt.datetime.now(UTC).isoformat(),
         "date": date.isoformat(),
-        "counts": {"items": len(items), "selected": len(selected), "hot": len(boards["realtime"])},
+        "counts": {"items": len(items), "selected": len(selected),
+                   "hot": len(boards["realtime"]),
+                   "channels": sum(1 for s in sources if s["enabled"])},
         "items": [i.to_dict() for i in items],
         "hot": boards,
         "cumulative": cumulative,
         "daily": text,
-        "sources": _source_summary(),
     }
     js = "window.CMR_DATA = " + json.dumps(bundle, ensure_ascii=False, separators=(",", ":")) + ";\n"
+    registry_js = ("window.CMR_REGISTRY = "
+                   + json.dumps(sources, ensure_ascii=False, separators=(",", ":")) + ";\n")
     (out / "bundle.js").write_text(js, encoding="utf-8")
+    (out / "registry.js").write_text(registry_js, encoding="utf-8")
     web_data = Path(__file__).resolve().parents[2] / "web" / "data"
     if web_data.parent.exists() and out.resolve() != web_data.resolve():
         web_data.mkdir(parents=True, exist_ok=True)
         (web_data / "bundle.js").write_text(js, encoding="utf-8")
+        (web_data / "registry.js").write_text(registry_js, encoding="utf-8")
     return {"items": len(items), "selected": len(selected), "hot": len(boards["realtime"]),
             "report": str(out / f"daily-{date.isoformat()}.md")}
 

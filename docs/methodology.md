@@ -15,6 +15,8 @@
 
 单通道异常被隔离，不影响其他信源；429/503 自动指数退避重试。
 
+> **展示口径**：`config/sources.yaml` 的明细不进入公开 `web/data/bundle.js`，而是单独生成 `web/data/registry.js`。前端默认不渲染「信源注册表」入口与 DOM；站主可用管理口令解锁（URL 加 `?owner=1` 或按 `Ctrl+Shift+O`），解锁后按需加载 `registry.js`。这是展示层隐藏，并非服务端鉴权：公开仓库与公开 Pages 上的原始文件仍可被直接访问，需要严格保密请改为私有后端或私有仓库。修改口令：更新 `web/app.js` 中 `OWNER_HASH` 为 `ownerHash("新口令")` 的值。
+
 ## 2. 收录与归并（Normalize & Cluster）
 
 - `src/normalize/entities.py` 从标题与摘要中抽取：17 种稀土元素、16 类材料体系、8 类机理、5 类政策、14 家机构，并识别 DOI；

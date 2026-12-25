@@ -28,7 +28,6 @@
         <button class="nav-btn" data-view="cumulative"><span class="nav-ico">▥</span>累积热度</button>
         <button class="nav-btn" data-view="elements"><span class="nav-ico">◈</span>元素追踪</button>
         <div class="nav-group-label">数据与系统</div>
-        <button class="nav-btn" data-view="sources"><span class="nav-ico">☷</span>信源注册表</button>
         <button class="nav-btn" data-view="api"><span class="nav-ico">⌘</span>开放接口</button>
       </nav>
 
@@ -100,15 +99,7 @@
           <div id="element-items" class="element-items"></div>
         </section>
 
-        <section id="view-sources" class="view">
-          <div class="section-head">
-            <div>
-              <h2>信源注册表</h2>
-              <p class="muted">来自 <code>config/sources.yaml</code> · 授权桥凭据不入库</p>
-            </div>
-          </div>
-          <div class="table-wrap"><table id="source-table"></table></div>
-        </section>
+        <!-- 信源注册表由持口令解锁后动态注入，默认不出现在页面 DOM 中 -->
 
         <section id="view-api" class="view">
           <div class="section-head">
@@ -132,6 +123,21 @@
     <div class="modal-card" role="dialog" aria-modal="true">
       <button class="modal-close" id="modal-close" aria-label="关闭">×</button>
       <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="owner-modal" hidden>
+    <div class="modal-card owner-card" role="dialog" aria-modal="true">
+      <button class="modal-close" id="owner-close" aria-label="关闭">×</button>
+      <div class="lead-label">OWNER ACCESS</div>
+      <h2 style="margin:6px 0 8px;font-size:19px">查看信源注册表</h2>
+      <p class="muted" id="owner-hint">该视图默认对外隐藏，请输入管理口令解锁。</p>
+      <form id="owner-form" style="margin-top:14px;display:flex;gap:8px">
+        <input id="owner-pass" type="password" autocomplete="off" placeholder="管理口令"
+               style="flex:1;padding:9px 11px;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--text);font:inherit">
+        <button class="tab active" type="submit" style="padding:9px 16px">解锁</button>
+      </form>
+      <p class="muted" id="owner-error" style="color:var(--red);min-height:18px"></p>
     </div>
   </div>
 

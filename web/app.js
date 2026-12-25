@@ -64,7 +64,8 @@
     ["#hero-date", "#hero-date-main"].forEach(sel => { const el = $(sel); if (el) el.textContent = dayText; });
     const c = D.counts || { items: ITEMS.length, selected: SELECTED.length, hot: (HOT.realtime || []).length };
     $("#stats").innerHTML = [
-      [c.items, "收录条目"], [c.selected, "精选"], [c.hot, "热点事件"], [(D.sources || []).filter(s => s.enabled).length, "启用通道"]
+      [c.items, "收录条目"], [c.selected, "精选"], [c.hot, "热点事件"],
+      [c.channels != null ? c.channels : (D.sources || []).filter(s => s.enabled).length, "启用通道"]
     ].map(([n, l]) => `<div class="stat"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("");
   }
 
@@ -166,13 +167,91 @@
   }
 
   function renderSources() {
-    const rows = D.sources || [];
-    $("#source-table").innerHTML = `<thead><tr><th>ID</th><th>名称</th><th>区域</th><th>类型</th><th>权重</th><th>状态</th><th>合规口径</th></tr></thead><tbody>` +
+    const rows = window.CMR_REGISTRY || [];
+    const table = $("#source-table");
+    if (!table) return;
+    table.innerHTML = `<thead><tr><th>ID</th><th>名称</th><th>区域</th><th>类型</th><th>权重</th><th>状态</th><th>合规口径</th></tr></thead><tbody>` +
       rows.map(s => `<tr><td><code>${esc(s.id)}</code></td><td>${esc(s.name)}</td>
         <td>${s.region === "domestic" ? "国内" : "海外"}</td><td>${esc(s.kind)}</td>
         <td>${Number(s.weight || 1).toFixed(1)}</td>
         <td>${s.enabled ? '<span class="chip teal">启用</span>' : '<span class="chip">待授权/停用</span>'}</td>
         <td>${esc(s.compliance || "公开来源")}</td></tr>`).join("") + "</tbody>";
+  }
+
+  /* ---- 仅站主可见：信源注册表（默认隐藏入口与 DOM，口令解锁后按需加载） ---- */
+  const OWNER_HASH = "e0ae4eda";
+  function ownerHash(s) {
+    let h = 0x811c9dc5;
+    const t = "cmr-owner::" + s;
+    for (let i = 0; i < t.length; i++) {
+      h ^= t.charCodeAt(i);
+      h = Math.imul(h, 0x01000193) >>> 0;
+    }
+    return h.toString(16).padStart(8, "0");
+  }
+  let ownerUnlocked = false;
+  let registryLoading = false;
+
+  function injectOwnerUI() {
+    if ($("#view-sources")) { renderSources(); return; }
+    const nav = $("#nav");
+    const apiBtn = nav.querySelector('[data-view="api"]');
+    const btn = document.createElement("button");
+    btn.className = "nav-btn";
+    btn.dataset.view = "sources";
+    btn.innerHTML = '<span class="nav-ico">☷</span>信源注册表 <span class="owner-tag">仅本人</span>';
+    if (apiBtn && apiBtn.parentNode) apiBtn.parentNode.insertBefore(btn, apiBtn);
+    else nav.appendChild(btn);
+
+    const sec = document.createElement("section");
+    sec.id = "view-sources";
+    sec.className = "view";
+    sec.innerHTML = `<div class="section-head"><div>
+        <h2>信源注册表</h2>
+        <p class="muted">来自 <code>config/sources.yaml</code> · 授权桥凭据不入库 ·
+        <button class="link-btn" id="owner-lock">隐藏并锁定</button></p>
+      </div></div><div class="table-wrap"><table id="source-table"></table></div>`;
+    const apiView = $("#view-api");
+    if (apiView && apiView.parentNode) apiView.parentNode.insertBefore(sec, apiView);
+    else $(".container").appendChild(sec);
+
+    $("#owner-lock").onclick = lockOwner;
+    if (!registryLoading && !window.CMR_REGISTRY) {
+      registryLoading = true;
+      const s = document.createElement("script");
+      s.src = "data/registry.js";
+      s.onload = () => { registryLoading = false; renderSources(); };
+      s.onerror = () => { registryLoading = false; };
+      document.head.appendChild(s);
+    } else {
+      renderSources();
+    }
+  }
+
+  function unlockOwner() {
+    ownerUnlocked = true;
+    try { sessionStorage.setItem("cmr-owner", "1"); } catch (_) {}
+    $("#owner-modal").hidden = true;
+    $("#owner-pass").value = "";
+    $("#owner-error").textContent = "";
+    injectOwnerUI();
+    switchView("sources");
+  }
+
+  function lockOwner() {
+    ownerUnlocked = false;
+    try { sessionStorage.removeItem("cmr-owner"); } catch (_) {}
+    const btn = $('#nav [data-view="sources"]');
+    if (btn) btn.remove();
+    const sec = $("#view-sources");
+    if (sec) sec.remove();
+    switchView("daily");
+  }
+
+  function openOwnerModal() {
+    $("#owner-modal").hidden = false;
+    $("#owner-error").textContent = "";
+    setTimeout(() => $("#owner-pass").focus(), 30);
   }
 
   function renderApi() {
@@ -270,9 +349,27 @@
     });
     $("#modal-close").onclick = () => { $("#modal").hidden = true; };
     $("#modal").addEventListener("click", e => { if (e.target === $("#modal")) $("#modal").hidden = true; });
-    document.addEventListener("keydown", e => { if (e.key === "Escape") $("#modal").hidden = true; });
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") { $("#modal").hidden = true; $("#owner-modal").hidden = true; }
+      if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === "o") {
+        e.preventDefault();
+        ownerUnlocked ? switchView("sources") : openOwnerModal();
+      }
+    });
 
-    renderHero(); renderDaily(); renderHot(); renderCum(); renderElements(); renderSources(); renderApi();
+    $("#owner-close").onclick = () => { $("#owner-modal").hidden = true; };
+    $("#owner-modal").addEventListener("click", e => { if (e.target === $("#owner-modal")) $("#owner-modal").hidden = true; });
+    $("#owner-form").addEventListener("submit", e => {
+      e.preventDefault();
+      if (ownerHash($("#owner-pass").value.trim()) === OWNER_HASH) unlockOwner();
+      else { $("#owner-error").textContent = "口令不正确"; $("#owner-pass").select(); }
+    });
+    try { ownerUnlocked = sessionStorage.getItem("cmr-owner") === "1"; } catch (_) {}
+    const ownerParam = new URLSearchParams(location.search).get("owner");
+    if (ownerUnlocked || (ownerParam && ownerHash(ownerParam) === OWNER_HASH)) unlockOwner();
+    else if (ownerParam === "1") openOwnerModal();
+
+    renderHero(); renderDaily(); renderHot(); renderCum(); renderElements(); renderApi();
   }
   init();
 })();
