@@ -14,10 +14,13 @@ log = logging.getLogger("cmr.collectors")
 
 def collect_channel(channel: dict[str, Any], since: dt.datetime | None = None,
                     ua: str = "CMR-Frontier-Insights/0.1") -> list[Item]:
-    if not channel.get("enabled", True) or not channel.get("url"):
+    if not channel.get("enabled", True):
         return []
     since = since or (dt.datetime.now(UTC) - dt.timedelta(days=3))
     kind = channel.get("kind", "rss")
+    # social_api / rss_bridge 由各自采集器按凭据或 urls_env 判定，不依赖 url 字段
+    if kind not in ("social_api", "rss_bridge") and not channel.get("url"):
+        return []
     try:
         if kind == "rss":
             raw = rss.collect(channel, since, ua)

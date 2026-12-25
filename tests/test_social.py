@@ -92,6 +92,24 @@ class TestSocial(unittest.TestCase):
             base.collect_channel(channel, NOW, "UA")
         mocked.assert_called_once()
 
+    def test_social_api_without_url_is_dispatched(self):
+        """X/YouTube 通道没有 url 字段，仍须进入 social.collect。"""
+        channel = {"id": "x_api_v2", "name": "X", "kind": "social_api",
+                   "enabled": True, "provider": "x"}
+        with patch.object(social, "collect", return_value=[]) as mocked:
+            base.collect_channel(channel, NOW, "UA")
+        mocked.assert_called_once()
+
+    def test_rss_bridge_without_url_is_dispatched(self):
+        """仅通过 urls_env 提供地址的桥通道也须进入 bridge.collect。"""
+        from src.collectors import bridge
+        channel = {"id": "social_rsshub", "name": "Bridge", "kind": "rss_bridge",
+                   "enabled": True, "urls_env": "CMR_SOCIAL_RSS_URLS"}
+        with patch.dict("os.environ", {"CMR_SOCIAL_RSS_URLS": ""}), \
+             patch.object(bridge, "collect", return_value=[]) as mocked:
+            base.collect_channel(channel, NOW, "UA")
+        mocked.assert_called_once()
+
 
 if __name__ == "__main__":
     unittest.main()

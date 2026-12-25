@@ -282,7 +282,7 @@ channels:
     lang: en
     weight: 0.8
     interval_min: 15
-    enabled: false
+    enabled: true
     category: social
     tags: x,official_api,heat
     compliance: official_api
