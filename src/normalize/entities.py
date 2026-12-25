@@ -9,6 +9,9 @@ from ..util import load_yaml, sha1
 
 ROOT = __import__("pathlib").Path(__file__).resolve().parents[2]
 TAXONOMY = load_yaml(ROOT / "config" / "taxonomy.yaml")
+_SOURCES = load_yaml(ROOT / "config" / "sources.yaml")
+DOMAIN_BOOST = {c["id"]: float(c.get("domain_boost", 0))
+                for c in _SOURCES.get("channels", []) if c.get("domain_boost")}
 
 DOI_RE = re.compile(r"\b10\.\d{4,9}/[-._;()/:A-Za-z0-9]+\b", re.I)
 CAS_RE = re.compile(r"\bCAS\s*(?:No\.?|#)?\s*(\d{2,7}-\d{2}-\d)\b", re.I)
@@ -102,7 +105,8 @@ def annotate(item: Item) -> Item:
         m = DOI_RE.search(text)
         item.doi = m.group(0) if m else ""
     item.entities = extract_entities(text)
-    item.relevance = relevance_score(text, item.entities)
+    item.relevance = min(100.0, relevance_score(text, item.entities)
+                         + DOMAIN_BOOST.get(item.source_id, 0.0))
     item.event_key = event_key(item, item.entities)
     return item
 

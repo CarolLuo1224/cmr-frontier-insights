@@ -102,6 +102,40 @@ channels:
     category: paper
     tags: chemistry
 
+  - id: journal_of_rare_earths
+    name: Journal of Rare Earths
+    kind: crossref
+    issn: 1002-0721
+    url: https://api.crossref.org/journals/1002-0721/works
+    date_field: created
+    region: domestic
+    lang: en
+    weight: 1.5
+    interval_min: 60
+    enabled: true
+    category: paper
+    tags: rare_earth,top_journal,elsevier
+    domain_boost: 18
+    fallback_openalex_source: S139187495
+    note: 稀土领域核心刊；Elsevier 仅提供 published 年月，按 Crossref DOI 注册日 created 精确追踪；429 时自动切换 OpenAlex 源 S139187495；专业刊领域加成 18 分
+
+  - id: rare_metals
+    name: Rare Metals
+    kind: crossref
+    issn: 1001-0521
+    url: https://api.crossref.org/journals/1001-0521/works
+    date_field: created
+    region: domestic
+    lang: en
+    weight: 1.5
+    interval_min: 60
+    enabled: true
+    category: paper
+    tags: rare_earth,metals,top_journal,springer
+    domain_boost: 18
+    fallback_openalex_source: S172552266
+    note: 稀有金属领域核心刊；按 Crossref DOI 注册日 created 精确追踪；429 时自动切换 OpenAlex 源 S172552266；专业刊领域加成 18 分
+
   - id: chemrxiv
     name: ChemRxiv
     kind: crossref
