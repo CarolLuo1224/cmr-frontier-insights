@@ -119,30 +119,10 @@
     });
   }
 
-  function renderHot() {
-    const rows = HOT[state.hotBoard] || [];
-    $("#hot-list").innerHTML = rows.map((e, idx) => `
-      <div class="rank-row">
-        <div class="rank-num">${String(idx + 1).padStart(2, "0")}</div>
-        <div>
-          <h4>${esc(e.title)}</h4>
-          <div class="meta">
-            <span class="chip blue">${e.source_count} 个独立信源</span>
-            ${(e.languages || []).map(l => `<span class="chip teal">${l === "zh" ? "中文" : "English"}</span>`).join("")}
-            ${(e.entities && e.entities.elements || []).slice(0, 4).map(x => `<span class="chip">${esc(x)}</span>`).join("")}
-            <span>${esc((e.sources || []).join(" · ").slice(0, 120))}</span>
-          </div>
-        </div>
-        <div class="heat">${Number(e.heat).toFixed(1)}<small>热度指数</small></div>
-      </div>`).join("") || '<div class="card muted">暂无热点事件（需 ≥2 个独立信源）</div>';
-  }
+  const langChip = l => l ? `<span class="chip teal">${l === "zh" ? "中文" : "English"}</span>` : "";
 
-  function showCollection(cat, name) {
-    const row = (CUM[cat] || []).find(r => r.name === name);
-    if (!row) return;
-    const list = row.items || [];
-    const label = CUM_LABELS[cat] || cat;
-    const itemsHtml = list.map((it, idx) => `
+  function showSourceModal(label, title, sub, list) {
+    const itemsHtml = (list || []).map((it, idx) => `
       <li class="source-item">
         <div class="source-item-top">
           <span class="src-idx">${String(idx + 1).padStart(2, "0")}</span>
@@ -151,17 +131,56 @@
         <div class="meta">
           <span class="chip">${esc(it.source)}</span>
           <span class="chip blue">评分 ${Number(it.score || 0).toFixed(0)}</span>
+          ${langChip(it.lang)}
           <span>${esc(fmtDate(it.published_at))}</span>
           <a class="link-btn" href="${esc(it.link)}" target="_blank" rel="noopener" style="margin-left:auto">打开原文 ↗</a>
         </div>
       </li>`).join("") || '<li class="muted">暂无来源明细</li>';
     $("#modal-body").innerHTML = `
       <div class="lead-label">来源合集 · ${esc(label)}</div>
-      <h2 style="margin:6px 0 4px;font-size:21px">${esc(name)}
-        <span class="muted" style="font-size:13px;font-weight:400">${list.length} 条 · 热度 ${Number(row.heat).toFixed(1)}</span></h2>
-      <p class="muted">近 7 天与「${esc(name)}」相关的全部收录条目，点击标题直达原文。</p>
+      <h2 style="margin:6px 0 4px;font-size:21px">${esc(title)}
+        <span class="muted" style="font-size:13px;font-weight:400">${(list || []).length} 条</span></h2>
+      <p class="muted">${esc(sub)}</p>
       <ol class="source-collection">${itemsHtml}</ol>`;
     $("#modal").hidden = false;
+  }
+  function showEventCollection(board, idx) {
+    const e = (HOT[board] || [])[idx];
+    if (!e) return;
+    const boardLabel = { realtime: "实时 48h", weekly: "周榜", monthly: "月榜" }[board] || board;
+    showSourceModal(boardLabel, e.title,
+      `${e.source_count || (e.items || []).length} 个独立信源 · 热度 ${Number(e.heat).toFixed(1)} · 点击标题直达原文`,
+      e.items);
+  }
+
+  function renderHot() {
+    const rows = HOT[state.hotBoard] || [];
+    const max = Math.max(1, ...rows.map(r => r.heat));
+    const box = $("#hot-list");
+    box.innerHTML = rows.map((e, idx) => `
+      <div class="bar-row hot-bar" data-hot-idx="${idx}" role="button" tabindex="0"
+           title="点击查看该热点事件的全部来源链接">
+        <div class="bar-name"><span class="bar-rank">${String(idx + 1).padStart(2, "0")}</span>${esc(e.title)}</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${(e.heat / max * 100).toFixed(1)}%"></div></div>
+        <div class="bar-val">${Number(e.heat).toFixed(1)} · ${e.source_count} 源 <span class="bar-more">查看 ↗</span></div>
+      </div>`).join("") || '<div class="card muted">暂无热点事件（需 ≥2 个独立信源）</div>';
+    box.onclick = e => {
+      const row = e.target.closest("[data-hot-idx]");
+      if (row) showEventCollection(state.hotBoard, Number(row.dataset.hotIdx));
+    };
+    box.onkeydown = e => {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      const row = e.target.closest("[data-hot-idx]");
+      if (row) { e.preventDefault(); showEventCollection(state.hotBoard, Number(row.dataset.hotIdx)); }
+    };
+  }
+
+  function showCollection(cat, name) {
+    const row = (CUM[cat] || []).find(r => r.name === name);
+    if (!row) return;
+    showSourceModal(CUM_LABELS[cat] || cat, name,
+      `近 7 天与「${name}」相关的全部收录条目，点击标题直达原文 · 热度 ${Number(row.heat).toFixed(1)}`,
+      row.items);
   }
 
   function renderCum() {

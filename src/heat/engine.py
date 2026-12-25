@@ -54,6 +54,10 @@ def build_leaderboards(items: list[Item], cfg: dict | None = None,
             "selected": any(r.selected for r in reports),
             "latest_at": max(r.published_at for r in reports).isoformat(),
             "entities": best.entities,
+            "items": [{"id": r.id, "title": r.title, "source": r.source,
+                       "link": r.link, "published_at": r.published_at.isoformat(),
+                       "score": r.score, "lang": r.lang}
+                      for r in sorted(reports, key=lambda r: -item_heat(r, c, now))],
         })
     events.sort(key=lambda e: e["latest_at"], reverse=True)
     events.sort(key=lambda e: e["heat"], reverse=True)

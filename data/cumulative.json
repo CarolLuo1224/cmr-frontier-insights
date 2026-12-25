@@ -2,7 +2,7 @@
   "element": [
     {
       "name": "Sc",
-      "heat": 1.29,
+      "heat": 1.24,
       "reports": 3,
       "items": [
         {
@@ -33,7 +33,7 @@
     },
     {
       "name": "La",
-      "heat": 0.89,
+      "heat": 0.85,
       "reports": 2,
       "items": [
         {
@@ -56,7 +56,7 @@
     },
     {
       "name": "Gd",
-      "heat": 0.52,
+      "heat": 0.5,
       "reports": 1,
       "items": [
         {
@@ -71,7 +71,7 @@
     },
     {
       "name": "Y",
-      "heat": 0.52,
+      "heat": 0.5,
       "reports": 1,
       "items": [
         {
@@ -86,7 +86,7 @@
     },
     {
       "name": "Pr",
-      "heat": 0.36,
+      "heat": 0.35,
       "reports": 1,
       "items": [
         {
@@ -103,7 +103,7 @@
   "material": [
     {
       "name": "高分子",
-      "heat": 2.22,
+      "heat": 2.14,
       "reports": 6,
       "items": [
         {
@@ -158,7 +158,7 @@
     },
     {
       "name": "框架材料",
-      "heat": 1.56,
+      "heat": 1.5,
       "reports": 4,
       "items": [
         {
@@ -197,7 +197,7 @@
     },
     {
       "name": "稀土永磁",
-      "heat": 1.35,
+      "heat": 1.3,
       "reports": 1,
       "items": [
         {
@@ -212,7 +212,7 @@
     },
     {
       "name": "钙钛矿",
-      "heat": 1.24,
+      "heat": 1.2,
       "reports": 4,
       "items": [
         {
@@ -251,7 +251,7 @@
     },
     {
       "name": "分子筛",
-      "heat": 1.17,
+      "heat": 1.13,
       "reports": 2,
       "items": [
         {
@@ -274,7 +274,7 @@
     },
     {
       "name": "电池正极",
-      "heat": 1.05,
+      "heat": 1.01,
       "reports": 4,
       "items": [
         {
@@ -313,7 +313,7 @@
     },
     {
       "name": "高熵材料",
-      "heat": 0.52,
+      "heat": 0.5,
       "reports": 1,
       "items": [
         {
@@ -328,7 +328,7 @@
     },
     {
       "name": "合金与钢",
-      "heat": 0.52,
+      "heat": 0.5,
       "reports": 1,
       "items": [
         {
@@ -343,7 +343,7 @@
     },
     {
       "name": "稀土发光材料",
-      "heat": 0.34,
+      "heat": 0.32,
       "reports": 1,
       "items": [
         {
@@ -360,7 +360,7 @@
   "mechanism": [
     {
       "name": "界面与表面",
-      "heat": 11.27,
+      "heat": 10.91,
       "reports": 24,
       "items": [
         {
@@ -559,7 +559,7 @@
     },
     {
       "name": "合成与制备",
-      "heat": 8.25,
+      "heat": 7.94,
       "reports": 18,
       "items": [
         {
@@ -710,7 +710,7 @@
     },
     {
       "name": "表征方法",
-      "heat": 7.83,
+      "heat": 7.53,
       "reports": 19,
       "items": [
         {
@@ -869,7 +869,7 @@
     },
     {
       "name": "催化机理",
-      "heat": 4.8,
+      "heat": 4.62,
       "reports": 10,
       "items": [
         {
@@ -956,7 +956,7 @@
     },
     {
       "name": "离子输运",
-      "heat": 1.22,
+      "heat": 1.18,
       "reports": 3,
       "items": [
         {
@@ -987,7 +987,7 @@
     },
     {
       "name": "缺陷与掺杂",
-      "heat": 1.17,
+      "heat": 1.12,
       "reports": 3,
       "items": [
         {
@@ -1020,7 +1020,7 @@
   "institution": [
     {
       "name": "工信部",
-      "heat": 5.63,
+      "heat": 5.42,
       "reports": 2,
       "items": [
         {
@@ -1043,7 +1043,7 @@
     },
     {
       "name": "商务部",
-      "heat": 2.81,
+      "heat": 2.71,
       "reports": 1,
       "items": [
         {
@@ -1058,7 +1058,7 @@
     },
     {
       "name": "北方稀土",
-      "heat": 0.57,
+      "heat": 0.55,
       "reports": 2,
       "items": [
         {
@@ -1098,7 +1098,7 @@
   "policy": [
     {
       "name": "稀土管理条例",
-      "heat": 7.37,
+      "heat": 7.09,
       "reports": 7,
       "items": [
         {
@@ -1161,7 +1161,7 @@
     },
     {
       "name": "标准与合规",
-      "heat": 4.35,
+      "heat": 4.18,
       "reports": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
     },
     {
       "name": "出口管制",
-      "heat": 2.81,
+      "heat": 2.71,
       "reports": 1,
       "items": [
         {
@@ -1263,7 +1263,7 @@
     },
     {
       "name": "总量调控指标",
-      "heat": 0.52,
+      "heat": 0.5,
       "reports": 1,
       "items": [
         {
@@ -1280,7 +1280,7 @@
   "company": [
     {
       "name": "工信部",
-      "heat": 5.63,
+      "heat": 5.42,
       "reports": 2,
       "items": [
         {
@@ -1303,7 +1303,7 @@
     },
     {
       "name": "商务部",
-      "heat": 2.81,
+      "heat": 2.71,
       "reports": 1,
       "items": [
         {
@@ -1318,7 +1318,7 @@
     },
     {
       "name": "北方稀土",
-      "heat": 0.57,
+      "heat": 0.55,
       "reports": 2,
       "items": [
         {
@@ -1358,7 +1358,7 @@
   "price_target": [
     {
       "name": "Sc",
-      "heat": 1.29,
+      "heat": 1.24,
       "reports": 3,
       "items": [
         {
@@ -1389,7 +1389,7 @@
     },
     {
       "name": "La",
-      "heat": 0.89,
+      "heat": 0.85,
       "reports": 2,
       "items": [
         {
@@ -1412,7 +1412,7 @@
     },
     {
       "name": "Gd",
-      "heat": 0.52,
+      "heat": 0.5,
       "reports": 1,
       "items": [
         {
@@ -1427,7 +1427,7 @@
     },
     {
       "name": "Y",
-      "heat": 0.52,
+      "heat": 0.5,
       "reports": 1,
       "items": [
         {
@@ -1442,7 +1442,7 @@
     },
     {
       "name": "Pr",
-      "heat": 0.36,
+      "heat": 0.35,
       "reports": 1,
       "items": [
         {

@@ -385,17 +385,17 @@ Reliable reference electrodes (REs) are essential for accurate electrochemical m
 - Homogenizing cations in wide-bandgap perovskites with a self-assembled molecule for air-processed perovskite–organic tandem modules · Nature Energy · https://www.nature.com/articles/s41560-026-02140-4
 ## 实时热点榜
 
-01. Prediction of Intermetallic Synthesizability from Empirical Principles, Enhanced with Machine Learning — 热度 1.1 · 2 个来源 · en
+01. Prediction of Intermetallic Synthesizability from Empirical Principles, Enhanced with Machine Learning — 热度 1.06 · 2 个来源 · en
 02. Counteranion‐Engineering Enables Rapid CO
                     <sub>2</sub>
                     Multicomponent Reactions in [Cu
                     <sub>8</sub>
-                    I] Cluster‐Based Metal–Organic Frameworks — 热度 0.99 · 2 个来源 · en
-03. Spin‐Controlled Enantioselective Adsorption of [2.2]Paracyclophanes at the Solution–Ferromagnet Interface — 热度 0.85 · 2 个来源 · en
+                    I] Cluster‐Based Metal–Organic Frameworks — 热度 0.95 · 2 个来源 · en
+03. Spin‐Controlled Enantioselective Adsorption of [2.2]Paracyclophanes at the Solution–Ferromagnet Interface — 热度 0.82 · 2 个来源 · en
 04. Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H
                     <sub>2</sub>
                     O
                     <sub>2</sub>
-                    Production — 热度 0.81 · 2 个来源 · en
-05. Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites — 热度 0.81 · 2 个来源 · en
-06. Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine — 热度 0.81 · 2 个来源 · en
+                    Production — 热度 0.78 · 2 个来源 · en
+05. Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites — 热度 0.77 · 2 个来源 · en
+06. Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine — 热度 0.77 · 2 个来源 · en

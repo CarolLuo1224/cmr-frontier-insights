@@ -3,7 +3,7 @@
     {
       "event_key": "doi:10.26434/chemrxiv.15014879/v1",
       "title": "Prediction of Intermetallic Synthesizability from Empirical Principles, Enhanced with Machine Learning",
-      "heat": 1.1,
+      "heat": 1.06,
       "source_count": 2,
       "sources": [
         "ChemRxiv",
@@ -30,12 +30,32 @@
         "institutions": [],
         "cas": [],
         "policy_numbers": []
-      }
+      },
+      "items": [
+        {
+          "id": "9b510e03b6f57be0ca84ac5d1c691ac3fec49926",
+          "title": "Prediction of Intermetallic Synthesizability from Empirical Principles, Enhanced with Machine Learning",
+          "source": "ChemRxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15014879/v1",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 57.4,
+          "lang": "en"
+        },
+        {
+          "id": "7a9160357af6c645ebf58fa1e7486153d0dec166",
+          "title": "Voltage tuning, miscibility and mechanical stability of 3d transition-metal-substituted LiNiPO$_4$ cathodes from first principles",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "link": "http://arxiv.org/abs/2612.39559v1",
+          "published_at": "2026-12-23T17:23:18+00:00",
+          "score": 54.6,
+          "lang": "en"
+        }
+      ]
     },
     {
       "event_key": "doi:10.26434/chemrxiv.15014878/v1",
       "title": "Counteranion‐Engineering Enables Rapid CO\n                    <sub>2</sub>\n                    Multicomponent Reactions in [Cu\n                    <sub>8</sub>\n                    I] Cluster‐Based Metal–Organic Frameworks",
-      "heat": 0.99,
+      "heat": 0.95,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -60,12 +80,32 @@
         "institutions": [],
         "cas": [],
         "policy_numbers": []
-      }
+      },
+      "items": [
+        {
+          "id": "31f1f8252d2eb464af59abcb943ec5f5e3460210",
+          "title": "α‑Fluorovinylation of (Hetero)Aryl Boronic Acids via a Nonredox Pd(II) Catalytic Cycle using Vinylidene Fluoride Delivered from a Metal-Organic Framework",
+          "source": "ChemRxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15014878/v1",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 52.1,
+          "lang": "en"
+        },
+        {
+          "id": "f62c41542c494817d8df7f354664e27ab470cc39",
+          "title": "Counteranion‐Engineering Enables Rapid CO\n                    <sub>2</sub>\n                    Multicomponent Reactions in [Cu\n                    <sub>8</sub>\n                    I] Cluster‐Based Metal–Organic Frameworks",
+          "source": "Angewandte Chemie International Edition",
+          "link": "https://doi.org/10.1002/anie-26-25926",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 66.0,
+          "lang": "en"
+        }
+      ]
     },
     {
       "event_key": "doi:10.1002/anie.7927499",
       "title": "Spin‐Controlled Enantioselective Adsorption of [2.2]Paracyclophanes at the Solution–Ferromagnet Interface",
-      "heat": 0.85,
+      "heat": 0.82,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -90,12 +130,32 @@
         "institutions": [],
         "cas": [],
         "policy_numbers": []
-      }
+      },
+      "items": [
+        {
+          "id": "90b08a66e7b96a99ae7135a0f33c262faf828f08",
+          "title": "A zoned non-stationary cross-correlated random field for stochastic phase-field fracture of surface-weakened brittle materials",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "link": "http://arxiv.org/abs/2612.39246v1",
+          "published_at": "2026-12-23T14:51:31+00:00",
+          "score": 50.1,
+          "lang": "en"
+        },
+        {
+          "id": "43d8300787be264908be45970fe8630c24fa6515",
+          "title": "Spin‐Controlled Enantioselective Adsorption of [2.2]Paracyclophanes at the Solution–Ferromagnet Interface",
+          "source": "Angewandte Chemie International Edition",
+          "link": "https://doi.org/10.1002/anie.7927499",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 72.3,
+          "lang": "en"
+        }
+      ]
     },
     {
       "event_key": "doi:10.1002/anie.2866318",
       "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
-      "heat": 0.81,
+      "heat": 0.78,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -119,12 +179,32 @@
         "institutions": [],
         "cas": [],
         "policy_numbers": []
-      }
+      },
+      "items": [
+        {
+          "id": "01b96156c685d7ab8515039c450987657dfc7362",
+          "title": "Anionic Au 6p honeycomb hosting nodal-line-derived electrons",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "link": "http://arxiv.org/abs/2612.38925v1",
+          "published_at": "2026-12-23T11:52:02+00:00",
+          "score": 53.5,
+          "lang": "en"
+        },
+        {
+          "id": "35ac1a3f09f6a599e01c1368f860da98fe185461",
+          "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
+          "source": "Angewandte Chemie International Edition",
+          "link": "https://doi.org/10.1002/anie.2866318",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 67.5,
+          "lang": "en"
+        }
+      ]
     },
     {
       "event_key": "doi:10.1002/anie-26-24818",
       "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
-      "heat": 0.81,
+      "heat": 0.77,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -147,12 +227,32 @@
         "institutions": [],
         "cas": [],
         "policy_numbers": []
-      }
+      },
+      "items": [
+        {
+          "id": "07f668dcbc63084770c1162fb1edc521f78a77ff",
+          "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "link": "https://doi.org/10.1002/anie-26-24818",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 64.0,
+          "lang": "en"
+        },
+        {
+          "id": "5788f3b94e2edcf3593d62334cfab2989d08ef8f",
+          "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
+          "source": "Angewandte Chemie International Edition",
+          "link": "https://doi.org/10.1002/anie-26-24818",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 64.0,
+          "lang": "en"
+        }
+      ]
     },
     {
       "event_key": "doi:10.1002/anie-26-26605",
       "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
-      "heat": 0.81,
+      "heat": 0.77,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -174,14 +274,34 @@
         "institutions": [],
         "cas": [],
         "policy_numbers": []
-      }
+      },
+      "items": [
+        {
+          "id": "46497223ba74b3ebaf79d4abea5fd345e2e9b4c1",
+          "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "link": "https://doi.org/10.1002/anie-26-26605",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        },
+        {
+          "id": "11f27a19c55b8b0b147a31776504b1da4a86f0ac",
+          "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
+          "source": "Angewandte Chemie International Edition",
+          "link": "https://doi.org/10.1002/anie-26-26605",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        }
+      ]
     }
   ],
   "weekly": [
     {
       "event_key": "doi:10.26434/chemrxiv.15014879/v1",
       "title": "Prediction of Intermetallic Synthesizability from Empirical Principles, Enhanced with Machine Learning",
-      "heat": 1.1,
+      "heat": 1.06,
       "source_count": 2,
       "sources": [
         "ChemRxiv",
@@ -208,12 +328,32 @@
         "institutions": [],
         "cas": [],
         "policy_numbers": []
-      }
+      },
+      "items": [
+        {
+          "id": "9b510e03b6f57be0ca84ac5d1c691ac3fec49926",
+          "title": "Prediction of Intermetallic Synthesizability from Empirical Principles, Enhanced with Machine Learning",
+          "source": "ChemRxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15014879/v1",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 57.4,
+          "lang": "en"
+        },
+        {
+          "id": "7a9160357af6c645ebf58fa1e7486153d0dec166",
+          "title": "Voltage tuning, miscibility and mechanical stability of 3d transition-metal-substituted LiNiPO$_4$ cathodes from first principles",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "link": "http://arxiv.org/abs/2612.39559v1",
+          "published_at": "2026-12-23T17:23:18+00:00",
+          "score": 54.6,
+          "lang": "en"
+        }
+      ]
     },
     {
       "event_key": "doi:10.26434/chemrxiv.15014878/v1",
       "title": "Counteranion‐Engineering Enables Rapid CO\n                    <sub>2</sub>\n                    Multicomponent Reactions in [Cu\n                    <sub>8</sub>\n                    I] Cluster‐Based Metal–Organic Frameworks",
-      "heat": 0.99,
+      "heat": 0.95,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -238,12 +378,32 @@
         "institutions": [],
         "cas": [],
         "policy_numbers": []
-      }
+      },
+      "items": [
+        {
+          "id": "31f1f8252d2eb464af59abcb943ec5f5e3460210",
+          "title": "α‑Fluorovinylation of (Hetero)Aryl Boronic Acids via a Nonredox Pd(II) Catalytic Cycle using Vinylidene Fluoride Delivered from a Metal-Organic Framework",
+          "source": "ChemRxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15014878/v1",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 52.1,
+          "lang": "en"
+        },
+        {
+          "id": "f62c41542c494817d8df7f354664e27ab470cc39",
+          "title": "Counteranion‐Engineering Enables Rapid CO\n                    <sub>2</sub>\n                    Multicomponent Reactions in [Cu\n                    <sub>8</sub>\n                    I] Cluster‐Based Metal–Organic Frameworks",
+          "source": "Angewandte Chemie International Edition",
+          "link": "https://doi.org/10.1002/anie-26-25926",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 66.0,
+          "lang": "en"
+        }
+      ]
     },
     {
       "event_key": "doi:10.1002/anie.7927499",
       "title": "Spin‐Controlled Enantioselective Adsorption of [2.2]Paracyclophanes at the Solution–Ferromagnet Interface",
-      "heat": 0.85,
+      "heat": 0.82,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -268,12 +428,32 @@
         "institutions": [],
         "cas": [],
         "policy_numbers": []
-      }
+      },
+      "items": [
+        {
+          "id": "90b08a66e7b96a99ae7135a0f33c262faf828f08",
+          "title": "A zoned non-stationary cross-correlated random field for stochastic phase-field fracture of surface-weakened brittle materials",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "link": "http://arxiv.org/abs/2612.39246v1",
+          "published_at": "2026-12-23T14:51:31+00:00",
+          "score": 50.1,
+          "lang": "en"
+        },
+        {
+          "id": "43d8300787be264908be45970fe8630c24fa6515",
+          "title": "Spin‐Controlled Enantioselective Adsorption of [2.2]Paracyclophanes at the Solution–Ferromagnet Interface",
+          "source": "Angewandte Chemie International Edition",
+          "link": "https://doi.org/10.1002/anie.7927499",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 72.3,
+          "lang": "en"
+        }
+      ]
     },
     {
       "event_key": "doi:10.1002/anie.2866318",
       "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
-      "heat": 0.81,
+      "heat": 0.78,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -297,12 +477,32 @@
         "institutions": [],
         "cas": [],
         "policy_numbers": []
-      }
+      },
+      "items": [
+        {
+          "id": "01b96156c685d7ab8515039c450987657dfc7362",
+          "title": "Anionic Au 6p honeycomb hosting nodal-line-derived electrons",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "link": "http://arxiv.org/abs/2612.38925v1",
+          "published_at": "2026-12-23T11:52:02+00:00",
+          "score": 53.5,
+          "lang": "en"
+        },
+        {
+          "id": "35ac1a3f09f6a599e01c1368f860da98fe185461",
+          "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
+          "source": "Angewandte Chemie International Edition",
+          "link": "https://doi.org/10.1002/anie.2866318",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 67.5,
+          "lang": "en"
+        }
+      ]
     },
     {
       "event_key": "doi:10.1002/anie-26-24818",
       "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
-      "heat": 0.81,
+      "heat": 0.77,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -325,12 +525,32 @@
         "institutions": [],
         "cas": [],
         "policy_numbers": []
-      }
+      },
+      "items": [
+        {
+          "id": "07f668dcbc63084770c1162fb1edc521f78a77ff",
+          "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "link": "https://doi.org/10.1002/anie-26-24818",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 64.0,
+          "lang": "en"
+        },
+        {
+          "id": "5788f3b94e2edcf3593d62334cfab2989d08ef8f",
+          "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
+          "source": "Angewandte Chemie International Edition",
+          "link": "https://doi.org/10.1002/anie-26-24818",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 64.0,
+          "lang": "en"
+        }
+      ]
     },
     {
       "event_key": "doi:10.1002/anie-26-26605",
       "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
-      "heat": 0.81,
+      "heat": 0.77,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -352,14 +572,34 @@
         "institutions": [],
         "cas": [],
         "policy_numbers": []
-      }
+      },
+      "items": [
+        {
+          "id": "46497223ba74b3ebaf79d4abea5fd345e2e9b4c1",
+          "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "link": "https://doi.org/10.1002/anie-26-26605",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        },
+        {
+          "id": "11f27a19c55b8b0b147a31776504b1da4a86f0ac",
+          "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
+          "source": "Angewandte Chemie International Edition",
+          "link": "https://doi.org/10.1002/anie-26-26605",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        }
+      ]
     }
   ],
   "monthly": [
     {
       "event_key": "doi:10.26434/chemrxiv.15014879/v1",
       "title": "Prediction of Intermetallic Synthesizability from Empirical Principles, Enhanced with Machine Learning",
-      "heat": 1.1,
+      "heat": 1.06,
       "source_count": 2,
       "sources": [
         "ChemRxiv",
@@ -386,12 +626,32 @@
         "institutions": [],
         "cas": [],
         "policy_numbers": []
-      }
+      },
+      "items": [
+        {
+          "id": "9b510e03b6f57be0ca84ac5d1c691ac3fec49926",
+          "title": "Prediction of Intermetallic Synthesizability from Empirical Principles, Enhanced with Machine Learning",
+          "source": "ChemRxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15014879/v1",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 57.4,
+          "lang": "en"
+        },
+        {
+          "id": "7a9160357af6c645ebf58fa1e7486153d0dec166",
+          "title": "Voltage tuning, miscibility and mechanical stability of 3d transition-metal-substituted LiNiPO$_4$ cathodes from first principles",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "link": "http://arxiv.org/abs/2612.39559v1",
+          "published_at": "2026-12-23T17:23:18+00:00",
+          "score": 54.6,
+          "lang": "en"
+        }
+      ]
     },
     {
       "event_key": "doi:10.26434/chemrxiv.15014878/v1",
       "title": "Counteranion‐Engineering Enables Rapid CO\n                    <sub>2</sub>\n                    Multicomponent Reactions in [Cu\n                    <sub>8</sub>\n                    I] Cluster‐Based Metal–Organic Frameworks",
-      "heat": 0.99,
+      "heat": 0.95,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -416,12 +676,32 @@
         "institutions": [],
         "cas": [],
         "policy_numbers": []
-      }
+      },
+      "items": [
+        {
+          "id": "31f1f8252d2eb464af59abcb943ec5f5e3460210",
+          "title": "α‑Fluorovinylation of (Hetero)Aryl Boronic Acids via a Nonredox Pd(II) Catalytic Cycle using Vinylidene Fluoride Delivered from a Metal-Organic Framework",
+          "source": "ChemRxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15014878/v1",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 52.1,
+          "lang": "en"
+        },
+        {
+          "id": "f62c41542c494817d8df7f354664e27ab470cc39",
+          "title": "Counteranion‐Engineering Enables Rapid CO\n                    <sub>2</sub>\n                    Multicomponent Reactions in [Cu\n                    <sub>8</sub>\n                    I] Cluster‐Based Metal–Organic Frameworks",
+          "source": "Angewandte Chemie International Edition",
+          "link": "https://doi.org/10.1002/anie-26-25926",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 66.0,
+          "lang": "en"
+        }
+      ]
     },
     {
       "event_key": "doi:10.1002/anie.7927499",
       "title": "Spin‐Controlled Enantioselective Adsorption of [2.2]Paracyclophanes at the Solution–Ferromagnet Interface",
-      "heat": 0.85,
+      "heat": 0.82,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -446,12 +726,32 @@
         "institutions": [],
         "cas": [],
         "policy_numbers": []
-      }
+      },
+      "items": [
+        {
+          "id": "90b08a66e7b96a99ae7135a0f33c262faf828f08",
+          "title": "A zoned non-stationary cross-correlated random field for stochastic phase-field fracture of surface-weakened brittle materials",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "link": "http://arxiv.org/abs/2612.39246v1",
+          "published_at": "2026-12-23T14:51:31+00:00",
+          "score": 50.1,
+          "lang": "en"
+        },
+        {
+          "id": "43d8300787be264908be45970fe8630c24fa6515",
+          "title": "Spin‐Controlled Enantioselective Adsorption of [2.2]Paracyclophanes at the Solution–Ferromagnet Interface",
+          "source": "Angewandte Chemie International Edition",
+          "link": "https://doi.org/10.1002/anie.7927499",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 72.3,
+          "lang": "en"
+        }
+      ]
     },
     {
       "event_key": "doi:10.1002/anie.2866318",
       "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
-      "heat": 0.81,
+      "heat": 0.78,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -475,12 +775,32 @@
         "institutions": [],
         "cas": [],
         "policy_numbers": []
-      }
+      },
+      "items": [
+        {
+          "id": "01b96156c685d7ab8515039c450987657dfc7362",
+          "title": "Anionic Au 6p honeycomb hosting nodal-line-derived electrons",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "link": "http://arxiv.org/abs/2612.38925v1",
+          "published_at": "2026-12-23T11:52:02+00:00",
+          "score": 53.5,
+          "lang": "en"
+        },
+        {
+          "id": "35ac1a3f09f6a599e01c1368f860da98fe185461",
+          "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
+          "source": "Angewandte Chemie International Edition",
+          "link": "https://doi.org/10.1002/anie.2866318",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 67.5,
+          "lang": "en"
+        }
+      ]
     },
     {
       "event_key": "doi:10.1002/anie-26-24818",
       "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
-      "heat": 0.81,
+      "heat": 0.77,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -503,12 +823,32 @@
         "institutions": [],
         "cas": [],
         "policy_numbers": []
-      }
+      },
+      "items": [
+        {
+          "id": "07f668dcbc63084770c1162fb1edc521f78a77ff",
+          "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "link": "https://doi.org/10.1002/anie-26-24818",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 64.0,
+          "lang": "en"
+        },
+        {
+          "id": "5788f3b94e2edcf3593d62334cfab2989d08ef8f",
+          "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
+          "source": "Angewandte Chemie International Edition",
+          "link": "https://doi.org/10.1002/anie-26-24818",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 64.0,
+          "lang": "en"
+        }
+      ]
     },
     {
       "event_key": "doi:10.1002/anie-26-26605",
       "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
-      "heat": 0.81,
+      "heat": 0.77,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -530,7 +870,27 @@
         "institutions": [],
         "cas": [],
         "policy_numbers": []
-      }
+      },
+      "items": [
+        {
+          "id": "46497223ba74b3ebaf79d4abea5fd345e2e9b4c1",
+          "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "link": "https://doi.org/10.1002/anie-26-26605",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        },
+        {
+          "id": "11f27a19c55b8b0b147a31776504b1da4a86f0ac",
+          "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
+          "source": "Angewandte Chemie International Edition",
+          "link": "https://doi.org/10.1002/anie-26-26605",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        }
+      ]
     }
   ]
 }
