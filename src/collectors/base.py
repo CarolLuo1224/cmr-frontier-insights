@@ -19,7 +19,7 @@ def collect_channel(channel: dict[str, Any], since: dt.datetime | None = None,
     since = since or (dt.datetime.now(UTC) - dt.timedelta(days=3))
     kind = channel.get("kind", "rss")
     # social_api / rss_bridge 由各自采集器按凭据或 urls_env 判定，不依赖 url 字段
-    if kind not in ("social_api", "rss_bridge") and not channel.get("url"):
+    if kind not in ("social_api", "rss_bridge") and not (channel.get("url") or channel.get("urls")):
         return []
     try:
         if kind == "rss":

@@ -35,6 +35,8 @@
   const XMOL_NEWS = q => "https://www.x-mol.com/news/search?pageNo=1&keyWords=" + encodeURIComponent(q || "");
   const XMOL_PAPER = "https://www.x-mol.com/paper";
   const XMOL_ZD = "https://www.x-mol.com/zd";
+  const SCMP_SEARCH = q => "https://www.scmp.com/search/" + encodeURIComponent(q || "");
+  const SCMP_GNEWS = q => "https://news.google.com/search?q=" + encodeURIComponent("site:scmp.com " + (q || "")) + "&hl=en-US&gl=US&ceid=US:en";
   const xmolLink = i => i.doi ? XMOL_ZD : XMOL_NEWS((i.title || "").slice(0, 60));
   const xmolTip = i => i.doi ? "在 X-MOL 文献直达中查询 DOI：" + i.doi : "在 X-MOL 资讯检索中查找相关中文解读";
   const fmtDate = s => { try { return new Date(s).toLocaleString("zh-CN", { hour12: false, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }); } catch (_) { return s || ""; } };
@@ -349,6 +351,9 @@
     const box = $("#xmol-topic");
     if (!box) return;
     const q = ($("#xmol-q") && $("#xmol-q").value || "").trim();
+    const scmpAll = ITEMS.filter(i => i.source_id === "scmp");
+    const stat = $("#scmp-stat");
+    if (stat) stat.textContent = "南华早报已收录 " + scmpAll.length + " 条";
     if (!q) {
       box.innerHTML = `<p class="muted" style="margin:12px 0 8px">输入主题词后，这里即时给出本站命中统计；或者直接试：</p>
         <div class="kw-list">${EXAMPLES.map(w => `<button class="kw-chip" data-example="${esc(w)}">${esc(w)}</button>`).join("")}</div>`;
@@ -362,22 +367,29 @@
     const dc = dailyCounts(hits, days);
     const els = countBy(hits, i => (i.entities && i.entities.elements) || []).slice(0, 6);
     const srcs = countBy(hits, i => [i.source]).slice(0, 6);
+    const scmpHits = hits.filter(i => i.source_id === "scmp");
     const newsUrl = /^10\.\d{4,9}\//i.test(q) ? XMOL_ZD : XMOL_NEWS(q);
     box.innerHTML = `
       <div class="topic-head"><div><b>「${esc(q)}」本站命中 ${hits.length} 条</b>
-        <span class="muted">精选 ${sel.length} · 均分 ${avg.toFixed(1)} · 含 DOI ${hits.filter(i => i.doi).length} 条</span></div>
-        <a class="link-btn" href="${esc(newsUrl)}" target="_blank" rel="noopener">在 X-MOL 检索 ↗</a></div>
+        <span class="muted">精选 ${sel.length} · 均分 ${avg.toFixed(1)} · 含 DOI ${hits.filter(i => i.doi).length} 条 · 南华早报 ${scmpHits.length} 条</span></div>
+        <span><a class="link-btn" href="${esc(newsUrl)}" target="_blank" rel="noopener">X-MOL ↗</a>
+          <a class="link-btn" href="${esc(SCMP_SEARCH(q))}" target="_blank" rel="noopener">南华早报 ↗</a></span></div>
       ${hits.length ? `<div class="topic-grid">
         <div><div class="mini-title">近 14 天命中趋势</div>${trendSvg(dc.tot, dc.sel, days)}</div>
         <div><div class="mini-title">关联元素</div>${els.length ? hBars(els.map(([k, n]) => ({ key: k, n })), 0) : '<p class="muted">无</p>'}
           <div class="mini-title" style="margin-top:12px">主要信源</div>${hBars(srcs.map(([k, n]) => ({ key: k, n })), 0)}</div>
       </div>
+      ${scmpHits.length ? `<div class="mini-title">南华早报相关报道 · ${scmpHits.length} 条</div>
+      <ul class="topic-hits">${scmpHits.slice(0, 5).map(i =>
+        `<li><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+          <span class="muted">${esc(fmtDate(i.published_at))}</span>
+          <a href="${esc(SCMP_SEARCH((i.title || "").slice(0, 60)))}" target="_blank" rel="noopener">站内查 ↗</a></li>`).join("")}</ul>` : ""}
       <div class="mini-title">代表条目（按评分）</div>
       <ul class="topic-hits">${hits.slice().sort((a, b) => (b.score || 0) - (a.score || 0)).slice(0, 6).map(i =>
         `<li><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
           <span class="muted">${esc(i.source)} · ${Number(i.score || 0).toFixed(0)} 分</span>
           <a href="${esc(xmolLink(i))}" target="_blank" rel="noopener" title="${esc(xmolTip(i))}">X-MOL ↗</a></li>`).join("")}</ul>`
-        : '<p class="muted">本站暂无命中；可点击右上角直接到 X-MOL 检索。</p>'}`;
+        : '<p class="muted">本站暂无命中；可点击右上角直接到 X-MOL 或南华早报检索。</p>'}`;
   }
 
   function renderAnalysis() {
@@ -651,6 +663,14 @@
     };
     $("#xmol-paper").onclick = () => window.open(XMOL_PAPER, "_blank", "noopener");
     $("#xmol-zd").onclick = () => window.open(XMOL_ZD, "_blank", "noopener");
+    $("#scmp-search").onclick = () => {
+      const q = ($("#xmol-q").value || "").trim() || "rare earth";
+      window.open(SCMP_SEARCH(q), "_blank", "noopener");
+    };
+    $("#scmp-news").onclick = () => {
+      const q = ($("#xmol-q").value || "").trim() || "rare earth";
+      window.open(SCMP_GNEWS(q), "_blank", "noopener");
+    };
     $("#xmol-topic").addEventListener("click", e => {
       const ex = e.target.closest("[data-example]");
       if (ex) { $("#xmol-q").value = ex.dataset.example; renderTopic(); }

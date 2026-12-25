@@ -223,6 +223,66 @@ channels:
     category: news
     tags: chemistry,materials
 
+  - id: scmp
+    name: 南华早报 (South China Morning Post)
+    kind: rss
+    urls:
+      - https://www.scmp.com/rss/91/feed
+      - https://www.scmp.com/rss/4/feed
+      - https://www.scmp.com/rss/36/feed
+      - https://www.scmp.com/rss/318421/feed
+    crawl_delay_sec: 10
+    allow_keywords:
+      - rare earth
+      - rare-earth
+      - lanthanide
+      - neodymium
+      - dysprosium
+      - terbium
+      - samarium
+      - cerium
+      - lanthanum
+      - praseodymium
+      - scandium
+      - yttrium
+      - permanent magnet
+      - NdFeB
+      - critical mineral
+      - battery
+      - cathode
+      - electrolyte
+      - perovskite
+      - solid-state
+      - aerogel
+      - graphene
+      - gallium
+      - germanium
+      - antimony
+      - semiconductor
+      - chip
+      - lithography
+      - wafer
+      - export control
+      - export ban
+      - chip bill
+      - supply chain
+      - smelting
+      - refining
+      - 稀土
+      - 钕铁硼
+      - 关键矿产
+      - 出口管制
+    region: domestic
+    lang: en
+    weight: 1.2
+    interval_min: 120
+    enabled: true
+    category: news
+    tags: scmp,china,hong_kong_china,policy,supply_chain
+    domain_boost: 18
+    compliance: public_rss
+    note: "中国香港英文媒体；公开 RSS 四频道（News/China/Tech/Economy）按 robots.txt Crawl-delay=10 秒串行请求；关键词白名单只保留化学/材料/稀土/半导体与供应链相关报道，仅存标题、摘要与原文链接"
+
   - id: cninfo
     name: 巨潮资讯网公告
     kind: cninfo

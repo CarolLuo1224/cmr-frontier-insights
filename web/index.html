@@ -99,19 +99,24 @@
         <section id="view-analysis" class="view">
           <div class="section-head">
             <div>
-              <h2>X-MOL 联动与数据分析</h2>
-              <p class="muted">检索入口直达 X-MOL；统计完全基于本站已收录条目，不抓取站内检索结果</p>
+              <h2>X-MOL / 南华早报联动与数据分析</h2>
+              <p class="muted">检索入口直达 X-MOL 与南华早报；统计完全基于本站已收录条目，不抓取站内检索结果</p>
             </div>
           </div>
 
           <div class="console-card">
-            <div class="console-head"><div class="lead-label">X-MOL 检索台</div>
-              <span class="muted">输入关键词或 DOI，跳转 X-MOL 查询，并在下方即时分析本站相关条目</span></div>
+            <div class="console-head"><div class="lead-label">主题检索台 · X-MOL / 南华早报</div>
+              <span class="muted">输入关键词或 DOI，一键跳转对应平台查询，并在下方即时分析本站相关条目</span></div>
             <div class="console-form">
-              <input id="xmol-q" type="search" placeholder="例如：rare earth、钙钛矿、perovskite、10.1038/…" aria-label="X-MOL 检索词">
-              <button class="tab active" id="xmol-news" type="button">资讯检索 ↗</button>
-              <button class="tab" id="xmol-paper" type="button">期刊频道 ↗</button>
-              <button class="tab" id="xmol-zd" type="button">文献直达 ↗</button>
+              <input id="xmol-q" type="search" placeholder="例如：rare earth、钙钛矿、perovskite、10.1038/…" aria-label="主题检索词">
+              <button class="tab active" id="xmol-news" type="button">X-MOL 资讯 ↗</button>
+              <button class="tab" id="xmol-paper" type="button">X-MOL 期刊 ↗</button>
+              <button class="tab" id="xmol-zd" type="button">X-MOL 直达 ↗</button>
+            </div>
+            <div class="console-form" style="margin-top:8px">
+              <button class="tab" id="scmp-search" type="button">南华早报站内搜索 ↗</button>
+              <button class="tab" id="scmp-news" type="button">南华早报新闻检索 ↗</button>
+              <span class="muted" id="scmp-stat" style="margin-left:auto;font-size:12px"></span>
             </div>
             <div id="xmol-topic" class="topic-panel"></div>
           </div>
