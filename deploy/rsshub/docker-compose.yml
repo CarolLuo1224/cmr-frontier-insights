@@ -1,0 +1,20 @@
+# 在能访问 x.com / youtube.com 的外网机器上部署 RSSHub
+# 用法：
+#   cp .env.example .env   # 填写 TWITTER_AUTH_TOKEN（专用小号的 auth_token cookie 值）
+#   docker compose up -d
+# 生成订阅地址后填入 GitHub Actions Secret: CMR_SOCIAL_RSS_URLS
+services:
+  rsshub:
+    image: diygod/rsshub:latest
+    container_name: cmr-rsshub
+    ports:
+      - "1200:1200"
+    environment:
+      - TWITTER_AUTH_TOKEN=${TWITTER_AUTH_TOKEN}
+      - CACHE_TYPE=memory
+      # 若宿主机需要代理才能访问 x.com，取消下面两行注释并改成实际代理地址
+      # - PROXY_URI=http://host.docker.internal:7890
+      # - PROXY_URL_REGEX=^https?://([^/]+\.)?(twitter\.com|x\.com|youtube\.com|linkedin\.com)([:/])
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped

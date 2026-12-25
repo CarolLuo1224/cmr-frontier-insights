@@ -61,13 +61,25 @@ LinkedIn 没有面向个人开发者的免费公开内容 API（Company Pages / 
 
 ## 路线 B：ToDesk 外网机器部署 RSSHub（一次覆盖三家）
 
-在能访问外网的那台机器上用 Docker 起一个 RSSHub：
+> **实测结论**：公共 RSSHub 实例（如 `rsshub.app`、`rsshub.rssforever.com`）的 X / Twitter 路由返回 503，因为该路由需要实例配置 `TWITTER_AUTH_TOKEN`，公共实例通常不开放。因此**必须自建 RSSHub**，配置自己的 cookie 令牌；这与 X API 的 Bearer Token 是两套凭据，不需要为 X API 充值。
+
+### 1. 在 ToDesk 外网机器启动 RSSHub
+
+已提供一键部署文件 `deploy/rsshub/docker-compose.yml`：
 
 ```bash
-docker run -d --name rsshub -p 1200:1200 diygod/rsshub:latest
+cd deploy/rsshub
+cp .env.example .env     # 填写 TWITTER_AUTH_TOKEN
+docker compose up -d
 ```
 
-然后按需要生成订阅地址（把 `<...>` 换成实际 ID）：
+`TWITTER_AUTH_TOKEN` 获取方式：浏览器登录 `x.com` → F12 → **Application → Cookies → https://x.com** → 找到 `auth_token` → 只复制它的 **Value**（一长串十六进制，不带 `auth_token=` 前缀）。
+
+- **务必用专用小号**：该值等同于账号登录凭据，泄露后他人可代你操作账号；不要放进 Git 仓库。
+- 若宿主机需代理才能访问 `x.com`，取消 compose 文件中 `PROXY_URI` / `PROXY_URL_REGEX` 两行注释并填写实际代理地址。
+- 多账号可用逗号分隔多个 `auth_token`，降低限流吃掉单个 token 的风险；token 失效时重新获取并 `docker compose restart`。
+
+### 2. 生成订阅地址（把 `<...>` 换成实际 ID）
 
 ```text
 X 白名单 List:      http://<外网机器IP>:1200/x/list/<list_id>
@@ -76,15 +88,14 @@ YouTube 频道:       http://<外网机器IP>:1200/youtube/channel/<channel_id>
 LinkedIn 公司页:    http://<外网机器IP>:1200/linkedin/company/<company_id>
 ```
 
-在本地 `.env`（或在 ToDesk 机器上跑本项目时）填入：
+浏览器打开地址确认返回的是 XML/RSS 而非错误页，再填进 GitHub Actions 的 **Secrets**：
 
-```dotenv
-CMR_SOCIAL_RSS_URLS=http://<外网机器IP>:1200/x/list/<list_id>,http://<外网机器IP>:1200/youtube/channel/<channel_id>
-CMR_LINKEDIN_BRIDGE_URLS=http://<外网机器IP>:1200/linkedin/company/<company_id>
-CMR_X_BRIDGE_URLS=http://<外网机器IP>:1200/x/list/<list_id>
+```text
+CMR_SOCIAL_RSS_URLS = http://<外网机器IP>:1200/x/list/<list_id>,http://<外网机器IP>:1200/youtube/channel/<channel_id>
+CMR_LINKEDIN_BRIDGE_URLS = http://<外网机器IP>:1200/linkedin/company/<company_id>
 ```
 
-再把 `sources.yaml` 中 `social_rsshub` / `linkedin_bridge` / `x_whitelist` 的 `enabled` 改为 `true`。
+`social_rsshub` 通道已默认 `enabled: true`，Secret 为空时会自动安全跳过；填入地址后下一次定时任务即开始抓取。若要用独立的 X 白名单桥，再把 `x_whitelist` / `linkedin_bridge` 的 `enabled` 改为 `true`。
 
 ### 如果本机连不上外网机器的 RSSHub
 
