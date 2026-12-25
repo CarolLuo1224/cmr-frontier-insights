@@ -22,8 +22,9 @@ def item_heat(item: Item, cfg: dict | None = None, now: dt.datetime | None = Non
     decay = math.exp(-math.log(2) * age_h / half_life)
     kind_w = c["kind_weights"].get(item.category, 1.0)
     region_w = c["region_weights"].get(item.region, 1.0)
+    source_w = c.get("source_weights", {}).get(item.source_id, 1.0)
     shock = c["formula"]["price_policy_shock_bonus"] if item.category in ("policy", "industry") else 0.0
-    return float(item.weight * kind_w * region_w * decay * (1 + shock))
+    return float(item.weight * kind_w * region_w * source_w * decay * (1 + shock))
 
 
 def build_leaderboards(items: list[Item], cfg: dict | None = None,

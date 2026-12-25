@@ -25,6 +25,11 @@ kind_weights:
   news: 0.9
   social: 0.7
 
+source_weights:
+  scmp: 1.0
+  xmol_wechat_bridge: 1.1
+  xmol_import: 1.2
+
 leaderboards:
   realtime_min_sources: 2
   realtime_limit: 20

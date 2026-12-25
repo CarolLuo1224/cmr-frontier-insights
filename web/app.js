@@ -32,13 +32,6 @@
 
   const $ = s => document.querySelector(s);
   const esc = v => String(v == null ? "" : v).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const XMOL_NEWS = q => "https://www.x-mol.com/news/search?pageNo=1&keyWords=" + encodeURIComponent(q || "");
-  const XMOL_PAPER = "https://www.x-mol.com/paper";
-  const XMOL_ZD = "https://www.x-mol.com/zd";
-  const SCMP_SEARCH = q => "https://www.scmp.com/search/" + encodeURIComponent(q || "");
-  const SCMP_GNEWS = q => "https://news.google.com/search?q=" + encodeURIComponent("site:scmp.com " + (q || "")) + "&hl=en-US&gl=US&ceid=US:en";
-  const xmolLink = i => i.doi ? XMOL_ZD : XMOL_NEWS((i.title || "").slice(0, 60));
-  const xmolTip = i => i.doi ? "在 X-MOL 文献直达中查询 DOI：" + i.doi : "在 X-MOL 资讯检索中查找相关中文解读";
   const fmtDate = s => { try { return new Date(s).toLocaleString("zh-CN", { hour12: false, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }); } catch (_) { return s || ""; } };
   const fmtDay = s => { try { return new Date(s).toLocaleDateString("zh-CN", { year: "numeric", month: "long", day: "numeric" }); } catch (_) { return s || ""; } };
 
@@ -61,7 +54,7 @@
       ${i.recommendation_reason ? `<p class="reason">推荐理由：${esc(i.recommendation_reason)}</p>` : ""}
       <div class="card-foot">
         <span class="muted">${esc(i.evidence_level || "未分级")} · ${esc(i.lang || "")}</span>
-        <span><button class="link-btn" data-detail="${esc(i.id)}">评分与证据详情</button> · <a href="${esc(i.link)}" target="_blank" rel="noopener">打开原文 ↗</a> · <a href="${esc(xmolLink(i))}" target="_blank" rel="noopener" title="${esc(xmolTip(i))}">X-MOL ↗</a></span>
+        <span><button class="link-btn" data-detail="${esc(i.id)}">评分与证据详情</button> · <a href="${esc(i.link)}" target="_blank" rel="noopener">打开原文 ↗</a></span>
       </div>
     </article>`;
   }
@@ -92,8 +85,7 @@
           ${i.needs_verification ? '<span class="chip amber">待核查</span>' : ""}</div>
         <div class="meta">${esc(fmtDate(i.published_at))} · ${esc(i.evidence_level || "未分级")}</div>
         <div class="actions"><button class="link-btn" data-detail="${esc(i.id)}">评分详情</button>
-          <a href="${esc(i.link)}" target="_blank" rel="noopener">打开 ↗</a>
-          <a href="${esc(xmolLink(i))}" target="_blank" rel="noopener" title="${esc(xmolTip(i))}">X-MOL ↗</a></div>
+          <a href="${esc(i.link)}" target="_blank" rel="noopener">打开 ↗</a></div>
       </div>
     </article>`;
   }
@@ -143,8 +135,7 @@
           <div class="meta"><span class="chip blue">评分 ${Number(lead.score || 0).toFixed(1)}</span>
             <span class="chip">${esc(lead.source)}</span><span>${esc(fmtDate(lead.published_at))}</span>
             <button class="link-btn" data-detail="${esc(lead.id)}">评分详情</button>
-            <a href="${esc(lead.link)}" target="_blank" rel="noopener">打开原文 ↗</a>
-            <a href="${esc(xmolLink(lead))}" target="_blank" rel="noopener" title="${esc(xmolTip(lead))}">X-MOL ↗</a></div>
+            <a href="${esc(lead.link)}" target="_blank" rel="noopener">打开原文 ↗</a></div>
         </div></div>`;
     }
     // 按日期分组的信息流
@@ -155,17 +146,18 @@
     }
     html += `<div class="feed-day">${esc(fmtDay(D.date || D.generatedAt))}<small>精选 ${list.length} 条 · 五维评分排序</small></div>`;
     html += list.map(feedCard).join("") || '<div class="card muted">当前暂无精选条目</div>';
-    const scmp = ITEMS.filter(i => i.source_id === "scmp");
-    if (scmp.length) {
-      html += `<div class="group-title">南华早报 · 产业与政策速览 · ${scmp.length}</div><div class="card"><ul class="rest-list">` +
-        scmp.slice(0, 10).map(i => `<li class="scmp-rest"><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
-          <span class="muted">${esc(fmtDate(i.published_at))}</span>
-          <a href="${esc(SCMP_SEARCH((i.title || "").slice(0, 60)))}" target="_blank" rel="noopener" title="在南华早报站内搜索">站内查 ↗</a></li>`).join("") + "</ul></div>";
+    const restAll = ITEMS.filter(i => !i.selected && i.relevance >= 40);
+    const perSource = {}, rest = [];
+    for (const i of restAll) {
+      const sid = i.source_id || i.source;
+      if ((perSource[sid] || 0) >= 8) continue;
+      perSource[sid] = (perSource[sid] || 0) + 1;
+      rest.push(i);
+      if (rest.length >= 40) break;
     }
-    const rest = ITEMS.filter(i => !i.selected && i.source_id !== "scmp" && i.relevance >= 40);
     if (rest.length) {
-      html += `<div class="group-title">其余动态一览 · ${rest.length}</div><div class="card"><ul class="rest-list">` +
-        rest.slice(0, 40).map(i => `<li><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a> · <span class="muted">${esc(i.source)}</span></li>`).join("") + "</ul></div>";
+      html += `<div class="group-title">其余动态一览 · ${restAll.length}</div><div class="card"><ul class="rest-list">` +
+        rest.map(i => `<li><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a> · <span class="muted">${esc(i.source)}</span></li>`).join("") + "</ul></div>";
     }
     html += `<details class="report-box"><summary>展开完整日报 Markdown（${esc(D.date || "")}）</summary><div class="markdown">${esc(D.daily || "")}</div></details>`;
     box.innerHTML = html;
@@ -284,9 +276,12 @@
       : "";
   }
 
-  /* ---- X-MOL 联动与多维数据分析 ---- */
+  /* ---- 多维数据分析 ---- */
   const STOPWORDS = new Set("the and for with from that this into via using based study studies novel high new recent research results paper article data analysis method methods properties performance effect effects towards through remarkable efficient enhanced improved synthesis design strategy approach materials material chemistry chemical science journal nature communications applied advanced international edition American chemical society rare earth".split(" "));
-  const EXAMPLES = ["rare earth", "perovskite", "electrocatalyst", "solid electrolyte", "Sc", "稀土", "钙钛矿", "高熵合金"];
+  const FEED_SOURCES = [
+    { label: "南华早报", match: i => i.source_id === "scmp" || /South China Morning Post/i.test(i.source || "") },
+    { label: "X-MOL", match: i => String(i.source_id || "").startsWith("xmol") || /X-MOL/i.test(i.source || "") }
+  ];
 
   function dayKey(s) {
     try {
@@ -354,51 +349,6 @@
     return [...m.entries()].sort((a, b) => b[1] - a[1]).slice(0, 18);
   }
 
-  function renderTopic() {
-    const box = $("#xmol-topic");
-    if (!box) return;
-    const q = ($("#xmol-q") && $("#xmol-q").value || "").trim();
-    const scmpAll = ITEMS.filter(i => i.source_id === "scmp");
-    const stat = $("#scmp-stat");
-    if (stat) stat.textContent = "南华早报已收录 " + scmpAll.length + " 条";
-    if (!q) {
-      box.innerHTML = `<p class="muted" style="margin:12px 0 8px">输入主题词后，这里即时给出本站命中统计；或者直接试：</p>
-        <div class="kw-list">${EXAMPLES.map(w => `<button class="kw-chip" data-example="${esc(w)}">${esc(w)}</button>`).join("")}</div>`;
-      return;
-    }
-    const low = q.toLowerCase();
-    const hits = ITEMS.filter(i => (i.title + " " + i.summary + " " + i.source + " " + (i.doi || "") + " " + JSON.stringify(i.entities || {})).toLowerCase().includes(low));
-    const sel = hits.filter(i => i.selected);
-    const avg = hits.length ? hits.reduce((s, i) => s + (i.score || 0), 0) / hits.length : 0;
-    const days = lastDays(14);
-    const dc = dailyCounts(hits, days);
-    const els = countBy(hits, i => (i.entities && i.entities.elements) || []).slice(0, 6);
-    const srcs = countBy(hits, i => [i.source]).slice(0, 6);
-    const scmpHits = hits.filter(i => i.source_id === "scmp");
-    const newsUrl = /^10\.\d{4,9}\//i.test(q) ? XMOL_ZD : XMOL_NEWS(q);
-    box.innerHTML = `
-      <div class="topic-head"><div><b>「${esc(q)}」本站命中 ${hits.length} 条</b>
-        <span class="muted">精选 ${sel.length} · 均分 ${avg.toFixed(1)} · 含 DOI ${hits.filter(i => i.doi).length} 条 · 南华早报 ${scmpHits.length} 条</span></div>
-        <span><a class="link-btn" href="${esc(newsUrl)}" target="_blank" rel="noopener">X-MOL ↗</a>
-          <a class="link-btn" href="${esc(SCMP_SEARCH(q))}" target="_blank" rel="noopener">南华早报 ↗</a></span></div>
-      ${hits.length ? `<div class="topic-grid">
-        <div><div class="mini-title">近 14 天命中趋势</div>${trendSvg(dc.tot, dc.sel, days)}</div>
-        <div><div class="mini-title">关联元素</div>${els.length ? hBars(els.map(([k, n]) => ({ key: k, n })), 0) : '<p class="muted">无</p>'}
-          <div class="mini-title" style="margin-top:12px">主要信源</div>${hBars(srcs.map(([k, n]) => ({ key: k, n })), 0)}</div>
-      </div>
-      ${scmpHits.length ? `<div class="mini-title">南华早报相关报道 · ${scmpHits.length} 条</div>
-      <ul class="topic-hits">${scmpHits.slice(0, 5).map(i =>
-        `<li><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
-          <span class="muted">${esc(fmtDate(i.published_at))}</span>
-          <a href="${esc(SCMP_SEARCH((i.title || "").slice(0, 60)))}" target="_blank" rel="noopener">站内查 ↗</a></li>`).join("")}</ul>` : ""}
-      <div class="mini-title">代表条目（按评分）</div>
-      <ul class="topic-hits">${hits.slice().sort((a, b) => (b.score || 0) - (a.score || 0)).slice(0, 6).map(i =>
-        `<li><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
-          <span class="muted">${esc(i.source)} · ${Number(i.score || 0).toFixed(0)} 分</span>
-          <a href="${esc(xmolLink(i))}" target="_blank" rel="noopener" title="${esc(xmolTip(i))}">X-MOL ↗</a></li>`).join("")}</ul>`
-        : '<p class="muted">本站暂无命中；可点击右上角直接到 X-MOL 或南华早报检索。</p>'}`;
-  }
-
   function renderAnalysis() {
     const days = lastDays(14);
     const dc = dailyCounts(ITEMS, days);
@@ -423,6 +373,23 @@
       (hBars((CUM[cat] || []).slice(0, 8).map(r => ({ key: r.name, n: r.reports })), 0, "data-ana-cum") ||
         (hBars(countBy(ITEMS, i => (i.entities && i.entities[cat]) || []).slice(0, 8).map(([k, n]) => ({ key: k, n })), 0, "data-ana-cum"))) +
       `</div>`).join("");
+    const hotEvents = Object.values(HOT).flat();
+    const contribCols = FEED_SOURCES.map(fs => {
+      const list = ITEMS.filter(fs.match);
+      const sel = list.filter(i => i.selected);
+      const pct = ITEMS.length ? (list.length / ITEMS.length * 100).toFixed(1) : "0.0";
+      const evSet = new Set(hotEvents.filter(e => (e.items || []).some(r => fs.match({ source_id: "", source: r.source })))
+        .map(e => e.event_key || e.title));
+      const dc2 = dailyCounts(list, days);
+      const recent = list.slice().sort((a, b) => new Date(b.published_at) - new Date(a.published_at)).slice(0, 6);
+      return `<div class="contrib-col"><div class="contrib-head"><b>${esc(fs.label)}</b>
+          <span class="muted">收录 ${list.length} 条 · 占比 ${pct}% · 精选 ${sel.length} 条 · 热点事件 ${evSet.size} 个</span></div>
+        ${trendSvg(dc2.tot, dc2.sel, days)}
+        <div class="mini-title">近期原文链接</div>
+        <ul class="topic-hits">${recent.map(i =>
+          `<li><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+            <span class="muted">${esc(fmtDate(i.published_at))} · ${Number(i.score || 0).toFixed(0)} 分</span></li>`).join("") || '<li class="muted">暂无收录条目</li>'}</ul></div>`;
+    }).join("");
 
     $("#analysis-body").innerHTML = `
       <div class="kpi-row">${kpis.map(([n, l]) => `<div class="stat-card"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("")}</div>
@@ -439,13 +406,15 @@
       </div>
       <div class="ana-card"><div class="ana-head"><h3>元素 / 材料 / 机理热度分布</h3><span class="muted">点击任一行查看原文链接合集</span></div>
         <div class="ana-three">${entityCols}</div></div>
-      <div class="ana-card"><div class="ana-head"><h3>高频主题词</h3><span class="muted">点击填入 X-MOL 检索台并分析本站命中</span></div>
+      <div class="ana-card"><div class="ana-head"><h3>南华早报 / X-MOL 信源贡献</h3><span class="muted">已纳入热度计算、热点榜与累积榜 · 链接直达原文</span></div>
+        <div class="contrib-grid">${contribCols}</div></div>
+      <div class="ana-card"><div class="ana-head"><h3>高频主题词</h3><span class="muted">点击即在本站检索该主题</span></div>
         <div class="kw-list">${kws.map(([w, n]) => `<button class="kw-chip" data-example="${esc(w)}">${esc(w)} <small>${n}</small></button>`).join("") || '<span class="muted">暂无</span>'}</div></div>`;
 
     const body = $("#analysis-body");
     body.onclick = e => {
       const el = e.target.closest("[data-example]");
-      if (el) { $("#xmol-q").value = el.dataset.example; renderTopic(); $("#xmol-topic").scrollIntoView({ behavior: "smooth", block: "center" }); return; }
+      if (el) { state.q = el.dataset.example; $("#search").value = state.q; switchView("daily"); renderDaily(); return; }
       const cum = e.target.closest("[data-ana-cum]");
       if (cum) {
         const name = cum.dataset.anaCum;
@@ -465,7 +434,6 @@
       const el = e.target.closest("[data-ana-cum],[data-ana-src]");
       if (el) { e.preventDefault(); el.click(); }
     };
-    renderTopic();
   }
 
   function renderSources() {
@@ -593,15 +561,14 @@
       <div class="group-title">命中实体</div>${ents || '<p class="muted">无</p>'}
       <div class="card-foot" style="margin-top:16px">
         <span class="muted">DOI：${esc(i.doi || "—")} · 事件键：${esc((i.event_key || "").slice(0, 20))}</span>
-        <span><a href="${esc(i.link)}" target="_blank" rel="noopener">打开原文 ↗</a> ·
-        <a href="${esc(xmolLink(i))}" target="_blank" rel="noopener" title="${esc(xmolTip(i))}">X-MOL ↗</a></span>
+        <span><a href="${esc(i.link)}" target="_blank" rel="noopener">打开原文 ↗</a></span>
       </div>`;
     $("#modal").hidden = false;
   }
 
   const VIEW_TITLES = {
     daily: "精选", hot: "热点榜", cumulative: "累积热度", elements: "元素追踪",
-    analysis: "X-MOL · 数据分析", api: "开放接口", sources: "信源注册表"
+    analysis: "数据分析", api: "开放接口", sources: "信源注册表"
   };
 
   function switchView(view) {
@@ -657,30 +624,6 @@
       state.element = state.element === c.dataset.el ? "" : c.dataset.el;
       renderElements();
       if (state.element) { switchView("elements"); }
-    });
-    let xtimer = null;
-    $("#xmol-q").addEventListener("input", () => {
-      clearTimeout(xtimer);
-      xtimer = setTimeout(renderTopic, 150);
-    });
-    $("#xmol-news").onclick = () => {
-      const q = ($("#xmol-q").value || "").trim();
-      const url = /^10\.\d{4,9}\//i.test(q) ? XMOL_ZD : XMOL_NEWS(q);
-      window.open(url, "_blank", "noopener");
-    };
-    $("#xmol-paper").onclick = () => window.open(XMOL_PAPER, "_blank", "noopener");
-    $("#xmol-zd").onclick = () => window.open(XMOL_ZD, "_blank", "noopener");
-    $("#scmp-search").onclick = () => {
-      const q = ($("#xmol-q").value || "").trim() || "rare earth";
-      window.open(SCMP_SEARCH(q), "_blank", "noopener");
-    };
-    $("#scmp-news").onclick = () => {
-      const q = ($("#xmol-q").value || "").trim() || "rare earth";
-      window.open(SCMP_GNEWS(q), "_blank", "noopener");
-    };
-    $("#xmol-topic").addEventListener("click", e => {
-      const ex = e.target.closest("[data-example]");
-      if (ex) { $("#xmol-q").value = ex.dataset.example; renderTopic(); }
     });
     let timer = null;
     $("#search").addEventListener("input", e => {

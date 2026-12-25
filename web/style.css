@@ -192,9 +192,6 @@ kbd { font: inherit; font-size: 10px; color: var(--muted); border: 1px solid var
 .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 15px; margin-bottom: 8px; }
 .rest-list { margin: 0; padding-left: 18px; font-size: 12.5px; }
 .rest-list li { margin: 5px 0; }
-.rest-list li.scmp-rest { display: flex; gap: 10px; align-items: baseline; }
-.rest-list li.scmp-rest > a:first-child { flex: 1; }
-.rest-list li.scmp-rest > a:last-child { white-space: nowrap; }
 .report-box { margin-top: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 10px 14px; font-size: 12px; }
 .report-box summary { cursor: pointer; font-weight: 600; color: var(--accent); }
 .markdown { white-space: pre-wrap; font-size: 11.5px; line-height: 1.6; color: var(--muted); margin-top: 10px; max-height: 420px; overflow: auto; }
@@ -258,18 +255,13 @@ pre { background: var(--surface-2); border-radius: 7px; padding: 9px 11px; overf
 .dim-row { display: grid; grid-template-columns: 110px 1fr 42px; gap: 10px; align-items: center; font-size: 12px; margin: 5px 0; }
 .owner-card { max-width: 420px; }
 
-/* X-MOL 联动与数据分析 */
-.console-card, .ana-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; margin-bottom: 14px; box-shadow: var(--shadow); }
-.console-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
-.console-head .lead-label { margin: 0; }
-.console-head .muted { font-size: 12px; }
-.console-form { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
-.console-form input { flex: 1 1 320px; padding: 9px 12px; border: 1px solid var(--border); border-radius: 7px; background: var(--bg); color: var(--text); font: inherit; font-size: 13px; }
-.console-form .tab { padding: 8px 13px; font-size: 12.5px; }
-.topic-panel { border-top: 1px solid var(--border); margin-top: 12px; padding-top: 10px; }
-.topic-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 13px; }
-.topic-head .muted { margin-left: 8px; font-size: 12px; }
-.topic-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; margin-top: 10px; }
+/* 数据分析 */
+.ana-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; margin-bottom: 14px; box-shadow: var(--shadow); }
+.contrib-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.contrib-col { min-width: 0; }
+.contrib-head { display: flex; flex-direction: column; gap: 2px; }
+.contrib-head b { font-size: 13px; }
+.contrib-head .muted { font-size: 11.5px; }
 .mini-title { font-size: 11.5px; font-weight: 700; color: var(--muted); letter-spacing: .03em; margin: 10px 0 6px; }
 .topic-hits { list-style: none; margin: 4px 0 0; padding: 0; }
 .topic-hits li { display: flex; gap: 10px; align-items: baseline; padding: 6px 0; border-bottom: 1px dashed var(--border); font-size: 12.5px; }
@@ -305,7 +297,7 @@ pre { background: var(--surface-2); border-radius: 7px; padding: 9px 11px; overf
 
 @media (max-width: 900px) {
   .kpi-row { grid-template-columns: repeat(3, 1fr); }
-  .ana-two, .ana-three, .topic-grid { grid-template-columns: 1fr; }
+  .ana-two, .ana-three, .contrib-grid { grid-template-columns: 1fr; }
   .dist-row { grid-template-columns: 100px 1fr 32px; }
 
   :root { --sidebar-w: 100%; }

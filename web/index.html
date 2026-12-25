@@ -22,7 +22,7 @@
         <button class="nav-btn" data-view="hot" title="热点榜"><span class="nav-ico">♨</span><span class="nav-txt">热点</span></button>
         <button class="nav-btn" data-view="cumulative" title="累积热度"><span class="nav-ico">▥</span><span class="nav-txt">累积</span></button>
         <button class="nav-btn" data-view="elements" title="元素追踪"><span class="nav-ico">◈</span><span class="nav-txt">元素</span></button>
-        <button class="nav-btn" data-view="analysis" title="X-MOL 联动与数据分析"><span class="nav-ico">◫</span><span class="nav-txt">分析</span></button>
+        <button class="nav-btn" data-view="analysis" title="数据分析"><span class="nav-ico">◫</span><span class="nav-txt">分析</span></button>
         <button class="nav-btn" data-view="api" title="开放接口"><span class="nav-ico">⌘</span><span class="nav-txt">接口</span></button>
       </nav>
 
@@ -99,26 +99,9 @@
         <section id="view-analysis" class="view">
           <div class="section-head">
             <div>
-              <h2>X-MOL / 南华早报联动与数据分析</h2>
-              <p class="muted">检索入口直达 X-MOL 与南华早报；统计完全基于本站已收录条目，不抓取站内检索结果</p>
+              <h2>数据分析</h2>
+              <p class="muted">全部统计基于已收录条目；南华早报与 X-MOL 作为信源直接参与热度、热点榜与多维分析</p>
             </div>
-          </div>
-
-          <div class="console-card">
-            <div class="console-head"><div class="lead-label">主题检索台 · X-MOL / 南华早报</div>
-              <span class="muted">输入关键词或 DOI，一键跳转对应平台查询，并在下方即时分析本站相关条目</span></div>
-            <div class="console-form">
-              <input id="xmol-q" type="search" placeholder="例如：rare earth、钙钛矿、perovskite、10.1038/…" aria-label="主题检索词">
-              <button class="tab active" id="xmol-news" type="button">X-MOL 资讯 ↗</button>
-              <button class="tab" id="xmol-paper" type="button">X-MOL 期刊 ↗</button>
-              <button class="tab" id="xmol-zd" type="button">X-MOL 直达 ↗</button>
-            </div>
-            <div class="console-form" style="margin-top:8px">
-              <button class="tab" id="scmp-search" type="button">南华早报站内搜索 ↗</button>
-              <button class="tab" id="scmp-news" type="button">南华早报新闻检索 ↗</button>
-              <span class="muted" id="scmp-stat" style="margin-left:auto;font-size:12px"></span>
-            </div>
-            <div id="xmol-topic" class="topic-panel"></div>
           </div>
 
           <div id="analysis-body"></div>
