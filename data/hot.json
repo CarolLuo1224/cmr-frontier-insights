@@ -1,36 +1,173 @@
 {
   "realtime": [
     {
-      "event_key": "doi:10.1038/s41563-026-09999-x",
-      "title": "Nature Materials 报道无重稀土钕铁硼磁体矫顽力提升 38%",
-      "heat": 4.23,
+      "event_key": "doi:10.26434/chemrxiv.15014879/v1",
+      "title": "Prediction of Intermetallic Synthesizability from Empirical Principles, Enhanced with Machine Learning",
+      "heat": 1.22,
       "source_count": 2,
       "sources": [
-        "Nature Materials",
-        "科学网"
+        "ChemRxiv",
+        "arXiv cond-mat.mtrl-sci"
       ],
       "languages": [
-        "en",
-        "zh"
+        "en"
       ],
-      "selected": true,
-      "latest_at": "2026-12-24T05:56:34.371771+00:00",
+      "selected": false,
+      "latest_at": "2026-12-24T00:00:00+00:00",
       "entities": {
         "elements": [
-          "Dy",
-          "Nd"
+          "Gd",
+          "La",
+          "Sc",
+          "Y"
         ],
-        "groups": [
-          "重稀土",
-          "关键稀土"
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "合成与制备"
         ],
+        "policies": [],
+        "institutions": [],
+        "cas": [],
+        "policy_numbers": []
+      }
+    },
+    {
+      "event_key": "doi:10.26434/chemrxiv.15014878/v1",
+      "title": "Counteranion‐Engineering Enables Rapid CO\n                    <sub>2</sub>\n                    Multicomponent Reactions in [Cu\n                    <sub>8</sub>\n                    I] Cluster‐Based Metal–Organic Frameworks",
+      "heat": 1.1,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "ChemRxiv"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-24T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
         "materials": [
-          "稀土永磁"
+          "框架材料"
         ],
         "mechanisms": [
-          "4f 电子与晶场",
-          "缺陷与掺杂",
+          "催化机理",
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "cas": [],
+        "policy_numbers": []
+      }
+    },
+    {
+      "event_key": "doi:10.1002/anie.7927499",
+      "title": "Spin‐Controlled Enantioselective Adsorption of [2.2]Paracyclophanes at the Solution–Ferromagnet Interface",
+      "heat": 0.94,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "arXiv cond-mat.mtrl-sci"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-23T14:51:31+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
           "界面与表面",
+          "催化机理"
+        ],
+        "policies": [
+          "标准与合规"
+        ],
+        "institutions": [],
+        "cas": [],
+        "policy_numbers": []
+      }
+    },
+    {
+      "event_key": "doi:10.1002/anie.2866318",
+      "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
+      "heat": 0.9,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "arXiv cond-mat.mtrl-sci"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-23T11:52:02+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "界面与表面",
+          "合成与制备",
+          "表征方法"
+        ],
+        "policies": [],
+        "institutions": [],
+        "cas": [],
+        "policy_numbers": []
+      }
+    },
+    {
+      "event_key": "doi:10.1002/anie-26-24818",
+      "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
+      "heat": 0.89,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-23T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "离子输运",
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "cas": [],
+        "policy_numbers": []
+      }
+    },
+    {
+      "event_key": "doi:10.1002/anie-26-26605",
+      "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
+      "heat": 0.89,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-23T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
           "合成与制备"
         ],
         "policies": [],
@@ -42,36 +179,173 @@
   ],
   "weekly": [
     {
-      "event_key": "doi:10.1038/s41563-026-09999-x",
-      "title": "Nature Materials 报道无重稀土钕铁硼磁体矫顽力提升 38%",
-      "heat": 4.23,
+      "event_key": "doi:10.26434/chemrxiv.15014879/v1",
+      "title": "Prediction of Intermetallic Synthesizability from Empirical Principles, Enhanced with Machine Learning",
+      "heat": 1.22,
       "source_count": 2,
       "sources": [
-        "Nature Materials",
-        "科学网"
+        "ChemRxiv",
+        "arXiv cond-mat.mtrl-sci"
       ],
       "languages": [
-        "en",
-        "zh"
+        "en"
       ],
-      "selected": true,
-      "latest_at": "2026-12-24T05:56:34.371771+00:00",
+      "selected": false,
+      "latest_at": "2026-12-24T00:00:00+00:00",
       "entities": {
         "elements": [
-          "Dy",
-          "Nd"
+          "Gd",
+          "La",
+          "Sc",
+          "Y"
         ],
-        "groups": [
-          "重稀土",
-          "关键稀土"
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "合成与制备"
         ],
+        "policies": [],
+        "institutions": [],
+        "cas": [],
+        "policy_numbers": []
+      }
+    },
+    {
+      "event_key": "doi:10.26434/chemrxiv.15014878/v1",
+      "title": "Counteranion‐Engineering Enables Rapid CO\n                    <sub>2</sub>\n                    Multicomponent Reactions in [Cu\n                    <sub>8</sub>\n                    I] Cluster‐Based Metal–Organic Frameworks",
+      "heat": 1.1,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "ChemRxiv"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-24T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
         "materials": [
-          "稀土永磁"
+          "框架材料"
         ],
         "mechanisms": [
-          "4f 电子与晶场",
-          "缺陷与掺杂",
+          "催化机理",
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "cas": [],
+        "policy_numbers": []
+      }
+    },
+    {
+      "event_key": "doi:10.1002/anie.7927499",
+      "title": "Spin‐Controlled Enantioselective Adsorption of [2.2]Paracyclophanes at the Solution–Ferromagnet Interface",
+      "heat": 0.94,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "arXiv cond-mat.mtrl-sci"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-23T14:51:31+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
           "界面与表面",
+          "催化机理"
+        ],
+        "policies": [
+          "标准与合规"
+        ],
+        "institutions": [],
+        "cas": [],
+        "policy_numbers": []
+      }
+    },
+    {
+      "event_key": "doi:10.1002/anie.2866318",
+      "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
+      "heat": 0.9,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "arXiv cond-mat.mtrl-sci"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-23T11:52:02+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "界面与表面",
+          "合成与制备",
+          "表征方法"
+        ],
+        "policies": [],
+        "institutions": [],
+        "cas": [],
+        "policy_numbers": []
+      }
+    },
+    {
+      "event_key": "doi:10.1002/anie-26-24818",
+      "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
+      "heat": 0.89,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-23T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "离子输运",
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "cas": [],
+        "policy_numbers": []
+      }
+    },
+    {
+      "event_key": "doi:10.1002/anie-26-26605",
+      "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
+      "heat": 0.89,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-23T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
           "合成与制备"
         ],
         "policies": [],
@@ -83,36 +357,173 @@
   ],
   "monthly": [
     {
-      "event_key": "doi:10.1038/s41563-026-09999-x",
-      "title": "Nature Materials 报道无重稀土钕铁硼磁体矫顽力提升 38%",
-      "heat": 4.23,
+      "event_key": "doi:10.26434/chemrxiv.15014879/v1",
+      "title": "Prediction of Intermetallic Synthesizability from Empirical Principles, Enhanced with Machine Learning",
+      "heat": 1.22,
       "source_count": 2,
       "sources": [
-        "Nature Materials",
-        "科学网"
+        "ChemRxiv",
+        "arXiv cond-mat.mtrl-sci"
       ],
       "languages": [
-        "en",
-        "zh"
+        "en"
       ],
-      "selected": true,
-      "latest_at": "2026-12-24T05:56:34.371771+00:00",
+      "selected": false,
+      "latest_at": "2026-12-24T00:00:00+00:00",
       "entities": {
         "elements": [
-          "Dy",
-          "Nd"
+          "Gd",
+          "La",
+          "Sc",
+          "Y"
         ],
-        "groups": [
-          "重稀土",
-          "关键稀土"
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "合成与制备"
         ],
+        "policies": [],
+        "institutions": [],
+        "cas": [],
+        "policy_numbers": []
+      }
+    },
+    {
+      "event_key": "doi:10.26434/chemrxiv.15014878/v1",
+      "title": "Counteranion‐Engineering Enables Rapid CO\n                    <sub>2</sub>\n                    Multicomponent Reactions in [Cu\n                    <sub>8</sub>\n                    I] Cluster‐Based Metal–Organic Frameworks",
+      "heat": 1.1,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "ChemRxiv"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-24T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
         "materials": [
-          "稀土永磁"
+          "框架材料"
         ],
         "mechanisms": [
-          "4f 电子与晶场",
-          "缺陷与掺杂",
+          "催化机理",
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "cas": [],
+        "policy_numbers": []
+      }
+    },
+    {
+      "event_key": "doi:10.1002/anie.7927499",
+      "title": "Spin‐Controlled Enantioselective Adsorption of [2.2]Paracyclophanes at the Solution–Ferromagnet Interface",
+      "heat": 0.94,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "arXiv cond-mat.mtrl-sci"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-23T14:51:31+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
           "界面与表面",
+          "催化机理"
+        ],
+        "policies": [
+          "标准与合规"
+        ],
+        "institutions": [],
+        "cas": [],
+        "policy_numbers": []
+      }
+    },
+    {
+      "event_key": "doi:10.1002/anie.2866318",
+      "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
+      "heat": 0.9,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "arXiv cond-mat.mtrl-sci"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-23T11:52:02+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "界面与表面",
+          "合成与制备",
+          "表征方法"
+        ],
+        "policies": [],
+        "institutions": [],
+        "cas": [],
+        "policy_numbers": []
+      }
+    },
+    {
+      "event_key": "doi:10.1002/anie-26-24818",
+      "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
+      "heat": 0.89,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-23T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "离子输运",
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "cas": [],
+        "policy_numbers": []
+      }
+    },
+    {
+      "event_key": "doi:10.1002/anie-26-26605",
+      "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
+      "heat": 0.89,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-23T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
           "合成与制备"
         ],
         "policies": [],

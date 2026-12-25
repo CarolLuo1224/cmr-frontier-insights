@@ -36,7 +36,7 @@ def prefilter(item: Item) -> tuple[bool, str]:
     if len(text) < pf["min_title_or_summary_chars"]:
         return False, "文本过短"
     for pat in pf["drop_title_patterns"]:
-        if pat in item.title:
+        if pat.lower() in item.title.lower():
             return False, f"命中标题黑名单:{pat}"
     for pat in pf["drop_if_no_data_patterns"]:
         if pat in item.title and not NUMBER_RE.search(text):
@@ -57,6 +57,7 @@ def heuristic_score(item: Item) -> dict[str, Any]:
     if item.category == "policy":
         evidence_level = "policy_document"
         dims["evidence"] = 88
+        dims["substance"] = max(dims["substance"], 75)
     elif item.category == "preprint":
         evidence_level = "preprint"
         dims["evidence"] = 65
@@ -254,7 +255,10 @@ def score_item(item: Item) -> Item:
         details["dimensions"] = primary["dimensions"]
 
     item.score = round(float(primary["weighted_score"]), 1)
-    item.selected = item.score >= float(SCORING["thresholds"]["selected"])
+    min_rel = float(SCORING["thresholds"].get("min_selected_relevance", 0))
+    item.selected = (item.category != "social"
+                     and item.score >= float(SCORING["thresholds"]["selected"])
+                     and item.relevance >= min_rel)
     item.evidence_level = primary.get("evidence_level", "")
     item.needs_verification = bool(primary.get("needs_verification", False))
     item.recommendation_reason = primary.get("recommendation_reason", "")

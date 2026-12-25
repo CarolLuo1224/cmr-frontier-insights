@@ -7,7 +7,7 @@ from typing import Any
 
 from ..models import Item
 from ..util import UTC
-from . import bridge, rss, scholar, web
+from . import bridge, rss, scholar, social, web
 
 log = logging.getLogger("cmr.collectors")
 
@@ -23,6 +23,8 @@ def collect_channel(channel: dict[str, Any], since: dt.datetime | None = None,
             raw = rss.collect(channel, since, ua)
         elif kind == "rss_bridge":
             raw = bridge.collect(channel, since, ua)
+        elif kind == "social_api":
+            raw = social.collect(channel, since, ua)
         elif kind in ("crossref", "arxiv", "scholar"):
             raw = scholar.collect(channel, since, ua)
         elif kind in ("html_links", "cninfo", "ac_rei"):

@@ -89,10 +89,13 @@ def collect_arxiv(channel: dict, since: dt.datetime, ua: str) -> list[Item]:
 def collect_openalex(channel: dict, since: dt.datetime, ua: str) -> list[Item]:
     key = os.getenv("OPENALEX_API_KEY", "")
     params = {
-        "search": channel.get("query", "rare earth"),
         "filter": f"from_publication_date:{since.strftime('%Y-%m-%d')}",
-        "sort": "publication_date:desc", "per-page": 25,
+        "sort": "publication_date:desc", "per-page": int(channel.get("per_page", 25)),
     }
+    if channel.get("query"):
+        params["search"] = channel["query"]
+    if channel.get("filter"):
+        params["filter"] += "," + str(channel["filter"])
     if key:
         params["api_key"] = key
     else:

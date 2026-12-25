@@ -4,10 +4,10 @@ description: 精选评分规则；双次独立打分取均值，分歧超过 15 
 prefilter:
   min_domain_keyword_hits: 1
   min_title_or_summary_chars: 30
-  drop_title_patterns: [招聘, 广告, 促销, 课程推广, 展会招商]
+  drop_title_patterns: [招聘, 广告, 促销, 课程推广, 展会招商, Retraction Note, Corrigendum, Erratum, Author Correction, Publisher Correction, Editorial, Podcast, News & Views, Comment on, Reply to, 撤稿, 更正]
   drop_if_no_data_patterns: [签约, 战略合作, 意向协议, 挂牌成立]
   keep_policy_override: true
-  min_relevance_score: 25
+  min_relevance_score: 34
 
 dimensions:
   - {id: substance, zh: 实质份量, weight: 0.25, rubric: 性能提升幅度、是否有对照与误差棒、是否可重复可放大}
@@ -26,7 +26,8 @@ evidence_bonus:
   strategic_element_trigger: 5
 
 thresholds:
-  selected: 70
-  daily_lead: 85
+  selected: 58
+  daily_lead: 82
   arbitration_delta: 15
   max_selected_per_day: 30
+  min_selected_relevance: 45

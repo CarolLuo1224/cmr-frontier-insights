@@ -77,5 +77,5 @@ institutions:
   - {id: cas, zh: 中国科学院, aliases: "中国科学院,化物所,物理所,上海硅酸盐所,金属所"}
 
 domain_keywords:
-  zh: [稀土,钕铁硼,镧,铈,镨,钕,钐,铕,钆,铽,镝,钬,铒,铥,镱,镥,钪,钇,催化,钙钛矿,固态电解质,分子筛,高熵合金,二维材料,MOF,COF,正极材料,电解质,晶体结构,相变,缺陷,掺杂,合成,表征,半导体材料,电池材料,永磁,抛光粉,储氢]
-  en: [rare earth,lanthanide,neodymium,dysprosium,terbium,cerium,scandium,yttrium,perovskite,electrocatalyst,catalyst,MOF,COF,metal-organic framework,solid electrolyte,battery cathode,high-entropy,2D material,zeolite,crystal structure,phase transition,defect,doping,synthesis,characterization,permanent magnet,critical mineral]
+  zh: [稀土,钕铁硼,镧,铈,镨,钕,钐,铕,钆,铽,镝,钬,铒,铥,镱,镥,钪,钇,催化,钙钛矿,固态电解质,分子筛,高熵合金,二维材料,MOF,COF,正极材料,电解质,晶体结构,相变,缺陷,掺杂,合成,表征,半导体材料,电池材料,永磁,抛光粉,储氢,电极,忆阻器,电解液,电池,合金,半导体,纳米颗粒,薄膜,异质结,配体,发光,磁性,储能,氧化物,卤化物,超分子,量子点,光电子,热电,光伏,超导,离子液体,配位,铁电,气敏,吸附,电化学,逸出功,太阳能电池,叠层]
+  en: [rare earth,lanthanide,neodymium,dysprosium,terbium,cerium,scandium,yttrium,perovskite,electrocatalyst,catalyst,MOF,COF,metal-organic framework,solid electrolyte,battery cathode,high-entropy,2D material,zeolite,crystal structure,phase transition,defect,doping,synthesis,characterization,permanent magnet,critical mineral,electrode,memristor,electrolyte,battery,alloy,semiconductor,nanoparticle,polymer,thin film,heterostructure,ligand,photoluminescence,magnetism,energy storage,oxide,halide,supramolecular,quantum dot,optoelectronic,DFT,operando,corrosion,thermoelectric,photovoltaic,superconductor,ionic liquid,coordination,ferroelectric,gas sensing,physisorption,van der Waals,hydrogen spillover,electrochemical,memristive,work function,solar module,tandem,adsorption]
