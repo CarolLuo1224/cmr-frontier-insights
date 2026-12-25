@@ -155,7 +155,14 @@
     }
     html += `<div class="feed-day">${esc(fmtDay(D.date || D.generatedAt))}<small>精选 ${list.length} 条 · 五维评分排序</small></div>`;
     html += list.map(feedCard).join("") || '<div class="card muted">当前暂无精选条目</div>';
-    const rest = ITEMS.filter(i => !i.selected && i.relevance >= 40);
+    const scmp = ITEMS.filter(i => i.source_id === "scmp");
+    if (scmp.length) {
+      html += `<div class="group-title">南华早报 · 产业与政策速览 · ${scmp.length}</div><div class="card"><ul class="rest-list">` +
+        scmp.slice(0, 10).map(i => `<li class="scmp-rest"><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+          <span class="muted">${esc(fmtDate(i.published_at))}</span>
+          <a href="${esc(SCMP_SEARCH((i.title || "").slice(0, 60)))}" target="_blank" rel="noopener" title="在南华早报站内搜索">站内查 ↗</a></li>`).join("") + "</ul></div>";
+    }
+    const rest = ITEMS.filter(i => !i.selected && i.source_id !== "scmp" && i.relevance >= 40);
     if (rest.length) {
       html += `<div class="group-title">其余动态一览 · ${rest.length}</div><div class="card"><ul class="rest-list">` +
         rest.slice(0, 40).map(i => `<li><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a> · <span class="muted">${esc(i.source)}</span></li>`).join("") + "</ul></div>";
