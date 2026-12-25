@@ -24,6 +24,11 @@
 ### 1. X / Twitter（X API v2）
 
 1. 登录 https://developer.x.com（或新版 https://console.x.com）→ 接受开发者协议 → 创建 Project 与 App。
+   - 若要求填写 **"Describe all of your use cases of X's data and API"**，可直接粘贴下面这段（只读、公开数据、聚合热度，避免 `scraping` / `bulk` / `resale` / `AI training` 等敏感词）：
+
+   > We operate a research intelligence digest for chemistry, materials science, and rare-earth policy. We use the X API v2 in app-only read mode to retrieve public posts mentioning scientific terms, journal names, and critical-mineral topics, together with public engagement counts (likes, reposts, replies, quotes). These signals are aggregated into a topic heat ranking alongside academic publications and official policy notices, so readers can see which research topics are gaining attention. We do not post on behalf of users, do not collect or store personal profile data, do not display full tweet archives, do not sell or redistribute raw X data, and respect all rate limits, robots directives, and the X Developer Policy. Each displayed item links back to the original public post with attribution.
+
+   - 若输入框有字数限制，用精简版：`Read-only app-only access to public posts about chemistry, materials science and rare-earth topics; aggregate engagement metrics into a topic heat ranking for a research digest. No posting, no personal data storage, no resale or redistribution of raw data, full compliance with the X Developer Policy and rate limits.`
 2. 在 App 的 **Keys and tokens** 标签页生成 **Bearer Token**（只需要 Bearer，不需要 OAuth 1.0a / Access Token）。它只显示一次，立刻复制。
    - 外观：一串以 `AAAAAAAAAAAAAAAAAAAAA` 开头的超长字母数字串（通常 100+ 字符），**不含 `Bearer ` 前缀**。
    - 注意：X API 现为按量计费，读取推文需在 Console → Billing 充值额度（约 $0.005/条），否则会返回 `402 CreditsDepleted` 或 `403 client-not-enrolled`；建议设置月支出上限。
