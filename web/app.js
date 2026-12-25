@@ -137,15 +137,53 @@
       </div>`).join("") || '<div class="card muted">暂无热点事件（需 ≥2 个独立信源）</div>';
   }
 
+  function showCollection(cat, name) {
+    const row = (CUM[cat] || []).find(r => r.name === name);
+    if (!row) return;
+    const list = row.items || [];
+    const label = CUM_LABELS[cat] || cat;
+    const itemsHtml = list.map((it, idx) => `
+      <li class="source-item">
+        <div class="source-item-top">
+          <span class="src-idx">${String(idx + 1).padStart(2, "0")}</span>
+          <a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.title)}</a>
+        </div>
+        <div class="meta">
+          <span class="chip">${esc(it.source)}</span>
+          <span class="chip blue">评分 ${Number(it.score || 0).toFixed(0)}</span>
+          <span>${esc(fmtDate(it.published_at))}</span>
+          <a class="link-btn" href="${esc(it.link)}" target="_blank" rel="noopener" style="margin-left:auto">打开原文 ↗</a>
+        </div>
+      </li>`).join("") || '<li class="muted">暂无来源明细</li>';
+    $("#modal-body").innerHTML = `
+      <div class="lead-label">来源合集 · ${esc(label)}</div>
+      <h2 style="margin:6px 0 4px;font-size:21px">${esc(name)}
+        <span class="muted" style="font-size:13px;font-weight:400">${list.length} 条 · 热度 ${Number(row.heat).toFixed(1)}</span></h2>
+      <p class="muted">近 7 天与「${esc(name)}」相关的全部收录条目，点击标题直达原文。</p>
+      <ol class="source-collection">${itemsHtml}</ol>`;
+    $("#modal").hidden = false;
+  }
+
   function renderCum() {
     const rows = CUM[state.cumCategory] || [];
     const max = Math.max(1, ...rows.map(r => r.heat));
-    $("#cum-list").innerHTML = rows.map((r, idx) => `
-      <div class="bar-row">
+    const box = $("#cum-list");
+    box.innerHTML = rows.map((r, idx) => `
+      <div class="bar-row" data-cum-name="${esc(r.name)}" role="button" tabindex="0"
+           title="点击查看 ${esc(r.name)} 的来源链接合集">
         <div class="bar-name">${String(idx + 1).padStart(2, "0")} · ${esc(r.name)}</div>
         <div class="bar-track"><div class="bar-fill" style="width:${(r.heat / max * 100).toFixed(1)}%"></div></div>
-        <div class="bar-val">${Number(r.heat).toFixed(1)} · ${r.reports} 条</div>
+        <div class="bar-val">${Number(r.heat).toFixed(1)} · ${r.reports} 条 <span class="bar-more">查看 ↗</span></div>
       </div>`).join("") || '<div class="card muted">暂无累积数据</div>';
+    box.onclick = e => {
+      const row = e.target.closest("[data-cum-name]");
+      if (row) showCollection(state.cumCategory, row.dataset.cumName);
+    };
+    box.onkeydown = e => {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      const row = e.target.closest("[data-cum-name]");
+      if (row) { e.preventDefault(); showCollection(state.cumCategory, row.dataset.cumName); }
+    };
   }
 
   function renderElements() {

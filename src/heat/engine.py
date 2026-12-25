@@ -78,6 +78,7 @@ def cumulative_ranking(items: list[Item], cfg: dict | None = None) -> dict[str, 
     for category, field in mapping.items():
         scores: dict[str, float] = defaultdict(float)
         counts: dict[str, int] = defaultdict(int)
+        by_name: dict[str, list[Item]] = defaultdict(list)
         for it in items:
             if it.published_at < cutoff:
                 continue
@@ -85,8 +86,16 @@ def cumulative_ranking(items: list[Item], cfg: dict | None = None) -> dict[str, 
             for name in it.entities.get(field, []):
                 scores[name] += h
                 counts[name] += 1
-        rows = [{"name": k, "heat": round(v, 2), "reports": counts[k]}
-                for k, v in scores.items()]
+                by_name[name].append(it)
+        rows = [{
+            "name": k,
+            "heat": round(v, 2),
+            "reports": counts[k],
+            "items": [{"id": r.id, "title": r.title, "source": r.source,
+                       "link": r.link, "published_at": r.published_at.isoformat(),
+                       "score": r.score}
+                      for r in sorted(by_name[k], key=lambda r: -item_heat(r, c))],
+        } for k, v in scores.items()]
         rows.sort(key=lambda r: -r["heat"])
         result[category] = rows[:c["leaderboards"]["cumulative_limit"]]
     return result
