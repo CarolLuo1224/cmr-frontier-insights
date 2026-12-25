@@ -49,6 +49,16 @@ class RareEarthJournalTest(unittest.TestCase):
         self.assertEqual(items[0].published_at.strftime("%Y-%m-%d"), "2026-12-23")
         self.assertEqual(items[0].doi, "10.1016/j.jre.2026.12.020")
 
+    def test_journal_metadata_blacklisted(self):
+        from src.models import make_item
+        from src.score.selector import prefilter
+        noise = make_item("Issue Information", "Volume 46, Issue 1", "https://doi.org/10.1002/rar2.v46.1",
+                          "Rare Metals", "rare_metals", "domestic", "en", "paper", None)
+        annotate(noise)
+        ok, reason = prefilter(noise)
+        self.assertFalse(ok)
+        self.assertIn("黑名单", reason)
+
     def test_domain_boost_applies_only_to_specialist_journals(self):
         from src.models import make_item
         base = make_item("Rare earth separation from leachate", "Lanthanum and cerium recovery",
