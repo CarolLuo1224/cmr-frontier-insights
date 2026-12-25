@@ -61,12 +61,33 @@
 
   function renderHero() {
     const dayText = fmtDay(D.date || D.generatedAt);
-    ["#hero-date", "#hero-date-main"].forEach(sel => { const el = $(sel); if (el) el.textContent = dayText; });
+    const el = $("#hero-date-main"); if (el) el.textContent = dayText;
     const c = D.counts || { items: ITEMS.length, selected: SELECTED.length, hot: (HOT.realtime || []).length };
-    $("#stats").innerHTML = [
-      [c.items, "收录条目"], [c.selected, "精选"], [c.hot, "热点事件"],
-      [c.channels != null ? c.channels : (D.sources || []).filter(s => s.enabled).length, "启用通道"]
-    ].map(([n, l]) => `<div class="stat"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("");
+    const channels = c.channels != null ? c.channels : (D.sources || []).filter(s => s.enabled).length;
+    $("#topbar-stats").textContent = `收录 ${c.items} · 精选 ${c.selected} · 热点 ${c.hot} · 通道 ${channels}`;
+    $("#cat-tabs").innerHTML = ['<button class="tab active" data-cat="all">全部</button>'].concat(
+      ["论文", "政策", "产业", "社区"].map((label, idx) =>
+        `<button class="tab" data-cat="${idx}">${esc(label)}</button>`)).join("");
+  }
+
+  function feedCard(i) {
+    const els = (i.entities && i.entities.elements || []).slice(0, 4);
+    return `<article class="feed-card" id="item-${esc(i.id)}">
+      <div class="feed-score"><b>${Number(i.score || 0).toFixed(1)}</b>
+        <span class="chip">${esc(CATEGORY_ZH[i.category] || i.category)}</span></div>
+      <div class="feed-main">
+        <h3><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a></h3>
+        <p class="summary">${esc((i.summary || "").slice(0, 360))}</p>
+        ${i.recommendation_reason ? `<p class="reason">推荐理由：${esc(i.recommendation_reason)}</p>` : ""}
+      </div>
+      <div class="feed-side">
+        <div class="chips"><span class="chip">${esc(i.source)}</span>${els.map(e => `<span class="chip teal">${esc(e)}</span>`).join("")}
+          ${i.needs_verification ? '<span class="chip amber">待核查</span>' : ""}</div>
+        <div class="meta">${esc(fmtDate(i.published_at))} · ${esc(i.evidence_level || "未分级")}</div>
+        <div class="actions"><button class="link-btn" data-detail="${esc(i.id)}">评分详情</button>
+          <a href="${esc(i.link)}" target="_blank" rel="noopener">打开 ↗</a></div>
+      </div>
+    </article>`;
   }
 
   function renderDaily() {
@@ -83,27 +104,48 @@
       html += `<div class="section-head"><div><h2>检索结果 · ${res.length} 条</h2>
         <p class="muted">${state.q ? "关键词：" + esc(state.q) : ""} ${state.element ? "元素：" + esc(state.element) : ""}
         <button class="link-btn" id="clear-filter">清除筛选</button></p></div></div>`;
-      html += res.slice(0, 40).map(i => card(i, false)).join("") || '<div class="card muted">没有匹配条目</div>';
+      html += res.slice(0, 40).map(feedCard).join("") || '<div class="card muted">没有匹配条目</div>';
       box.innerHTML = html;
       const clr = $("#clear-filter");
       if (clr) clr.onclick = () => { state.q = ""; state.element = ""; $("#search").value = ""; renderDaily(); };
       return;
     }
-    html += '<div class="section-head"><div><h2>今日精选</h2><p class="muted">五维评分 · 双次独立打分与仲裁 · 附推荐理由与待核查标注</p></div></div>';
-    if (SELECTED.length) html += card(SELECTED[0], true);
-    const tabs = ['<button class="tab active" data-cat="all">全部</button>'].concat(
-      GROUPS.map(([label], idx) => `<button class="tab" data-cat="${idx}">${esc(label)}</button>`)).join("");
-    html += `<div style="margin:18px 0 6px"><div class="tabs" id="cat-tabs">${tabs}</div></div>`;
-    const pick = state.category === "all" ? null : GROUPS[Number(state.category)][1];
-    let groupHtml = "";
-    GROUPS.forEach(([label, pred], idx) => {
-      if (state.category !== "all" && Number(state.category) !== idx) return;
-      const list = SELECTED.filter(i => pred(i));
-      if (!list.length) return;
-      groupHtml += `<div class="group-title">${esc(label)} · ${list.length}</div>` + list.map(i => card(i, false)).join("");
-    });
-    if (!groupHtml) groupHtml = '<div class="card muted">当前暂无精选条目</div>';
-    html += `<div id="group-list">${groupHtml}</div>`;
+    // 精选速览 Top5
+    if (SELECTED.length) {
+      html += `<div class="digest-card"><div class="digest-head"><h2>精选</h2><span class="muted">TOP 5 · 点击定位原文卡片</span></div>
+        <div class="digest-list">${SELECTED.slice(0, 5).map((i, idx) => `
+          <div class="digest-row" data-goto="${esc(i.id)}">
+            <span class="digest-num">${String(idx + 1).padStart(2, "0")}</span>
+            <span class="digest-title">${esc(i.title)}</span>
+            <span class="digest-score">${Number(i.score || 0).toFixed(1)}</span>
+            <span class="digest-arrow">›</span>
+          </div>`).join("")}</div></div>`;
+    }
+    // 今日头条横幅
+    if (SELECTED.length) {
+      const lead = SELECTED[0];
+      const glyph = (lead.entities && lead.entities.elements || [])[0] || "CMR";
+      html += `<div class="lead-banner">
+        <div class="lead-visual"><span class="vis-tag">TOP STORY · 今日头条</span>
+          <span class="vis-glyph">${esc(glyph)}</span>
+          <span class="vis-foot">${esc(CATEGORY_ZH[lead.category] || lead.category)} · ${esc(lead.source)}</span></div>
+        <div class="lead-body"><div class="lead-label">头条精选</div>
+          <h3><a href="${esc(lead.link)}" target="_blank" rel="noopener">${esc(lead.title)}</a></h3>
+          <p class="summary">${esc((lead.summary || "").slice(0, 240))}</p>
+          <div class="meta"><span class="chip blue">评分 ${Number(lead.score || 0).toFixed(1)}</span>
+            <span class="chip">${esc(lead.source)}</span><span>${esc(fmtDate(lead.published_at))}</span>
+            <button class="link-btn" data-detail="${esc(lead.id)}">评分详情</button>
+            <a href="${esc(lead.link)}" target="_blank" rel="noopener">打开原文 ↗</a></div>
+        </div></div>`;
+    }
+    // 按日期分组的信息流
+    let list = SELECTED;
+    if (state.category !== "all" && GROUPS[Number(state.category)]) {
+      const pred = GROUPS[Number(state.category)][1];
+      list = list.filter(pred);
+    }
+    html += `<div class="feed-day">${esc(fmtDay(D.date || D.generatedAt))}<small>精选 ${list.length} 条 · 五维评分排序</small></div>`;
+    html += list.map(feedCard).join("") || '<div class="card muted">当前暂无精选条目</div>';
     const rest = ITEMS.filter(i => !i.selected && i.relevance >= 40);
     if (rest.length) {
       html += `<div class="group-title">其余动态一览 · ${rest.length}</div><div class="card"><ul class="rest-list">` +
@@ -111,12 +153,15 @@
     }
     html += `<details class="report-box"><summary>展开完整日报 Markdown（${esc(D.date || "")}）</summary><div class="markdown">${esc(D.daily || "")}</div></details>`;
     box.innerHTML = html;
-    $("#cat-tabs").addEventListener("click", e => {
-      const b = e.target.closest("[data-cat]"); if (!b) return;
-      state.category = b.dataset.cat;
-      $("#cat-tabs").querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t === b));
-      renderDaily();
-    });
+    box.onclick = e => {
+      const row = e.target.closest("[data-goto]");
+      if (!row) return;
+      const target = document.getElementById("item-" + row.dataset.goto);
+      if (!target) return;
+      target.scrollIntoView({ behavior: "smooth", block: "center" });
+      target.classList.add("flash");
+      setTimeout(() => target.classList.remove("flash"), 1600);
+    };
   }
 
   const langChip = l => l ? `<span class="chip teal">${l === "zh" ? "中文" : "English"}</span>` : "";
@@ -256,7 +301,8 @@
     const btn = document.createElement("button");
     btn.className = "nav-btn";
     btn.dataset.view = "sources";
-    btn.innerHTML = '<span class="nav-ico">☷</span>信源注册表 <span class="owner-tag">仅本人</span>';
+    btn.title = "信源注册表（仅本人）";
+    btn.innerHTML = '<span class="nav-ico">☷</span><span class="nav-txt">信源</span><span class="owner-tag">仅本人</span>';
     if (apiBtn && apiBtn.parentNode) apiBtn.parentNode.insertBefore(btn, apiBtn);
     else nav.appendChild(btn);
 
@@ -350,13 +396,22 @@
     $("#modal").hidden = false;
   }
 
+  const VIEW_TITLES = {
+    daily: "精选", hot: "热点榜", cumulative: "累积热度", elements: "元素追踪",
+    api: "开放接口", sources: "信源注册表"
+  };
+
   function switchView(view) {
     state.view = view;
     document.querySelectorAll(".view").forEach(s => s.classList.toggle("active", s.id === "view-" + view));
     document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.view === view));
+    $("#page-title").textContent = VIEW_TITLES[view] || "精选";
+    const catTabs = $("#cat-tabs");
+    if (catTabs) catTabs.style.display = view === "daily" ? "" : "none";
     if (view === "hot") renderHot();
     if (view === "cumulative") renderCum();
     if (view === "elements") renderElements();
+    if (view === "daily") renderDaily();
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -372,6 +427,12 @@
       const b = e.target.closest("[data-view]"); if (b) switchView(b.dataset.view);
     });
     document.querySelector(".brand").addEventListener("click", e => { e.preventDefault(); switchView("daily"); });
+    $("#cat-tabs").addEventListener("click", e => {
+      const b = e.target.closest("[data-cat]"); if (!b) return;
+      state.category = b.dataset.cat;
+      $("#cat-tabs").querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t === b));
+      renderDaily();
+    });
     $("#hot-tabs").addEventListener("click", e => {
       const b = e.target.closest("[data-board]"); if (!b) return;
       state.hotBoard = b.dataset.board;
@@ -408,6 +469,9 @@
     $("#modal").addEventListener("click", e => { if (e.target === $("#modal")) $("#modal").hidden = true; });
     document.addEventListener("keydown", e => {
       if (e.key === "Escape") { $("#modal").hidden = true; $("#owner-modal").hidden = true; }
+      if (e.key === "/" && !/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)) {
+        e.preventDefault(); $("#search").focus();
+      }
       if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === "o") {
         e.preventDefault();
         ownerUnlocked ? switchView("sources") : openOwnerModal();

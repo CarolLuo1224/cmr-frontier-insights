@@ -10,32 +10,23 @@
 </head>
 <body>
   <div class="app">
-    <!-- 左侧固定导航栏 -->
+    <!-- 左侧紧凑图标导航 -->
     <aside class="sidebar">
-      <a class="brand" href="#daily" data-view="daily">
+      <a class="brand" href="#daily" data-view="daily" title="CMR 前沿动态">
         <span class="brand-mark">CMR</span>
-        <span class="brand-text"><strong>Frontier Insights</strong><small>化学 · 材料 · 稀土</small></span>
+        <span class="brand-sub">前沿动态</span>
       </a>
 
-      <div class="side-search">
-        <input id="search" type="search" placeholder="检索标题 / 摘要 / 元素…" aria-label="检索条目">
-      </div>
-
       <nav class="nav" id="nav" aria-label="主导航">
-        <div class="nav-group-label">情报浏览</div>
-        <button class="nav-btn active" data-view="daily"><span class="nav-ico">▤</span>日报精选</button>
-        <button class="nav-btn" data-view="hot"><span class="nav-ico">♨</span>热点榜</button>
-        <button class="nav-btn" data-view="cumulative"><span class="nav-ico">▥</span>累积热度</button>
-        <button class="nav-btn" data-view="elements"><span class="nav-ico">◈</span>元素追踪</button>
-        <div class="nav-group-label">数据与系统</div>
-        <button class="nav-btn" data-view="api"><span class="nav-ico">⌘</span>开放接口</button>
+        <button class="nav-btn active" data-view="daily" title="精选"><span class="nav-ico">▤</span><span class="nav-txt">精选</span></button>
+        <button class="nav-btn" data-view="hot" title="热点榜"><span class="nav-ico">♨</span><span class="nav-txt">热点</span></button>
+        <button class="nav-btn" data-view="cumulative" title="累积热度"><span class="nav-ico">▥</span><span class="nav-txt">累积</span></button>
+        <button class="nav-btn" data-view="elements" title="元素追踪"><span class="nav-ico">◈</span><span class="nav-txt">元素</span></button>
+        <button class="nav-btn" data-view="api" title="开放接口"><span class="nav-ico">⌘</span><span class="nav-txt">接口</span></button>
       </nav>
 
       <div class="side-foot">
-        <div class="status-box">
-          <div class="status-line"><span class="pulse"></span> 自动运行 · 每 2 小时</div>
-          <div class="muted" id="hero-date">—</div>
-        </div>
+        <div class="side-status" title="自动运行 · 每 2 小时"><span class="pulse"></span><span>2h</span></div>
         <div class="side-links">
           <button id="theme" class="icon-btn" title="切换主题" aria-label="切换主题">◐</button>
           <a class="icon-btn" href="llms.txt" title="llms.txt" aria-label="llms.txt">TXT</a>
@@ -46,16 +37,21 @@
 
     <!-- 右侧内容栏 -->
     <div class="main-wrap">
-      <section class="hero">
-        <div class="hero-inner">
-          <div class="hero-left">
-            <div class="eyebrow"><span class="dot"></span> DAILY INTELLIGENCE · <span id="hero-date-main">—</span></div>
-            <h1>化学 · 材料 · 稀土前沿动态</h1>
-            <p class="subtitle">盯住顶刊、预印本、监管指标与价格行情；按机制与证据打分精选，将同一事件的多方报道归并，每天早上成刊。</p>
-          </div>
-          <div class="stats" id="stats"></div>
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 id="page-title">精选</h1>
+          <span class="topbar-sub">化学 · 材料 · 稀土前沿动态</span>
+          <span class="topbar-date" id="hero-date-main">—</span>
+          <span class="topbar-stats" id="topbar-stats"></span>
         </div>
-      </section>
+        <div class="topbar-right">
+          <div class="tabs" id="cat-tabs"></div>
+          <label class="top-search">
+            <input id="search" type="search" placeholder="搜索标题、摘要、元素…" aria-label="检索条目">
+            <kbd>/</kbd>
+          </label>
+        </div>
+      </header>
 
       <main class="container">
         <section id="view-daily" class="view active">
