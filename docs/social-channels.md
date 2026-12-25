@@ -25,8 +25,10 @@
 
 1. 登录 https://developer.x.com → 创建 Free / Basic Project 与 App。
 2. 在 App 的 **Keys and tokens** 生成 **Bearer Token**（只需要 Bearer，不需要 OAuth 1.0a）。
-3. 在 GitHub 仓库 **Settings → Secrets and variables → Actions → New repository secret** 添加 `CMR_X_BEARER_TOKEN`。
+3. 在 GitHub 仓库 **Settings → Secrets and variables → Actions → Secrets（不是 Variables 标签）→ New repository secret** 添加 `CMR_X_BEARER_TOKEN`。
 4. 编辑 `config/sources.yaml` 中 `x_api_v2` 的 `enabled: true` 并推送。
+
+> `ingest.yml` 与 `daily.yml` 已把这些 Secrets 注入为同名环境变量，无需再改工作流。Secrets 加密存储且不会回显到日志；Variables 是明文，切勿把 Token / API Key 放进去。
 
 两种模式二选一：
 - **关键词流**（默认）：`query: "(rare earth OR neodymium OR ...) lang:en -is:retweet"`，抓近 7 天公开推文；

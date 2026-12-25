@@ -13,6 +13,19 @@ jobs:
     runs-on: ubuntu-latest
     env:
       FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+      OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+      CMR_LLM_URL: ${{ secrets.CMR_LLM_URL }}
+      CMR_LLM_KEY: ${{ secrets.CMR_LLM_KEY }}
+      CMR_LLM_MODEL: ${{ secrets.CMR_LLM_MODEL }}
+      CMR_LLM_SECOND_MODEL: ${{ secrets.CMR_LLM_SECOND_MODEL }}
+      CMR_X_BEARER_TOKEN: ${{ secrets.CMR_X_BEARER_TOKEN }}
+      CMR_YOUTUBE_API_KEY: ${{ secrets.CMR_YOUTUBE_API_KEY }}
+      CMR_SOCIAL_RSS_URLS: ${{ secrets.CMR_SOCIAL_RSS_URLS }}
+      CMR_LINKEDIN_BRIDGE_URLS: ${{ secrets.CMR_LINKEDIN_BRIDGE_URLS }}
+      CMR_WECHAT_BRIDGE_URLS: ${{ secrets.CMR_WECHAT_BRIDGE_URLS }}
+      CMR_WECHAT_BRIDGE_TOKEN: ${{ secrets.CMR_WECHAT_BRIDGE_TOKEN }}
+      CMR_X_BRIDGE_URLS: ${{ secrets.CMR_X_BRIDGE_URLS }}
+      CMR_X_BRIDGE_TOKEN: ${{ secrets.CMR_X_BRIDGE_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,16 +38,6 @@ jobs:
           restore-keys: cmr-db-${{ runner.os }}-
       - name: Score and render daily report
         run: python -m src pipeline --hours 168
-        env:
-          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
-          CMR_LLM_URL: ${{ secrets.CMR_LLM_URL }}
-          CMR_LLM_KEY: ${{ secrets.CMR_LLM_KEY }}
-          CMR_LLM_MODEL: ${{ secrets.CMR_LLM_MODEL }}
-          CMR_LLM_SECOND_MODEL: ${{ secrets.CMR_LLM_SECOND_MODEL }}
-          CMR_WECHAT_BRIDGE_URLS: ${{ secrets.CMR_WECHAT_BRIDGE_URLS }}
-          CMR_WECHAT_BRIDGE_TOKEN: ${{ secrets.CMR_WECHAT_BRIDGE_TOKEN }}
-          CMR_X_BRIDGE_URLS: ${{ secrets.CMR_X_BRIDGE_URLS }}
-          CMR_X_BRIDGE_TOKEN: ${{ secrets.CMR_X_BRIDGE_TOKEN }}
       - uses: actions/upload-artifact@v4
         with:
           name: daily-report
