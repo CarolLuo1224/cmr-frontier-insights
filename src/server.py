@@ -43,7 +43,7 @@ def make_handler(data_dir: Path):
             if path == "/llms.txt":
                 body = (
                     "# CMR Frontier Insights\n\n"
-                    "> 化学·材料·稀土前沿情报：采集→收录→精选→成刊，开放只读接口。\n\n"
+                    "> 化学·材料·稀土前沿动态：采集→收录→精选→成刊，开放只读接口。\n\n"
                     "- GET /api/v1/items?mode=selected|all&window=24h|7d&q=关键词\n"
                     "- GET /api/v1/hot-topics\n"
                     "- GET /api/v1/dailies/latest\n"

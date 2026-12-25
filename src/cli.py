@@ -54,7 +54,7 @@ def process_store(store: Store, hours: int = 168) -> list[Item]:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser("cmr", description="化学·材料·稀土前沿情报系统")
+    parser = argparse.ArgumentParser("cmr", description="化学·材料·稀土前沿动态系统")
     parser.add_argument("command", choices=["ingest", "score", "daily", "pipeline", "status", "serve", "bridge", "mcp"])
     parser.add_argument("--offline", action="store_true", help="使用内置样例数据，不联网")
     parser.add_argument("--hours", type=int, default=72, help="采集回溯窗口（小时）")

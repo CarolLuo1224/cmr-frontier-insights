@@ -1,6 +1,6 @@
 # CMR Frontier Insights
 
-> 化学·材料·稀土前沿情报：顶刊、预印本、监管指标与价格行情，按机制与证据打分精选，每日成刊。
+> 化学·材料·稀土前沿动态：顶刊、预印本、监管指标与价格行情，按机制与证据打分精选，每日成刊。
 
 - 站点：https://carolluo1224.github.io/cmr-frontier-insights/
 - 仓库：https://github.com/CarolLuo1224/cmr-frontier-insights

@@ -175,7 +175,7 @@ class MCPServer:
         if uri == "cmr://llms.txt":
             return {"contents": [{"uri": uri, "mimeType": "text/plain", "text": (
                 "# CMR Frontier Insights MCP\n\n"
-                "化学·材料·稀土前沿情报：采集→归并→精选→成刊。\n"
+                "化学·材料·稀土前沿动态：采集→归并→精选→成刊。\n"
                 "工具：search_items / get_item / hot_topics / cumulative_ranking / latest_daily / source_status\n"
                 "资源：cmr://daily/latest, cmr://hot-topics, cmr://cumulative, cmr://items, cmr://llms.txt\n"
             )}]}
