@@ -30,7 +30,7 @@ def collect_channel(channel: dict[str, Any], since: dt.datetime | None = None,
             raw = social.collect(channel, since, ua)
         elif kind in ("crossref", "arxiv", "scholar"):
             raw = scholar.collect(channel, since, ua)
-        elif kind in ("html_links", "cninfo", "ac_rei"):
+        elif kind in ("html_links", "cninfo", "ac_rei", "standards_api"):
             raw = web.collect(channel, since, ua)
         else:
             log.warning("未知采集类型 %s (%s)", kind, channel["id"])

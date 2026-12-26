@@ -18,7 +18,8 @@ def item_heat(item: Item, cfg: dict | None = None, now: dt.datetime | None = Non
     c = cfg or HEAT
     now = now or dt.datetime.now(item.published_at.tzinfo)
     age_h = max(0.0, (now - item.published_at).total_seconds() / 3600)
-    half_life = c["formula"]["decay_half_life_hours"]
+    half_life = (c["formula"].get("kind_half_life_hours", {})
+                 .get(item.category, c["formula"]["decay_half_life_hours"]))
     decay = math.exp(-math.log(2) * age_h / half_life)
     kind_w = c["kind_weights"].get(item.category, 1.0)
     region_w = c["region_weights"].get(item.region, 1.0)
@@ -56,7 +57,8 @@ def build_leaderboards(items: list[Item], cfg: dict | None = None,
             "latest_at": max(r.published_at for r in reports).isoformat(),
             "entities": best.entities,
             "items": [{"id": r.id, "title": r.title, "source": r.source,
-                       "link": r.link, "published_at": r.published_at.isoformat(),
+                       "source_id": r.source_id, "link": r.link,
+                       "published_at": r.published_at.isoformat(),
                        "score": r.score, "lang": r.lang}
                       for r in sorted(reports, key=lambda r: -item_heat(r, c, now))],
         })
@@ -97,7 +99,8 @@ def cumulative_ranking(items: list[Item], cfg: dict | None = None) -> dict[str, 
             "heat": round(v, 2),
             "reports": counts[k],
             "items": [{"id": r.id, "title": r.title, "source": r.source,
-                       "link": r.link, "published_at": r.published_at.isoformat(),
+                       "source_id": r.source_id, "link": r.link,
+                       "published_at": r.published_at.isoformat(),
                        "score": r.score}
                       for r in sorted(by_name[k], key=lambda r: -item_heat(r, c))],
         } for k, v in scores.items()]

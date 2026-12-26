@@ -283,6 +283,124 @@ channels:
     compliance: public_rss
     note: "中国香港英文媒体；公开 RSS 四频道（News/China/Tech/Economy）按 robots.txt Crawl-delay=10 秒串行请求；关键词白名单只保留化学/材料/稀土/半导体与供应链相关报道，仅存标题、摘要与原文链接"
 
+  # ---- 行业标准 / 官媒新闻：直接进入同一评分、热度与热点分析 ----
+  - id: standards_xbt
+    name: 行业标准备案公开查询（XB/T · YS/T · GB/T · SN/T）
+    kind: standards_api
+    url: https://hbba.sacinfo.org.cn/stdQueryList
+    referer: https://hbba.sacinfo.org.cn/stdList
+    query_keys: [稀土, 钕铁硼, 钙钛矿, 固态电解质, 电池, 催化, 半导体材料]
+    lookback_days: 45
+    page_size: 20
+    region: domestic
+    lang: zh
+    weight: 1.4
+    interval_min: 720
+    enabled: true
+    category: policy
+    tags: standard,industry_standard,national_standard,rare_earth,compliance
+    domain_boost: 10
+    compliance: public_standard_catalog
+    note: 全国标准信息公共服务平台行业标准备案公开题录；按关键词检索标准号、名称、发布部门、备案日期与详情页链接；低频按 12 小时轮询并纳入热度与累积榜
+
+  - id: xinhua
+    name: 新华网（官媒）
+    kind: html_links
+    link_host_contains: news.cn
+    urls:
+      - https://www.news.cn/
+      - https://www.news.cn/tech/
+      - https://www.news.cn/sci-tech/
+    crawl_delay_sec: 2
+    allow_keywords: [稀土, 钕铁硼, 催化, 合成, 钙钛矿, 固态电池, 电解质, 半导体, 新材料, 关键矿产, 出口管制, 中国科学院, 化学, 电池, 储能, 光伏, 材料]
+    max_items: 25
+    region: domestic
+    lang: zh
+    weight: 1.2
+    interval_min: 60
+    enabled: true
+    category: news
+    tags: state_media,xinhua,official
+    domain_boost: 6
+    compliance: public_media_listing
+    note: 新华网首页与科技频道公开列表；仅收标题、摘要与原文链接，多官媒同题报道自动归并为热点事件
+
+  - id: people_daily
+    name: 人民网（官媒）
+    kind: html_links
+    link_host_contains: people.com.cn
+    urls:
+      - http://www.people.com.cn/
+      - http://scitech.people.com.cn/
+    crawl_delay_sec: 2
+    allow_keywords: [稀土, 钕铁硼, 催化, 合成, 钙钛矿, 固态电池, 电解质, 半导体, 新材料, 关键矿产, 出口管制, 中国科学院, 化学, 电池, 储能, 光伏, 材料]
+    max_items: 25
+    region: domestic
+    lang: zh
+    weight: 1.2
+    interval_min: 60
+    enabled: true
+    category: news
+    tags: state_media,people_daily,official
+    domain_boost: 6
+    compliance: public_media_listing
+    note: 人民网首页与科技频道公开列表；仅收题录与原文链接，参与热度与热点分析
+
+  - id: stdaily
+    name: 科技日报（官媒）
+    kind: html_links
+    url: https://www.stdaily.com/
+    allow_keywords: [稀土, 钕铁硼, 催化, 合成, 钙钛矿, 固态电池, 电解质, 半导体, 新材料, 关键矿产, 中国科学院, 化学, 电池, 储能, 光伏, 材料]
+    max_items: 25
+    region: domestic
+    lang: zh
+    weight: 1.2
+    interval_min: 60
+    enabled: true
+    category: news
+    tags: state_media,stdaily,official
+    domain_boost: 6
+    compliance: public_media_listing
+    note: 科技日报公开列表；科研成果报道常与新华网、人民网同题，自动形成跨信源热点
+
+  - id: chinanews
+    name: 中国新闻网（官媒）
+    kind: html_links
+    link_host_contains: chinanews.com.cn
+    urls:
+      - https://www.chinanews.com.cn/finance/
+      - https://www.chinanews.com.cn/scroll-news/news1.html
+    crawl_delay_sec: 2
+    allow_keywords: [稀土, 钕铁硼, 催化, 钙钛矿, 固态电池, 电解质, 半导体, 新材料, 关键矿产, 出口管制, 化学, 电池, 储能, 材料]
+    max_items: 20
+    region: domestic
+    lang: zh
+    weight: 1.1
+    interval_min: 60
+    enabled: true
+    category: news
+    tags: state_media,chinanews,official
+    domain_boost: 5
+    compliance: public_media_listing
+    note: 中新网财经与滚动新闻公开列表；稀土产业与市场动态纳入统一热度评分
+
+  - id: cctv_news
+    name: 央视新闻（官媒）
+    kind: html_links
+    url: https://news.cctv.com/
+    allow_keywords: [稀土, 钕铁硼, 催化, 钙钛矿, 固态电池, 电解质, 半导体, 新材料, 关键矿产, 出口管制, 化学, 电池, 储能, 材料]
+    max_items: 15
+    region: domestic
+    lang: zh
+    weight: 1.2
+    interval_min: 60
+    enabled: true
+    category: news
+    tags: state_media,cctv,official
+    domain_boost: 6
+    compliance: public_media_listing
+    note: 央视新闻公开列表；命中领域词时进入评分与热点分析
+
   - id: cninfo
     name: 巨潮资讯网公告
     kind: cninfo
@@ -296,24 +414,45 @@ channels:
     tags: rare_earth,listed_company
 
   - id: wechat_whitelist
-    name: 微信公众号白名单 RSS 桥
+    name: 微信公众号推送（授权白名单桥）
     kind: rss_bridge
     url: ""
     urls_env: CMR_WECHAT_BRIDGE_URLS
     region: domestic
     lang: zh
-    weight: 1.0
+    weight: 1.1
     interval_min: 30
-    enabled: false
+    enabled: true
     category: news
-    tags: wechat,whitelist
+    tags: wechat_push,whitelist,authorized_bridge
     compliance: whitelist_authorized
     auth_token_env: CMR_WECHAT_BRIDGE_TOKEN
     auth_header: Authorization
     auth_scheme: Bearer
     allow_accounts: []
-    allow_keywords: []
-    note: 仅接已授权 WeWeRSS/自建桥；.env 配 CMR_WECHAT_BRIDGE_URLS 与 TOKEN；详见 docs/rss-bridges.md
+    allow_keywords: [稀土, 钕铁硼, 催化, 电池, 钙钛矿, 固态电解质, 材料, 化学, 合成, 表征, 标准, 政策, 出口管制, 工信部, 国务院, 关键矿产, Nature, Science, JACS, Angew]
+    domain_boost: 6
+    note: 微信公众号推送只经已授权 WeWeRSS/自建桥接入；无凭据自动跳过；仅存标题、摘要与原文链接；.env 配 CMR_WECHAT_BRIDGE_URLS 与 TOKEN；详见 docs/rss-bridges.md
+
+  - id: wechat_rsshub
+    name: 微信公众号推送（RSSHub / WeWeRSS 路由）
+    kind: rss_bridge
+    url: ""
+    urls_env: CMR_WECHAT_RSS_URLS
+    region: domestic
+    lang: zh
+    weight: 1.1
+    interval_min: 30
+    enabled: true
+    category: news
+    tags: wechat_push,official_account,rsshub,heat
+    compliance: whitelist_authorized
+    auth_token_env: CMR_WECHAT_BRIDGE_TOKEN
+    auth_header: Authorization
+    auth_scheme: Bearer
+    allow_keywords: [稀土, 钕铁硼, 催化, 电池, 钙钛矿, 固态电解质, 材料, 化学, 合成, 表征, 标准, 政策, 出口管制, 关键矿产, 工信部, 国务院, 新华社, Nature, Science, JACS, Angew]
+    domain_boost: 6
+    note: 国内自建 RSSHub / WeWeRSS 的公众号推送路由；订阅已授权或公开公众号；仅收题录与原文链接，参与热度、热点榜与累积榜；.env 配 CMR_WECHAT_RSS_URLS
 
   - id: x_whitelist
     name: X 白名单 List RSS 桥
@@ -334,6 +473,23 @@ channels:
     allow_authors: []
     allow_keywords: []
     note: X API v2 白名单 List 或授权 RSS 桥；.env 配 CMR_X_BRIDGE_URLS 与 TOKEN；详见 docs/rss-bridges.md
+
+  - id: standards_bridge
+    name: 标准公告 RSS 桥（国标委 / ISO / ASTM）
+    kind: rss_bridge
+    url: ""
+    urls_env: CMR_STANDARDS_FEED_URLS
+    region: domestic
+    lang: zh
+    weight: 1.3
+    interval_min: 720
+    enabled: true
+    category: policy
+    tags: standard,industry_standard,iso,astm
+    compliance: public_or_authorized_feed
+    allow_keywords: [稀土, 标准, GB/T, XB/T, YS/T, ISO, ASTM, 电池, 材料, rare earth, standard, battery]
+    domain_boost: 8
+    note: 国标委/行业标准化技术委员会公开公告 RSS 或授权桥；.env 配 CMR_STANDARDS_FEED_URLS，无地址自动跳过
 
   - id: usgs
     name: USGS Mineral Commodity Summaries

@@ -10,6 +10,10 @@ windows:
 
 formula:
   decay_half_life_hours: 24
+  # 政策与行业标准为低频高价值信源，采用更长半衰期避免发布 2 天后即归零
+  kind_half_life_hours:
+    policy: 96
+    industry: 48
   bilingual_bonus: 0.5
   price_policy_shock_bonus: 0.3
 
@@ -29,6 +33,21 @@ source_weights:
   scmp: 1.0
   xmol_wechat_bridge: 1.1
   xmol_import: 1.2
+  # 微信公众号推送（授权桥）
+  wechat_whitelist: 1.1
+  wechat_rsshub: 1.05
+  # 部委与行业协会（原有通道）
+  miit: 1.2
+  mofcom: 1.2
+  # 行业标准
+  standards_xbt: 1.25
+  standards_bridge: 1.2
+  # 官媒新闻
+  xinhua: 1.1
+  people_daily: 1.1
+  stdaily: 1.1
+  chinanews: 1.0
+  cctv_news: 1.1
 
 leaderboards:
   realtime_min_sources: 2

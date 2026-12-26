@@ -28,7 +28,8 @@
     heuristic: "规则启发式", llm_dual: "LLM 双次独立打分", llm_dual_arbitrated: "LLM 双评 + 分歧仲裁",
     llm_single: "LLM 单次（已标待核查）", llm_fallback_heuristic: "LLM 不可用 · 降级"
   };
-  const state = { view: "daily", category: "all", hotBoard: "realtime", cumCategory: "element", element: "", q: "" };
+  const state = { view: "daily", category: "all", hotBoard: "realtime", cumCategory: "element",
+                  element: "", q: "", storyKey: "", storyTitle: "", prevView: "daily" };
 
   const $ = s => document.querySelector(s);
   const esc = v => String(v == null ? "" : v).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -48,7 +49,7 @@
   function card(i, lead) {
     return `<article class="card ${lead ? "lead" : ""}">
       ${lead ? '<div class="lead-label">今日头条 · TOP STORY</div>' : ""}
-      <h3><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a></h3>
+      <h3><a href="${esc(i.link)}" target="_blank" rel="noopener" data-story="${esc(i.event_key || i.id)}" title="查看同事件多来源整合">${esc(i.title)}</a></h3>
       <div class="meta">${chips(i)}<span>${esc(fmtDate(i.published_at))}</span></div>
       <p class="summary">${esc((i.summary || "").slice(0, 420))}</p>
       ${i.recommendation_reason ? `<p class="reason">推荐理由：${esc(i.recommendation_reason)}</p>` : ""}
@@ -76,7 +77,7 @@
       <div class="feed-score"><b>${Number(i.score || 0).toFixed(1)}</b>
         <span class="chip">${esc(CATEGORY_ZH[i.category] || i.category)}</span></div>
       <div class="feed-main">
-        <h3><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a></h3>
+        <h3><a href="${esc(i.link)}" target="_blank" rel="noopener" data-story="${esc(i.event_key || i.id)}" title="查看同事件多来源整合">${esc(i.title)}</a></h3>
         <p class="summary">${esc((i.summary || "").slice(0, 360))}</p>
         ${i.recommendation_reason ? `<p class="reason">推荐理由：${esc(i.recommendation_reason)}</p>` : ""}
       </div>
@@ -130,7 +131,7 @@
           <span class="vis-glyph">${esc(glyph)}</span>
           <span class="vis-foot">${esc(CATEGORY_ZH[lead.category] || lead.category)} · ${esc(lead.source)}</span></div>
         <div class="lead-body"><div class="lead-label">头条精选</div>
-          <h3><a href="${esc(lead.link)}" target="_blank" rel="noopener">${esc(lead.title)}</a></h3>
+          <h3><a href="${esc(lead.link)}" target="_blank" rel="noopener" data-story="${esc(lead.event_key || lead.id)}" title="查看同事件多来源整合">${esc(lead.title)}</a></h3>
           <p class="summary">${esc((lead.summary || "").slice(0, 240))}</p>
           <div class="meta"><span class="chip blue">评分 ${Number(lead.score || 0).toFixed(1)}</span>
             <span class="chip">${esc(lead.source)}</span><span>${esc(fmtDate(lead.published_at))}</span>
@@ -206,6 +207,107 @@
       e.items);
   }
 
+  /* ---- 同事件多来源整合详情页（对标 CBA 详情模板：左窄栏 / 中正文 / 右相关链接与标签） ---- */
+  const STORY_ENTITY_LABEL = {
+    elements: "元素", groups: "稀土分组", materials: "材料体系",
+    mechanisms: "机理", policies: "政策与标准", institutions: "机构", cas: "CAS"
+  };
+
+  function storyItems(eventKey) {
+    const byKey = ITEMS.filter(i => i.event_key === eventKey);
+    if (byKey.length) return byKey.sort((a, b) => (b.score || 0) - (a.score || 0));
+    for (const board of Object.values(HOT)) {
+      for (const e of board) {
+        if (e.event_key === eventKey && e.items && e.items.length) return e.items.slice();
+      }
+    }
+    return [];
+  }
+
+  function showStoryByKey(eventKey, fallbackTitle) {
+    state.storyKey = eventKey;
+    state.storyTitle = fallbackTitle || "";
+    state.prevView = ["story", "sources"].includes(state.view) ? "daily" : state.view;
+    switchView("story");
+  }
+
+  function showStory(itemId) {
+    const i = ITEMS.find(x => x.id === itemId);
+    if (i) showStoryByKey(i.event_key || i.id, i.title);
+  }
+
+  function showStoryEvent(board, idx) {
+    const e = (HOT[board] || [])[idx];
+    if (e) showStoryByKey(e.event_key, e.title);
+  }
+
+  function renderStory() {
+    const key = state.storyKey;
+    const list = storyItems(key);
+    const lead = list.find(i => i.id === key) || list[0] || {};
+    const title = state.storyTitle || lead.title || "未找到事件";
+    const sources = [...new Set(list.map(i => i.source).filter(Boolean))];
+    const times = list.map(i => i.published_at).filter(Boolean).sort();
+    const languages = [...new Set(list.map(i => i.lang).filter(Boolean))];
+    const hotEvent = Object.values(HOT).flat().find(e => e.event_key === key);
+    const heat = hotEvent ? hotEvent.heat : null;
+
+    $("#story-rail-meta").innerHTML = `
+      <div class="rail-meta"><span>来源</span><b>${esc(sources.slice(0, 3).join(" / ") || "—")}${sources.length > 3 ? ` 等 ${sources.length} 家` : ""}</b></div>
+      <div class="rail-meta"><span>发布时间</span><b>${esc(fmtDate(times[0]))}</b></div>
+      <div class="rail-meta"><span>更新时间</span><b>${esc(fmtDate(times[times.length - 1]))}</b></div>
+      <div class="rail-meta"><span>来源数</span><b>${list.length} 条 · ${sources.length} 家</b></div>`;
+    $("#story-rail-actions").innerHTML = lead.id
+      ? `<button class="link-btn" data-detail="${esc(lead.id)}">评分详情</button>
+         <a class="link-btn" href="${esc(lead.link)}" target="_blank" rel="noopener">打开首条原文 ↗</a>`
+      : "";
+
+    const paras = list.map((i, idx) => `<section class="story-para">
+        <div class="story-para-head"><span class="src-idx">[${idx + 1}]</span>
+          <b>${esc(i.source)}</b><span class="muted">${esc(fmtDate(i.published_at))}</span>
+          <a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)} ↗</a></div>
+        <p>${esc((i.summary || "").trim() || i.title)}</p>
+      </section>`).join("");
+    const leadChips = lead.id ? chips(lead).replace(/<span class="chip">[^<]*<\/span>/, "") : "";
+    $("#story-main").innerHTML = `
+      <div class="lead-label">多来源整合 · ${sources.length} 家信源 · ${list.length} 条报道</div>
+      <h2 class="story-title">${esc(title)}</h2>
+      <div class="meta">${leadChips}${heat != null ? `<span class="chip blue">热度 ${Number(heat).toFixed(1)}</span>` : ""}</div>
+      <div class="story-abstract"><h3>摘要</h3><p>${esc((lead.summary || title).slice(0, 900))}</p></div>
+      ${lead.recommendation_reason ? `<div class="story-reason"><h3>推荐理由</h3><p>${esc(lead.recommendation_reason)}</p></div>` : ""}
+      <h3 class="story-sec-title">来源整合</h3>
+      <div class="story-paras">${paras || '<p class="muted">暂无来源明细</p>'}</div>`;
+
+    const links = list.map((i, idx) => `<li class="story-link">
+        <div class="story-link-top"><span class="src-idx">${String(idx + 1).padStart(2, "0")}</span>
+          <a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a></div>
+        <div class="meta"><span class="chip">${esc(i.source)}</span>
+          <span>${esc(fmtDate(i.published_at))}</span>${langChip(i.lang)}</div>
+      </li>`).join("") || '<li class="muted">暂无链接</li>';
+    const tags = [];
+    [lead].concat(list.slice(1)).forEach(i => {
+      Object.entries((i && i.entities) || {}).forEach(([k, v]) => {
+        if (Array.isArray(v)) v.forEach(x => tags.push([STORY_ENTITY_LABEL[k] || k, x]));
+      });
+    });
+    const uniqTags = [];
+    const seenTag = new Set();
+    for (const [k, v] of tags) {
+      const tk = k + "|" + v;
+      if (!seenTag.has(tk)) { seenTag.add(tk); uniqTags.push([k, v]); }
+    }
+    const tagHtml = uniqTags.slice(0, 24).map(([k, v]) =>
+      `<span class="chip ${k === "元素" ? "teal" : ""}" title="${esc(k)}">${esc(v)}</span>`).join("") || '<span class="muted">暂无标签</span>';
+    $("#story-side").innerHTML = `
+      <div class="story-side-card"><div class="mini-title">相关链接 · ${list.length}</div>
+        <ul class="story-links">${links}</ul></div>
+      <div class="story-side-card"><div class="mini-title">标签</div>
+        <div class="kw-list">${tagHtml}</div></div>
+      <div class="story-side-card"><div class="mini-title">语言与证据</div>
+        <div class="meta">${languages.map(langChip).join("")}
+          <span class="chip">${esc(lead.evidence_level || "未分级")}</span></div></div>`;
+  }
+
   function renderHot() {
     const rows = HOT[state.hotBoard] || [];
     const max = Math.max(1, ...rows.map(r => r.heat));
@@ -219,12 +321,12 @@
       </div>`).join("") || '<div class="card muted">暂无热点事件（需 ≥2 个独立信源）</div>';
     box.onclick = e => {
       const row = e.target.closest("[data-hot-idx]");
-      if (row) showEventCollection(state.hotBoard, Number(row.dataset.hotIdx));
+      if (row) showStoryEvent(state.hotBoard, Number(row.dataset.hotIdx));
     };
     box.onkeydown = e => {
       if (e.key !== "Enter" && e.key !== " ") return;
       const row = e.target.closest("[data-hot-idx]");
-      if (row) { e.preventDefault(); showEventCollection(state.hotBoard, Number(row.dataset.hotIdx)); }
+      if (row) { e.preventDefault(); showStoryEvent(state.hotBoard, Number(row.dataset.hotIdx)); }
     };
   }
 
@@ -279,6 +381,9 @@
   /* ---- 多维数据分析 ---- */
   const STOPWORDS = new Set("the and for with from that this into via using based study studies novel high new recent research results paper article data analysis method methods properties performance effect effects towards through remarkable efficient enhanced improved synthesis design strategy approach materials material chemistry chemical science journal nature communications applied advanced international edition American chemical society rare earth".split(" "));
   const FEED_SOURCES = [
+    { label: "微信公众号推送", match: i => ["wechat_whitelist", "wechat_rsshub"].includes(i.source_id) || /公众号/i.test(i.source || "") },
+    { label: "行业标准", match: i => ["standards_xbt", "standards_bridge"].includes(i.source_id) || /标准|Standard/i.test(i.source || "") },
+    { label: "官媒新闻", match: i => ["xinhua", "people_daily", "stdaily", "chinanews", "cctv_news"].includes(i.source_id) },
     { label: "南华早报", match: i => i.source_id === "scmp" || /South China Morning Post/i.test(i.source || "") },
     { label: "X-MOL", match: i => String(i.source_id || "").startsWith("xmol") || /X-MOL/i.test(i.source || "") }
   ];
@@ -378,7 +483,7 @@
       const list = ITEMS.filter(fs.match);
       const sel = list.filter(i => i.selected);
       const pct = ITEMS.length ? (list.length / ITEMS.length * 100).toFixed(1) : "0.0";
-      const evSet = new Set(hotEvents.filter(e => (e.items || []).some(r => fs.match({ source_id: "", source: r.source })))
+      const evSet = new Set(hotEvents.filter(e => (e.items || []).some(r => fs.match({ source_id: r.source_id || "", source: r.source })))
         .map(e => e.event_key || e.title));
       const dc2 = dailyCounts(list, days);
       const recent = list.slice().sort((a, b) => new Date(b.published_at) - new Date(a.published_at)).slice(0, 6);
@@ -406,7 +511,7 @@
       </div>
       <div class="ana-card"><div class="ana-head"><h3>元素 / 材料 / 机理热度分布</h3><span class="muted">点击任一行查看原文链接合集</span></div>
         <div class="ana-three">${entityCols}</div></div>
-      <div class="ana-card"><div class="ana-head"><h3>南华早报 / X-MOL 信源贡献</h3><span class="muted">已纳入热度计算、热点榜与累积榜 · 链接直达原文</span></div>
+      <div class="ana-card"><div class="ana-head"><h3>重点信源贡献（微信公众号 / 行业标准 / 官媒 / 南华早报 / X-MOL）</h3><span class="muted">已纳入热度计算、热点榜与累积榜 · 链接直达原文</span></div>
         <div class="contrib-grid">${contribCols}</div></div>
       <div class="ana-card"><div class="ana-head"><h3>高频主题词</h3><span class="muted">点击即在本站检索该主题</span></div>
         <div class="kw-list">${kws.map(([w, n]) => `<button class="kw-chip" data-example="${esc(w)}">${esc(w)} <small>${n}</small></button>`).join("") || '<span class="muted">暂无</span>'}</div></div>`;
@@ -568,7 +673,7 @@
 
   const VIEW_TITLES = {
     daily: "精选", hot: "热点榜", cumulative: "累积热度", elements: "元素追踪",
-    analysis: "数据分析", api: "开放接口", sources: "信源注册表"
+    analysis: "数据分析", api: "开放接口", sources: "信源注册表", story: "多来源整合"
   };
 
   function switchView(view) {
@@ -582,6 +687,7 @@
     if (view === "cumulative") renderCum();
     if (view === "elements") renderElements();
     if (view === "analysis") renderAnalysis();
+    if (view === "story") renderStory();
     if (view === "daily") renderDaily();
     try { history.replaceState(null, "", "#" + view); } catch (_) {}
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -634,8 +740,14 @@
         renderDaily();
       }, 180);
     });
+    $("#story-back").onclick = () => switchView(state.prevView || "daily");
     document.addEventListener("click", e => {
       const d = e.target.closest("[data-detail]"); if (d) showDetail(d.dataset.detail);
+      const s = e.target.closest("[data-story]");
+      if (s && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) {
+        e.preventDefault();
+        showStoryByKey(s.dataset.story, s.textContent.trim());
+      }
     });
     $("#modal-close").onclick = () => { $("#modal").hidden = true; };
     $("#modal").addEventListener("click", e => { if (e.target === $("#modal")) $("#modal").hidden = true; });

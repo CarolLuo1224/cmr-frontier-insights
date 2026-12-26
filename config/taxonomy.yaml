@@ -58,7 +58,7 @@ policies:
   - {id: export_control, zh: 出口管制, aliases: "出口管制,两用物项,许可管理,export control,entity list"}
   - {id: regulation, zh: 稀土管理条例, aliases: "稀土管理条例,暂行办法"}
   - {id: critical_list, zh: 关键矿产清单, aliases: "关键矿产,关键原材料,critical minerals,critical raw materials,CRMA,USGS"}
-  - {id: standard, zh: 标准与合规, aliases: "GB/T,ISO,REACH,RoHS,国家标准"}
+  - {id: standard, zh: 标准与合规, aliases: "GB/T,GB,XB/T,YS/T,SN/T,HG/T,JB/T,SJ/T,YB/T,NB/T,ISO,ASTM,REACH,RoHS,国家标准,行业标准,征求意见稿,标准公告,备案月报,检验规程,化学分析方法,能耗限额"}
 
 institutions:
   - {id: northern_ree, zh: 北方稀土, aliases: "北方稀土,Northern Rare Earth,600111"}
@@ -75,7 +75,15 @@ institutions:
   - {id: miit, zh: 工信部, aliases: "工信部,工业和信息化部,MIIT"}
   - {id: mofcom, zh: 商务部, aliases: "商务部,MOFCOM"}
   - {id: cas, zh: 中国科学院, aliases: "中国科学院,化物所,物理所,上海硅酸盐所,金属所"}
+  - {id: ndrc, zh: 国家发改委, aliases: "国家发改委,发展改革委,NDRC"}
+  - {id: mnr, zh: 自然资源部, aliases: "自然资源部,MNR"}
+  - {id: samr, zh: 市场监管总局, aliases: "市场监管总局,国家标准委,SAMR"}
+  - {id: xinhua, zh: 新华社, aliases: "新华社,新华网,Xinhua"}
+  - {id: people_daily, zh: 人民日报, aliases: "人民日报,人民网,People's Daily"}
+  - {id: stdaily, zh: 科技日报, aliases: "科技日报,Scientific and Technological Daily"}
+  - {id: chinanews, zh: 中国新闻网, aliases: "中国新闻网,中新网,China News Service"}
+  - {id: cctv, zh: 央视新闻, aliases: "央视新闻,中央电视台,CCTV"}
 
 domain_keywords:
-  zh: [稀土,钕铁硼,镧,铈,镨,钕,钐,铕,钆,铽,镝,钬,铒,铥,镱,镥,钪,钇,催化,钙钛矿,固态电解质,分子筛,高熵合金,二维材料,MOF,COF,正极材料,电解质,晶体结构,相变,缺陷,掺杂,合成,表征,半导体材料,电池材料,永磁,抛光粉,储氢,电极,忆阻器,电解液,电池,合金,半导体,纳米颗粒,薄膜,异质结,配体,发光,磁性,储能,氧化物,卤化物,超分子,量子点,光电子,热电,光伏,超导,离子液体,配位,铁电,气敏,吸附,电化学,逸出功,太阳能电池,叠层]
-  en: [rare earth,lanthanide,neodymium,dysprosium,terbium,cerium,scandium,yttrium,perovskite,electrocatalyst,catalyst,MOF,COF,metal-organic framework,solid electrolyte,battery cathode,high-entropy,2D material,zeolite,crystal structure,phase transition,defect,doping,synthesis,characterization,permanent magnet,critical mineral,electrode,memristor,electrolyte,battery,alloy,semiconductor,nanoparticle,polymer,thin film,heterostructure,ligand,photoluminescence,magnetism,energy storage,oxide,halide,supramolecular,quantum dot,optoelectronic,DFT,operando,corrosion,thermoelectric,photovoltaic,superconductor,ionic liquid,coordination,ferroelectric,gas sensing,physisorption,van der Waals,hydrogen spillover,electrochemical,memristive,work function,solar module,tandem,adsorption,chip,chip bill,export controls,chip curbs,lithography,aerogel,graphene,gallium,germanium,antimony,supply chain,smelting,refining]
+  zh: [稀土,钕铁硼,镧,铈,镨,钕,钐,铕,钆,铽,镝,钬,铒,铥,镱,镥,钪,钇,催化,钙钛矿,固态电解质,分子筛,高熵合金,二维材料,MOF,COF,正极材料,电解质,晶体结构,相变,缺陷,掺杂,合成,表征,半导体材料,电池材料,永磁,抛光粉,储氢,电极,忆阻器,电解液,电池,合金,半导体,纳米颗粒,薄膜,异质结,配体,发光,磁性,储能,氧化物,卤化物,超分子,量子点,光电子,热电,光伏,超导,离子液体,配位,铁电,气敏,吸附,电化学,逸出功,太阳能电池,叠层,标准,行业标准,国家标准,征求意见,标准公告,备案月报,管理办法,实施方案,指导意见,政策文件,检验规程,化学分析方法,能耗限额,碳排放,稀土开采,冶炼分离,出口许可,采矿权,储量]
+  en: [rare earth,lanthanide,neodymium,dysprosium,terbium,cerium,scandium,yttrium,perovskite,electrocatalyst,catalyst,MOF,COF,metal-organic framework,solid electrolyte,battery cathode,high-entropy,2D material,zeolite,crystal structure,phase transition,defect,doping,synthesis,characterization,permanent magnet,critical mineral,electrode,memristor,electrolyte,battery,alloy,semiconductor,nanoparticle,polymer,thin film,heterostructure,ligand,photoluminescence,magnetism,energy storage,oxide,halide,supramolecular,quantum dot,optoelectronic,DFT,operando,corrosion,thermoelectric,photovoltaic,superconductor,ionic liquid,coordination,ferroelectric,gas sensing,physisorption,van der Waals,hydrogen spillover,electrochemical,memristive,work function,solar module,tandem,adsorption,chip,chip bill,export controls,chip curbs,lithography,aerogel,graphene,gallium,germanium,antimony,supply chain,smelting,refining,standard,industry standard,national standard,guideline,regulation,policy,mineral resource,mining quota]

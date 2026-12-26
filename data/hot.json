@@ -1,210 +1,144 @@
 {
   "realtime": [
     {
-      "event_key": "doi:10.26434/chemrxiv.15014879/v1",
-      "title": "Prediction of Intermetallic Synthesizability from Empirical Principles, Enhanced with Machine Learning",
-      "heat": 1.06,
-      "source_count": 2,
+      "event_key": "item:b031dd404b2cebd8090f63bec8797d53a7190fad",
+      "title": "我国研发出己二酸绿色合成新技术",
+      "heat": 3.48,
+      "source_count": 4,
       "sources": [
-        "ChemRxiv",
-        "arXiv cond-mat.mtrl-sci"
+        "人民网（官媒）",
+        "新华网（官媒）",
+        "科学网",
+        "科技日报（官媒）"
       ],
       "languages": [
-        "en"
+        "zh"
       ],
       "selected": false,
-      "latest_at": "2026-12-24T00:00:00+00:00",
+      "latest_at": "2026-12-25T08:27:23.418676+00:00",
       "entities": {
-        "elements": [
-          "Gd",
-          "La",
-          "Sc",
-          "Y"
-        ],
+        "elements": [],
         "groups": [],
         "materials": [],
         "mechanisms": [
           "合成与制备"
         ],
         "policies": [],
-        "institutions": [],
+        "institutions": [
+          "人民日报"
+        ],
         "cas": [],
         "policy_numbers": []
       },
       "items": [
         {
-          "id": "9b510e03b6f57be0ca84ac5d1c691ac3fec49926",
-          "title": "Prediction of Intermetallic Synthesizability from Empirical Principles, Enhanced with Machine Learning",
-          "source": "ChemRxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15014879/v1",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 57.4,
-          "lang": "en"
+          "id": "b031dd404b2cebd8090f63bec8797d53a7190fad",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://finance.people.com.cn/n1/2026/1225/c1004-40857544.html",
+          "published_at": "2026-12-25T08:27:23.418676+00:00",
+          "score": 46.4,
+          "lang": "zh"
         },
         {
-          "id": "7a9160357af6c645ebf58fa1e7486153d0dec166",
-          "title": "Voltage tuning, miscibility and mechanical stability of 3d transition-metal-substituted LiNiPO$_4$ cathodes from first principles",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "link": "http://arxiv.org/abs/2612.39559v1",
-          "published_at": "2026-12-23T17:23:18+00:00",
-          "score": 54.6,
-          "lang": "en"
+          "id": "3df85ef026af0ea24b71fb14bac53d9f80985d97",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "新华网（官媒）",
+          "source_id": "xinhua",
+          "link": "https://www.news.cn/sci-tech/20261225/d7f3abb1a30d4d7fbb5104f7478976e9/c.html",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 46.4,
+          "lang": "zh"
+        },
+        {
+          "id": "1fbe21116ee8e7c7272a9b0bb67b9292e832efae",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "http://news.sciencenet.cn/htmlnews/2026/12/576864.shtm",
+          "published_at": "2026-12-25T01:28:52.713720+00:00",
+          "score": 0,
+          "lang": "zh"
+        },
+        {
+          "id": "877af9f20e18fcadaea364323df4e076164bb57d",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "https://news.sciencenet.cn/htmlnews/2026/12/576864.shtm",
+          "published_at": "2026-12-25T01:28:52.712250+00:00",
+          "score": 0,
+          "lang": "zh"
+        },
+        {
+          "id": "ed8ac25f7ad60c6781099b7da809b1de8ad10404",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/24/content_635669.html",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 46.4,
+          "lang": "zh"
         }
       ]
     },
     {
-      "event_key": "doi:10.26434/chemrxiv.15014878/v1",
-      "title": "Counteranion‐Engineering Enables Rapid CO\n                    <sub>2</sub>\n                    Multicomponent Reactions in [Cu\n                    <sub>8</sub>\n                    I] Cluster‐Based Metal–Organic Frameworks",
-      "heat": 0.95,
+      "event_key": "item:e2383d1d1ace30231350994003ea47d3016e27fb",
+      "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
+      "heat": 1.98,
       "source_count": 2,
       "sources": [
-        "Angewandte Chemie International Edition",
-        "ChemRxiv"
+        "人民网（官媒）",
+        "新华网（官媒）"
       ],
       "languages": [
-        "en"
+        "zh"
       ],
-      "selected": true,
-      "latest_at": "2026-12-24T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [
-          "框架材料"
-        ],
-        "mechanisms": [
-          "催化机理",
-          "合成与制备"
-        ],
-        "policies": [],
-        "institutions": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "31f1f8252d2eb464af59abcb943ec5f5e3460210",
-          "title": "α‑Fluorovinylation of (Hetero)Aryl Boronic Acids via a Nonredox Pd(II) Catalytic Cycle using Vinylidene Fluoride Delivered from a Metal-Organic Framework",
-          "source": "ChemRxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15014878/v1",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 52.1,
-          "lang": "en"
-        },
-        {
-          "id": "f62c41542c494817d8df7f354664e27ab470cc39",
-          "title": "Counteranion‐Engineering Enables Rapid CO\n                    <sub>2</sub>\n                    Multicomponent Reactions in [Cu\n                    <sub>8</sub>\n                    I] Cluster‐Based Metal–Organic Frameworks",
-          "source": "Angewandte Chemie International Edition",
-          "link": "https://doi.org/10.1002/anie-26-25926",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 66.0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie.7927499",
-      "title": "Spin‐Controlled Enantioselective Adsorption of [2.2]Paracyclophanes at the Solution–Ferromagnet Interface",
-      "heat": 0.82,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "arXiv cond-mat.mtrl-sci"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": true,
-      "latest_at": "2026-12-23T14:51:31+00:00",
+      "selected": false,
+      "latest_at": "2026-12-26T02:10:34.227566+00:00",
       "entities": {
         "elements": [],
         "groups": [],
         "materials": [],
-        "mechanisms": [
-          "界面与表面",
-          "催化机理"
-        ],
+        "mechanisms": [],
         "policies": [
-          "标准与合规"
+          "出口管制"
         ],
-        "institutions": [],
+        "institutions": [
+          "商务部",
+          "人民日报"
+        ],
         "cas": [],
         "policy_numbers": []
       },
       "items": [
         {
-          "id": "90b08a66e7b96a99ae7135a0f33c262faf828f08",
-          "title": "A zoned non-stationary cross-correlated random field for stochastic phase-field fracture of surface-weakened brittle materials",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "link": "http://arxiv.org/abs/2612.39246v1",
-          "published_at": "2026-12-23T14:51:31+00:00",
-          "score": 50.1,
-          "lang": "en"
+          "id": "e2383d1d1ace30231350994003ea47d3016e27fb",
+          "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://world.people.com.cn/n1/2026/1226/c1002-40858201.html",
+          "published_at": "2026-12-26T02:10:34.227566+00:00",
+          "score": 44.1,
+          "lang": "zh"
         },
         {
-          "id": "43d8300787be264908be45970fe8630c24fa6515",
-          "title": "Spin‐Controlled Enantioselective Adsorption of [2.2]Paracyclophanes at the Solution–Ferromagnet Interface",
-          "source": "Angewandte Chemie International Edition",
-          "link": "https://doi.org/10.1002/anie.7927499",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 72.3,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie.2866318",
-      "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
-      "heat": 0.78,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "arXiv cond-mat.mtrl-sci"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": true,
-      "latest_at": "2026-12-23T11:52:02+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [
-          "界面与表面",
-          "合成与制备",
-          "表征方法"
-        ],
-        "policies": [],
-        "institutions": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "01b96156c685d7ab8515039c450987657dfc7362",
-          "title": "Anionic Au 6p honeycomb hosting nodal-line-derived electrons",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "link": "http://arxiv.org/abs/2612.38925v1",
-          "published_at": "2026-12-23T11:52:02+00:00",
-          "score": 53.5,
-          "lang": "en"
-        },
-        {
-          "id": "35ac1a3f09f6a599e01c1368f860da98fe185461",
-          "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
-          "source": "Angewandte Chemie International Edition",
-          "link": "https://doi.org/10.1002/anie.2866318",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 67.5,
-          "lang": "en"
+          "id": "503b693b3c54dc37ad2742e29a52f38155242a3d",
+          "title": "商务部回应美拟签署2026年出口管制现代化法案：坚决反对 坚决反制",
+          "source": "新华网（官媒）",
+          "source_id": "xinhua",
+          "link": "https://www.news.cn/fortune/20261225/2573b20596ad468d88440e2d0b74f247/c.html",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 44.1,
+          "lang": "zh"
         }
       ]
     },
     {
       "event_key": "doi:10.1002/anie-26-24818",
       "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
-      "heat": 0.77,
+      "heat": 0.43,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -233,6 +167,7 @@
           "id": "07f668dcbc63084770c1162fb1edc521f78a77ff",
           "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
           "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie-26-24818",
           "published_at": "2026-12-23T00:00:00+00:00",
           "score": 64.0,
@@ -242,6 +177,7 @@
           "id": "5788f3b94e2edcf3593d62334cfab2989d08ef8f",
           "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
           "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24818",
           "published_at": "2026-12-23T00:00:00+00:00",
           "score": 64.0,
@@ -252,7 +188,7 @@
     {
       "event_key": "doi:10.1002/anie-26-26605",
       "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
-      "heat": 0.77,
+      "heat": 0.43,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -270,7 +206,9 @@
         "mechanisms": [
           "合成与制备"
         ],
-        "policies": [],
+        "policies": [
+          "标准与合规"
+        ],
         "institutions": [],
         "cas": [],
         "policy_numbers": []
@@ -280,6 +218,7 @@
           "id": "46497223ba74b3ebaf79d4abea5fd345e2e9b4c1",
           "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
           "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie-26-26605",
           "published_at": "2026-12-23T00:00:00+00:00",
           "score": 57.6,
@@ -289,6 +228,7 @@
           "id": "11f27a19c55b8b0b147a31776504b1da4a86f0ac",
           "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
           "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-26605",
           "published_at": "2026-12-23T00:00:00+00:00",
           "score": 57.6,
@@ -299,210 +239,144 @@
   ],
   "weekly": [
     {
-      "event_key": "doi:10.26434/chemrxiv.15014879/v1",
-      "title": "Prediction of Intermetallic Synthesizability from Empirical Principles, Enhanced with Machine Learning",
-      "heat": 1.06,
-      "source_count": 2,
+      "event_key": "item:b031dd404b2cebd8090f63bec8797d53a7190fad",
+      "title": "我国研发出己二酸绿色合成新技术",
+      "heat": 3.48,
+      "source_count": 4,
       "sources": [
-        "ChemRxiv",
-        "arXiv cond-mat.mtrl-sci"
+        "人民网（官媒）",
+        "新华网（官媒）",
+        "科学网",
+        "科技日报（官媒）"
       ],
       "languages": [
-        "en"
+        "zh"
       ],
       "selected": false,
-      "latest_at": "2026-12-24T00:00:00+00:00",
+      "latest_at": "2026-12-25T08:27:23.418676+00:00",
       "entities": {
-        "elements": [
-          "Gd",
-          "La",
-          "Sc",
-          "Y"
-        ],
+        "elements": [],
         "groups": [],
         "materials": [],
         "mechanisms": [
           "合成与制备"
         ],
         "policies": [],
-        "institutions": [],
+        "institutions": [
+          "人民日报"
+        ],
         "cas": [],
         "policy_numbers": []
       },
       "items": [
         {
-          "id": "9b510e03b6f57be0ca84ac5d1c691ac3fec49926",
-          "title": "Prediction of Intermetallic Synthesizability from Empirical Principles, Enhanced with Machine Learning",
-          "source": "ChemRxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15014879/v1",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 57.4,
-          "lang": "en"
+          "id": "b031dd404b2cebd8090f63bec8797d53a7190fad",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://finance.people.com.cn/n1/2026/1225/c1004-40857544.html",
+          "published_at": "2026-12-25T08:27:23.418676+00:00",
+          "score": 46.4,
+          "lang": "zh"
         },
         {
-          "id": "7a9160357af6c645ebf58fa1e7486153d0dec166",
-          "title": "Voltage tuning, miscibility and mechanical stability of 3d transition-metal-substituted LiNiPO$_4$ cathodes from first principles",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "link": "http://arxiv.org/abs/2612.39559v1",
-          "published_at": "2026-12-23T17:23:18+00:00",
-          "score": 54.6,
-          "lang": "en"
+          "id": "3df85ef026af0ea24b71fb14bac53d9f80985d97",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "新华网（官媒）",
+          "source_id": "xinhua",
+          "link": "https://www.news.cn/sci-tech/20261225/d7f3abb1a30d4d7fbb5104f7478976e9/c.html",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 46.4,
+          "lang": "zh"
+        },
+        {
+          "id": "1fbe21116ee8e7c7272a9b0bb67b9292e832efae",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "http://news.sciencenet.cn/htmlnews/2026/12/576864.shtm",
+          "published_at": "2026-12-25T01:28:52.713720+00:00",
+          "score": 0,
+          "lang": "zh"
+        },
+        {
+          "id": "877af9f20e18fcadaea364323df4e076164bb57d",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "https://news.sciencenet.cn/htmlnews/2026/12/576864.shtm",
+          "published_at": "2026-12-25T01:28:52.712250+00:00",
+          "score": 0,
+          "lang": "zh"
+        },
+        {
+          "id": "ed8ac25f7ad60c6781099b7da809b1de8ad10404",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/24/content_635669.html",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 46.4,
+          "lang": "zh"
         }
       ]
     },
     {
-      "event_key": "doi:10.26434/chemrxiv.15014878/v1",
-      "title": "Counteranion‐Engineering Enables Rapid CO\n                    <sub>2</sub>\n                    Multicomponent Reactions in [Cu\n                    <sub>8</sub>\n                    I] Cluster‐Based Metal–Organic Frameworks",
-      "heat": 0.95,
+      "event_key": "item:e2383d1d1ace30231350994003ea47d3016e27fb",
+      "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
+      "heat": 1.98,
       "source_count": 2,
       "sources": [
-        "Angewandte Chemie International Edition",
-        "ChemRxiv"
+        "人民网（官媒）",
+        "新华网（官媒）"
       ],
       "languages": [
-        "en"
+        "zh"
       ],
-      "selected": true,
-      "latest_at": "2026-12-24T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [
-          "框架材料"
-        ],
-        "mechanisms": [
-          "催化机理",
-          "合成与制备"
-        ],
-        "policies": [],
-        "institutions": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "31f1f8252d2eb464af59abcb943ec5f5e3460210",
-          "title": "α‑Fluorovinylation of (Hetero)Aryl Boronic Acids via a Nonredox Pd(II) Catalytic Cycle using Vinylidene Fluoride Delivered from a Metal-Organic Framework",
-          "source": "ChemRxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15014878/v1",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 52.1,
-          "lang": "en"
-        },
-        {
-          "id": "f62c41542c494817d8df7f354664e27ab470cc39",
-          "title": "Counteranion‐Engineering Enables Rapid CO\n                    <sub>2</sub>\n                    Multicomponent Reactions in [Cu\n                    <sub>8</sub>\n                    I] Cluster‐Based Metal–Organic Frameworks",
-          "source": "Angewandte Chemie International Edition",
-          "link": "https://doi.org/10.1002/anie-26-25926",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 66.0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie.7927499",
-      "title": "Spin‐Controlled Enantioselective Adsorption of [2.2]Paracyclophanes at the Solution–Ferromagnet Interface",
-      "heat": 0.82,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "arXiv cond-mat.mtrl-sci"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": true,
-      "latest_at": "2026-12-23T14:51:31+00:00",
+      "selected": false,
+      "latest_at": "2026-12-26T02:10:34.227566+00:00",
       "entities": {
         "elements": [],
         "groups": [],
         "materials": [],
-        "mechanisms": [
-          "界面与表面",
-          "催化机理"
-        ],
+        "mechanisms": [],
         "policies": [
-          "标准与合规"
+          "出口管制"
         ],
-        "institutions": [],
+        "institutions": [
+          "商务部",
+          "人民日报"
+        ],
         "cas": [],
         "policy_numbers": []
       },
       "items": [
         {
-          "id": "90b08a66e7b96a99ae7135a0f33c262faf828f08",
-          "title": "A zoned non-stationary cross-correlated random field for stochastic phase-field fracture of surface-weakened brittle materials",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "link": "http://arxiv.org/abs/2612.39246v1",
-          "published_at": "2026-12-23T14:51:31+00:00",
-          "score": 50.1,
-          "lang": "en"
+          "id": "e2383d1d1ace30231350994003ea47d3016e27fb",
+          "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://world.people.com.cn/n1/2026/1226/c1002-40858201.html",
+          "published_at": "2026-12-26T02:10:34.227566+00:00",
+          "score": 44.1,
+          "lang": "zh"
         },
         {
-          "id": "43d8300787be264908be45970fe8630c24fa6515",
-          "title": "Spin‐Controlled Enantioselective Adsorption of [2.2]Paracyclophanes at the Solution–Ferromagnet Interface",
-          "source": "Angewandte Chemie International Edition",
-          "link": "https://doi.org/10.1002/anie.7927499",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 72.3,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie.2866318",
-      "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
-      "heat": 0.78,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "arXiv cond-mat.mtrl-sci"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": true,
-      "latest_at": "2026-12-23T11:52:02+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [
-          "界面与表面",
-          "合成与制备",
-          "表征方法"
-        ],
-        "policies": [],
-        "institutions": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "01b96156c685d7ab8515039c450987657dfc7362",
-          "title": "Anionic Au 6p honeycomb hosting nodal-line-derived electrons",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "link": "http://arxiv.org/abs/2612.38925v1",
-          "published_at": "2026-12-23T11:52:02+00:00",
-          "score": 53.5,
-          "lang": "en"
-        },
-        {
-          "id": "35ac1a3f09f6a599e01c1368f860da98fe185461",
-          "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
-          "source": "Angewandte Chemie International Edition",
-          "link": "https://doi.org/10.1002/anie.2866318",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 67.5,
-          "lang": "en"
+          "id": "503b693b3c54dc37ad2742e29a52f38155242a3d",
+          "title": "商务部回应美拟签署2026年出口管制现代化法案：坚决反对 坚决反制",
+          "source": "新华网（官媒）",
+          "source_id": "xinhua",
+          "link": "https://www.news.cn/fortune/20261225/2573b20596ad468d88440e2d0b74f247/c.html",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 44.1,
+          "lang": "zh"
         }
       ]
     },
     {
       "event_key": "doi:10.1002/anie-26-24818",
       "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
-      "heat": 0.77,
+      "heat": 0.43,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -531,6 +405,7 @@
           "id": "07f668dcbc63084770c1162fb1edc521f78a77ff",
           "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
           "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie-26-24818",
           "published_at": "2026-12-23T00:00:00+00:00",
           "score": 64.0,
@@ -540,6 +415,7 @@
           "id": "5788f3b94e2edcf3593d62334cfab2989d08ef8f",
           "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
           "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24818",
           "published_at": "2026-12-23T00:00:00+00:00",
           "score": 64.0,
@@ -550,7 +426,7 @@
     {
       "event_key": "doi:10.1002/anie-26-26605",
       "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
-      "heat": 0.77,
+      "heat": 0.43,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -568,7 +444,9 @@
         "mechanisms": [
           "合成与制备"
         ],
-        "policies": [],
+        "policies": [
+          "标准与合规"
+        ],
         "institutions": [],
         "cas": [],
         "policy_numbers": []
@@ -578,6 +456,7 @@
           "id": "46497223ba74b3ebaf79d4abea5fd345e2e9b4c1",
           "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
           "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie-26-26605",
           "published_at": "2026-12-23T00:00:00+00:00",
           "score": 57.6,
@@ -587,6 +466,7 @@
           "id": "11f27a19c55b8b0b147a31776504b1da4a86f0ac",
           "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
           "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-26605",
           "published_at": "2026-12-23T00:00:00+00:00",
           "score": 57.6,
@@ -597,210 +477,144 @@
   ],
   "monthly": [
     {
-      "event_key": "doi:10.26434/chemrxiv.15014879/v1",
-      "title": "Prediction of Intermetallic Synthesizability from Empirical Principles, Enhanced with Machine Learning",
-      "heat": 1.06,
-      "source_count": 2,
+      "event_key": "item:b031dd404b2cebd8090f63bec8797d53a7190fad",
+      "title": "我国研发出己二酸绿色合成新技术",
+      "heat": 3.48,
+      "source_count": 4,
       "sources": [
-        "ChemRxiv",
-        "arXiv cond-mat.mtrl-sci"
+        "人民网（官媒）",
+        "新华网（官媒）",
+        "科学网",
+        "科技日报（官媒）"
       ],
       "languages": [
-        "en"
+        "zh"
       ],
       "selected": false,
-      "latest_at": "2026-12-24T00:00:00+00:00",
+      "latest_at": "2026-12-25T08:27:23.418676+00:00",
       "entities": {
-        "elements": [
-          "Gd",
-          "La",
-          "Sc",
-          "Y"
-        ],
+        "elements": [],
         "groups": [],
         "materials": [],
         "mechanisms": [
           "合成与制备"
         ],
         "policies": [],
-        "institutions": [],
+        "institutions": [
+          "人民日报"
+        ],
         "cas": [],
         "policy_numbers": []
       },
       "items": [
         {
-          "id": "9b510e03b6f57be0ca84ac5d1c691ac3fec49926",
-          "title": "Prediction of Intermetallic Synthesizability from Empirical Principles, Enhanced with Machine Learning",
-          "source": "ChemRxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15014879/v1",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 57.4,
-          "lang": "en"
+          "id": "b031dd404b2cebd8090f63bec8797d53a7190fad",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://finance.people.com.cn/n1/2026/1225/c1004-40857544.html",
+          "published_at": "2026-12-25T08:27:23.418676+00:00",
+          "score": 46.4,
+          "lang": "zh"
         },
         {
-          "id": "7a9160357af6c645ebf58fa1e7486153d0dec166",
-          "title": "Voltage tuning, miscibility and mechanical stability of 3d transition-metal-substituted LiNiPO$_4$ cathodes from first principles",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "link": "http://arxiv.org/abs/2612.39559v1",
-          "published_at": "2026-12-23T17:23:18+00:00",
-          "score": 54.6,
-          "lang": "en"
+          "id": "3df85ef026af0ea24b71fb14bac53d9f80985d97",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "新华网（官媒）",
+          "source_id": "xinhua",
+          "link": "https://www.news.cn/sci-tech/20261225/d7f3abb1a30d4d7fbb5104f7478976e9/c.html",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 46.4,
+          "lang": "zh"
+        },
+        {
+          "id": "1fbe21116ee8e7c7272a9b0bb67b9292e832efae",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "http://news.sciencenet.cn/htmlnews/2026/12/576864.shtm",
+          "published_at": "2026-12-25T01:28:52.713720+00:00",
+          "score": 0,
+          "lang": "zh"
+        },
+        {
+          "id": "877af9f20e18fcadaea364323df4e076164bb57d",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "https://news.sciencenet.cn/htmlnews/2026/12/576864.shtm",
+          "published_at": "2026-12-25T01:28:52.712250+00:00",
+          "score": 0,
+          "lang": "zh"
+        },
+        {
+          "id": "ed8ac25f7ad60c6781099b7da809b1de8ad10404",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/24/content_635669.html",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 46.4,
+          "lang": "zh"
         }
       ]
     },
     {
-      "event_key": "doi:10.26434/chemrxiv.15014878/v1",
-      "title": "Counteranion‐Engineering Enables Rapid CO\n                    <sub>2</sub>\n                    Multicomponent Reactions in [Cu\n                    <sub>8</sub>\n                    I] Cluster‐Based Metal–Organic Frameworks",
-      "heat": 0.95,
+      "event_key": "item:e2383d1d1ace30231350994003ea47d3016e27fb",
+      "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
+      "heat": 1.98,
       "source_count": 2,
       "sources": [
-        "Angewandte Chemie International Edition",
-        "ChemRxiv"
+        "人民网（官媒）",
+        "新华网（官媒）"
       ],
       "languages": [
-        "en"
+        "zh"
       ],
-      "selected": true,
-      "latest_at": "2026-12-24T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [
-          "框架材料"
-        ],
-        "mechanisms": [
-          "催化机理",
-          "合成与制备"
-        ],
-        "policies": [],
-        "institutions": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "31f1f8252d2eb464af59abcb943ec5f5e3460210",
-          "title": "α‑Fluorovinylation of (Hetero)Aryl Boronic Acids via a Nonredox Pd(II) Catalytic Cycle using Vinylidene Fluoride Delivered from a Metal-Organic Framework",
-          "source": "ChemRxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15014878/v1",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 52.1,
-          "lang": "en"
-        },
-        {
-          "id": "f62c41542c494817d8df7f354664e27ab470cc39",
-          "title": "Counteranion‐Engineering Enables Rapid CO\n                    <sub>2</sub>\n                    Multicomponent Reactions in [Cu\n                    <sub>8</sub>\n                    I] Cluster‐Based Metal–Organic Frameworks",
-          "source": "Angewandte Chemie International Edition",
-          "link": "https://doi.org/10.1002/anie-26-25926",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 66.0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie.7927499",
-      "title": "Spin‐Controlled Enantioselective Adsorption of [2.2]Paracyclophanes at the Solution–Ferromagnet Interface",
-      "heat": 0.82,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "arXiv cond-mat.mtrl-sci"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": true,
-      "latest_at": "2026-12-23T14:51:31+00:00",
+      "selected": false,
+      "latest_at": "2026-12-26T02:10:34.227566+00:00",
       "entities": {
         "elements": [],
         "groups": [],
         "materials": [],
-        "mechanisms": [
-          "界面与表面",
-          "催化机理"
-        ],
+        "mechanisms": [],
         "policies": [
-          "标准与合规"
+          "出口管制"
         ],
-        "institutions": [],
+        "institutions": [
+          "商务部",
+          "人民日报"
+        ],
         "cas": [],
         "policy_numbers": []
       },
       "items": [
         {
-          "id": "90b08a66e7b96a99ae7135a0f33c262faf828f08",
-          "title": "A zoned non-stationary cross-correlated random field for stochastic phase-field fracture of surface-weakened brittle materials",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "link": "http://arxiv.org/abs/2612.39246v1",
-          "published_at": "2026-12-23T14:51:31+00:00",
-          "score": 50.1,
-          "lang": "en"
+          "id": "e2383d1d1ace30231350994003ea47d3016e27fb",
+          "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://world.people.com.cn/n1/2026/1226/c1002-40858201.html",
+          "published_at": "2026-12-26T02:10:34.227566+00:00",
+          "score": 44.1,
+          "lang": "zh"
         },
         {
-          "id": "43d8300787be264908be45970fe8630c24fa6515",
-          "title": "Spin‐Controlled Enantioselective Adsorption of [2.2]Paracyclophanes at the Solution–Ferromagnet Interface",
-          "source": "Angewandte Chemie International Edition",
-          "link": "https://doi.org/10.1002/anie.7927499",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 72.3,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie.2866318",
-      "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
-      "heat": 0.78,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "arXiv cond-mat.mtrl-sci"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": true,
-      "latest_at": "2026-12-23T11:52:02+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [
-          "界面与表面",
-          "合成与制备",
-          "表征方法"
-        ],
-        "policies": [],
-        "institutions": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "01b96156c685d7ab8515039c450987657dfc7362",
-          "title": "Anionic Au 6p honeycomb hosting nodal-line-derived electrons",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "link": "http://arxiv.org/abs/2612.38925v1",
-          "published_at": "2026-12-23T11:52:02+00:00",
-          "score": 53.5,
-          "lang": "en"
-        },
-        {
-          "id": "35ac1a3f09f6a599e01c1368f860da98fe185461",
-          "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
-          "source": "Angewandte Chemie International Edition",
-          "link": "https://doi.org/10.1002/anie.2866318",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 67.5,
-          "lang": "en"
+          "id": "503b693b3c54dc37ad2742e29a52f38155242a3d",
+          "title": "商务部回应美拟签署2026年出口管制现代化法案：坚决反对 坚决反制",
+          "source": "新华网（官媒）",
+          "source_id": "xinhua",
+          "link": "https://www.news.cn/fortune/20261225/2573b20596ad468d88440e2d0b74f247/c.html",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 44.1,
+          "lang": "zh"
         }
       ]
     },
     {
       "event_key": "doi:10.1002/anie-26-24818",
       "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
-      "heat": 0.77,
+      "heat": 0.43,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -829,6 +643,7 @@
           "id": "07f668dcbc63084770c1162fb1edc521f78a77ff",
           "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
           "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie-26-24818",
           "published_at": "2026-12-23T00:00:00+00:00",
           "score": 64.0,
@@ -838,6 +653,7 @@
           "id": "5788f3b94e2edcf3593d62334cfab2989d08ef8f",
           "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
           "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24818",
           "published_at": "2026-12-23T00:00:00+00:00",
           "score": 64.0,
@@ -848,7 +664,7 @@
     {
       "event_key": "doi:10.1002/anie-26-26605",
       "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
-      "heat": 0.77,
+      "heat": 0.43,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -866,7 +682,9 @@
         "mechanisms": [
           "合成与制备"
         ],
-        "policies": [],
+        "policies": [
+          "标准与合规"
+        ],
         "institutions": [],
         "cas": [],
         "policy_numbers": []
@@ -876,6 +694,7 @@
           "id": "46497223ba74b3ebaf79d4abea5fd345e2e9b4c1",
           "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
           "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie-26-26605",
           "published_at": "2026-12-23T00:00:00+00:00",
           "score": 57.6,
@@ -885,6 +704,7 @@
           "id": "11f27a19c55b8b0b147a31776504b1da4a86f0ac",
           "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
           "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-26605",
           "published_at": "2026-12-23T00:00:00+00:00",
           "score": 57.6,

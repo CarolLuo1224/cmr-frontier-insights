@@ -63,7 +63,7 @@
           <div class="section-head">
             <div>
               <h2>热点事件榜</h2>
-              <p class="muted">多源独立报道归并 · 权重 × 跨语种扩散 × 时间衰减 · 点击任一行查看来源链接合集</p>
+              <p class="muted">多源独立报道归并 · 权重 × 跨语种扩散 × 时间衰减 · 点击任一行查看同事件多来源整合详情</p>
             </div>
             <div class="tabs" id="hot-tabs">
               <button class="tab active" data-board="realtime">实时 48h</button>
@@ -117,6 +117,19 @@
             </div>
           </div>
           <div class="api-grid" id="api-grid"></div>
+        </section>
+
+        <!-- 同事件多来源整合详情页：由列表/热点榜点击进入 -->
+        <section id="view-story" class="view">
+          <div class="story-layout">
+            <div class="story-rail">
+              <button class="link-btn" id="story-back">← 返回</button>
+              <div id="story-rail-meta"></div>
+              <div id="story-rail-actions"></div>
+            </div>
+            <article class="story-main" id="story-main"></article>
+            <aside class="story-side" id="story-side"></aside>
+          </div>
         </section>
       </main>
 

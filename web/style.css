@@ -257,7 +257,7 @@ pre { background: var(--surface-2); border-radius: 7px; padding: 9px 11px; overf
 
 /* 数据分析 */
 .ana-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; margin-bottom: 14px; box-shadow: var(--shadow); }
-.contrib-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.contrib-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
 .contrib-col { min-width: 0; }
 .contrib-head { display: flex; flex-direction: column; gap: 2px; }
 .contrib-head b { font-size: 13px; }
@@ -295,8 +295,41 @@ pre { background: var(--surface-2); border-radius: 7px; padding: 9px 11px; overf
 .kw-chip:hover { border-color: var(--accent); color: var(--accent); }
 .kw-chip small { color: var(--muted); margin-left: 3px; }
 
+/* 同事件多来源整合详情页 */
+.story-layout { display: grid; grid-template-columns: 168px minmax(0, 1fr) 292px; gap: 18px; align-items: start; }
+.story-rail { position: sticky; top: 64px; display: flex; flex-direction: column; gap: 11px; font-size: 11.5px; color: var(--muted); }
+.story-rail .link-btn { align-self: flex-start; }
+.rail-meta { display: flex; flex-direction: column; gap: 1px; padding-bottom: 8px; border-bottom: 1px dashed var(--border); }
+.rail-meta span { font-size: 11px; color: var(--muted); }
+.rail-meta b { font-size: 11.5px; color: var(--text); font-weight: 600; line-height: 1.4; }
+#story-rail-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.story-main { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px 28px; box-shadow: var(--shadow); min-width: 0; }
+.story-title { font-size: 24px; line-height: 1.35; margin: 8px 0 12px; letter-spacing: -.01em; }
+.story-main h3 { font-size: 14px; margin: 22px 0 8px; }
+.story-abstract, .story-reason { background: var(--surface-2); border-radius: 8px; padding: 12px 14px; margin-top: 14px; }
+.story-abstract h3, .story-reason h3 { margin: 0 0 6px; font-size: 13px; color: var(--muted); }
+.story-abstract p, .story-reason p { margin: 0; line-height: 1.8; }
+.story-sec-title { border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+.story-para { padding: 12px 0; border-bottom: 1px dashed var(--border); }
+.story-para-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; font-size: 12.5px; margin-bottom: 6px; }
+.story-para-head a { font-weight: 600; }
+.story-para p { margin: 0; line-height: 1.85; font-size: 13px; }
+.src-idx { color: var(--accent); font-weight: 700; font-variant-numeric: tabular-nums; }
+.story-side { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.story-side-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; box-shadow: var(--shadow); }
+.story-links { list-style: none; margin: 0; padding: 0; }
+.story-link { padding: 8px 0; border-bottom: 1px dashed var(--border); }
+.story-link:last-child { border-bottom: 0; }
+.story-link-top { display: flex; gap: 6px; align-items: baseline; font-size: 12px; line-height: 1.5; }
+.story-link .meta { margin-top: 3px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+
 @media (max-width: 900px) {
   .kpi-row { grid-template-columns: repeat(3, 1fr); }
+  .story-layout { grid-template-columns: 1fr; }
+  .story-rail { position: static; flex-direction: row; flex-wrap: wrap; align-items: center; }
+  .rail-meta { border: 0; padding: 0; margin-right: 10px; }
+  .story-main { padding: 16px; }
+  .story-title { font-size: 19px; }
   .ana-two, .ana-three, .contrib-grid { grid-template-columns: 1fr; }
   .dist-row { grid-template-columns: 100px 1fr 32px; }
 
